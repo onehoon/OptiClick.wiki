@@ -1,1 +1,1 @@
-# [Supported Games List (지원 게임 리스트)](https://github.com/onehoon/OptiScalerInstaller/wiki/Supported-Games-List-(%EC%A7%80%EC%9B%90-%EA%B2%8C%EC%9E%84-%EB%A6%AC%EC%8A%A4%ED%8A%B8))
+### [Supported Games List (지원 게임 리스트)](https://github.com/onehoon/OptiScalerInstaller/wiki/Supported-Games-List-(%EC%A7%80%EC%9B%90-%EA%B2%8C%EC%9E%84-%EB%A6%AC%EC%8A%A4%ED%8A%B8))
