@@ -1,5 +1,3 @@
-# Supported Game List
-
 > [!CAUTION]
 > 각종 MOD 사용 시 게임 실행이 불가능하거나 호환되지 않을 수 있습니다.  
 > - ReShade, Special K, RenoDX 등  
