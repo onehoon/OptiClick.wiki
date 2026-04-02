@@ -1,5 +1,21 @@
 # Supported Game List
 
+> [!CAUTION]
+> 각종 MOD 사용 시 게임 실행이 불가능하거나 호환되지 않을 수 있습니다.  
+> - ReShade, Special K, RenoDX 등  
+>
+> 게임 성능은 GPU 모델 및 성능에 따라 달라질 수 있습니다.  
+>
+> 사용하는 PC 환경에 따라 OptiSclaer가 정상적으로 동작하지 않을 수 있습니다.
+
+> [!CAUTION]
+> Using certain mods may prevent the game from launching or cause compatibility issues.  
+> - ReShade, Special K, RenoDX etc.
+>
+> Game performance may vary depending on your GPU model and performance.  
+>
+> OptiScaler may not work properly depending on your PC environment.
+
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
 | 갓 오브 워 라그나로크 | God of War Ragnarok | Arc Series | 780M, 880M, 890M, 8060S, RX6/7/9000 Series | RTX2/3000 Series |
