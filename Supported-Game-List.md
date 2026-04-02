@@ -14,7 +14,8 @@
 | 마블 스마이더맨 리마스터 | Marvel's Spider-Man Remastered | Arc Series | 780M, 880M, 890M, 8060S, RX6/7/9000 Series | RTX2/3000 Series |
 | 마블 스파이더맨2 | Marvel's Spider-Man 2 | Arc Series | 780M, 880M, 890M, 8060S, RX6/7/9000 Series | RTX2/3000 Series |
 | 명말: 공허의 깃털 | Wuchang: Fallen Feathers | Arc Series | 780M, 880M, 890M, 8060S, RX6/7/9000 Series | RTX2/3000 Series |
-| 붉은사막 | Crimson Desert | Not Supported | Not Supported | Not Supported |
+| 몬스터헌터 스토리즈 3 엇갈린 운명 | Monster Hunter Stories 3: Twisted Reflection | Arc Series | 780M, 880M, 890M, 8060S, RX6/7/9000 Series | RTX2/3/4/5000 Series |
+| 붉은사막 | Crimson Desert | Not Supported | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3/4000 Series |
 | 사일런트 힐 2 | Silent Hill 2 | Arc Series | 780M, 880M, 890M, 8060S, RX6/7/9000 Series | RTX2/3000 Series |
 | 사일런트 힐 f | Silent Hill f | Arc Series | 780M, 880M, 890M, 8060S, RX6/7/9000 Series | RTX2/3000 Series |
 | 스타워즈 제다이 서바이버 | STAR WARS Jedi: Survivor | Arc Series | 780M, 880M, 890M, 8060S, RX6/7/9000 Series | RTX2/3000 Series |
