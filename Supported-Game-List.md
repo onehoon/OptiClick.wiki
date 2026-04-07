@@ -19,6 +19,7 @@
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
 | 갓 오브 워 라그나로크 | God of War Ragnarok | Arc Series | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3000 Series |
+| 검은 신화 오공 | Black Myth Wukong | Native XeFG Support | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3000 Series |
 | 고스트 오브 쓰시마 디렉터스컷 | Ghost of Tsushima Director's Cut | Arc Series | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3000 Series |
 | 더 위쳐 3: 와일드 헌트 | The Witcher 3: Wild Hunt | Arc Series | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3000 Series |
 | 데스 스트랜딩 디렉터스컷 | Death Stranding Director's Cut | Arc Series | 780M, 880M, 890M, 8060S, RX6/7/9000 Series | RTX2/3/4/5000 Series |
@@ -27,12 +28,13 @@
 | 라스트 오브 어스 Part2 | The Last of Us Part II | Arc Series | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3000 Series |
 | 라이즈 오브 더 툼 레이더 | Rise of the Tomb Raider | Arc Series | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3/4/5000 Series |
 | 라쳇 & 클랭크: 리프트 어파트 | Ratchet & Clank: Rift Apart | Arc Series | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3000 Series |
+| 레드 데드 리뎀션 2 | Red Dead Redemption 2 | Not Supported | Not Supported | Not Supported |
 | 렘넌트 2 | Remnant II | Arc Series | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3000 Series |
 | 마블 스마이더맨 리마스터 | Marvel's Spider-Man Remastered | Arc Series | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3000 Series |
 | 마블 스파이더맨2 | Marvel's Spider-Man 2 | Arc Series | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3000 Series |
 | 명말: 공허의 깃털 | Wuchang: Fallen Feathers | Arc Series | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3000 Series |
 | 몬스터헌터 스토리즈 3 엇갈린 운명 | Monster Hunter Stories 3: Twisted Reflection | Arc Series | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3/4/5000 Series |
-| 붉은사막 | Crimson Desert | Not Supported | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3/4000 Series |
+| 붉은사막 | Crimson Desert | Not Supported | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3000 Series |
 | 사이버펑크 2077 | Cyberpunk 2077 | Native XeFG Support | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3000 Series |
 | 사일런트 힐 2 | Silent Hill 2 | Arc Series | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3000 Series |
 | 사일런트 힐 f | Silent Hill f | Arc Series | 780M, 880M, 890M, 8060S, RX6/7/9000 Series | RTX2/3/4/5000 Series |
@@ -44,6 +46,7 @@
 | 어바우드 | Avowed | Arc Series | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3000 Series |
 | 언차티드: 레거시 오브 시브즈 컬렉션 | UNCHARTED: Legacy of Thieves Collection | Arc Series | 780M, 880M, 890M, 8060S, RX6/7/9000 Series | RTX2/3/4/5000 Series |
 | 컨트롤 | Control | Arc Series | 780M, 880M, 890M, 8060S, RX6/7/9000 Series | RTX2/3/4/5000 Series |
+| 클레르 옵스퀴르: 33 원정대 | Clair Obscur: Expedition 33 | Native XeFG Support | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3000 Series |
 | 킹덤컴 딜리버런스2 | Kingdom Come: Deliverance II | Arc Series | 780M, 880M, 890M, 8060S, RX6/7/9000 Series | RTX2/3/4/5000 Series |
 | 타이탄 퀘스트 2 | Titan Quest II | Arc Series | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3000 Series |
 | 파이널 판타지 VII 리버스 | Final Fantasy VII Rebirth | Arc Series | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3000 Series |
