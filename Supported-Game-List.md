@@ -28,7 +28,6 @@
 | 라스트 오브 어스 Part2 | The Last of Us Part II | Arc Series | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3000 Series |
 | 라이즈 오브 더 툼 레이더 | Rise of the Tomb Raider | Arc Series | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3/4/5000 Series |
 | 라쳇 & 클랭크: 리프트 어파트 | Ratchet & Clank: Rift Apart | Arc Series | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3000 Series |
-| 레드 데드 리뎀션 2 | Red Dead Redemption 2 | Not Supported | Not Supported | Not Supported |
 | 렘넌트 2 | Remnant II | Arc Series | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3000 Series |
 | 마블 스마이더맨 리마스터 | Marvel's Spider-Man Remastered | Arc Series | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3000 Series |
 | 마블 스파이더맨2 | Marvel's Spider-Man 2 | Arc Series | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3000 Series |
