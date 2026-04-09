@@ -41,7 +41,7 @@
 | 스타필드 | Starfield | Arc Series | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3000 Series |
 | 스텔라 블레이드 | Stellar Blade | Arc Series | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3000 Series |
 | 스토커 2 : 초르노빌의 심장 | S.T.A.L.K.E.R. 2: Heart of Chornobyl | Arc Series | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3000 Series |
-| 아바타: 프론티어 오브 판도라 | Avatar: Frontiers of Pandora | Not Supported | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3000 Series |
+| 아바타: 프론티어 오브 판도라 | Avatar: Frontiers of Pandora | Arc Series | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3000 Series |
 | 앨런 웨이크 2 | Alan Wake 2 | Arc Series | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3000 Series |
 | 어바우드 | Avowed | Arc Series | 780M, 880M, 890M, 8060S, RX6/7000 Series | RTX2/3000 Series |
 | 언차티드: 레거시 오브 시브즈 컬렉션 | UNCHARTED: Legacy of Thieves Collection | Arc Series | 780M, 880M, 890M, 8060S, RX6/7/9000 Series | RTX2/3/4/5000 Series |
