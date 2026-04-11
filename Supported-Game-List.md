@@ -1,5 +1,15 @@
 ## 신규 지원 게임 추가 / Newly Supported Games
 
+<!-- newly-supported-games
+[
+  {
+    "game_name_kr": "파이널 판타지 XVI",
+    "game_name_en": "Final Fantasy XVI",
+    "detected_on": "2026-04-11"
+  }
+]
+-->
+
 | Korean Title | English Title |
 |---|---|
 | 파이널 판타지 XVI | Final Fantasy XVI |
@@ -35,7 +45,7 @@
 | 마블 스파이더맨2 | Marvel's Spider-Man 2 | Arc Series | 780/880/890M, 8060S, RX60/70 Series | RTX20/30 Series |
 | 명말: 공허의 깃털 | Wuchang: Fallen Feathers | Arc Series | 780/880/890M, 8060S, RX60/70 Series | RTX20/30 Series |
 | 몬스터헌터 스토리즈 3 엇갈린 운명 | Monster Hunter Stories 3: Twisted Reflection | Arc Series | 780/880/890M, 8060S, RX60/70 Series | RTX20/30/40/50 Series |
-| 붉은사막 | Crimson Desert | Not Supported | 780/880/890M, 8060S, RX60/70 Series | RTX20/30 Series |
+| 붉은사막 | Crimson Desert | Native XeFG Support | 780/880/890M, 8060S, RX60/70 Series | RTX20/30 Series |
 | 사이버펑크 2077 | Cyberpunk 2077 | Native XeFG Support | 780/880/890M, 8060S, RX60/70 Series | RTX20/30 Series |
 | 사일런트 힐 2 | Silent Hill 2 | Arc Series | 780/880/890M, 8060S, RX60/70 Series | RTX20/30 Series |
 | 사일런트 힐 f | Silent Hill f | Arc Series | 780/880/890M, 8060S, RX60/70/90 Series | RTX20/30/40/50 Series |
