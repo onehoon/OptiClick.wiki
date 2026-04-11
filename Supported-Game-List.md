@@ -6,6 +6,11 @@
     "game_name_kr": "파이널 판타지 XVI",
     "game_name_en": "Final Fantasy XVI",
     "detected_on": "2026-04-11"
+  },
+  {
+    "game_name_kr": "진・삼국무쌍 ORIGINS",
+    "game_name_en": "Dynasty Warriors: Origins",
+    "detected_on": "2026-04-11"
   }
 ]
 -->
@@ -13,6 +18,7 @@
 | Korean Title | English Title |
 |---|---|
 | 파이널 판타지 XVI | Final Fantasy XVI |
+| 진・삼국무쌍 ORIGINS | Dynasty Warriors: Origins |
 
 > [!CAUTION]
 > 각종 MOD 사용 시 게임 실행이 불가능하거나 호환되지 않을 수 있습니다.
@@ -57,6 +63,7 @@
 | 앨런 웨이크 2 | Alan Wake 2 | Arc Series | 780/880/890M, 8060S, RX60/70 Series | RTX20/30 Series |
 | 어바우드 | Avowed | Arc Series | 780/880/890M, 8060S, RX60/70 Series | RTX20/30 Series |
 | 언차티드: 레거시 오브 시브즈 컬렉션 | UNCHARTED: Legacy of Thieves Collection | Arc Series | 780/880/890M, 8060S, RX60/70/90 Series | RTX20/30/40/50 Series |
+| 진・삼국무쌍 ORIGINS | Dynasty Warriors: Origins | Arc Series | 780/880/890M, 8060S, RX60/70 Series | RTX20/30 Series |
 | 컨트롤 | Control | Arc Series | 780/880/890M, 8060S, RX60/70/90 Series | RTX20/30/40/50 Series |
 | 클레르 옵스퀴르: 33 원정대 | Clair Obscur: Expedition 33 | Native XeFG Support | 780/880/890M, 8060S, RX60/70 Series | RTX20/30 Series |
 | 킹덤컴 딜리버런스2 | Kingdom Come: Deliverance II | Arc Series | 780/880/890M, 8060S, RX60/70/90 Series | RTX20/30/40/50 Series |
