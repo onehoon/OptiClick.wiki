@@ -5,26 +5,35 @@
   {
     "game_name_kr": "파이널 판타지 XVI",
     "game_name_en": "Final Fantasy XVI",
+    "Intel": "Intel Arc",
+    "AMD": "Radeon iGPU*, RX 6000/7000 Series",
+    "NVIDIA": "RTX 20/30 Series",
     "detected_on": "2026-04-11"
   },
   {
     "game_name_kr": "진・삼국무쌍 ORIGINS",
     "game_name_en": "Dynasty Warriors: Origins",
+    "Intel": "Intel Arc",
+    "AMD": "Radeon iGPU*, RX 6000/7000 Series",
+    "NVIDIA": "RTX 20/30 Series",
     "detected_on": "2026-04-11"
   },
   {
     "game_name_kr": "몬스터 헌터 와일즈",
     "game_name_en": "Monster Hunter Wilds",
+    "Intel": "Intel Arc",
+    "AMD": "Not Supported",
+    "NVIDIA": "Not Supported",
     "detected_on": "2026-04-19"
   }
 ]
 -->
 
-| Korean Title | English Title |
-|---|---|
-| 파이널 판타지 XVI | Final Fantasy XVI |
-| 진・삼국무쌍 ORIGINS | Dynasty Warriors: Origins |
-| 몬스터 헌터 와일즈 | Monster Hunter Wilds |
+| Korean Title | English Title | Intel | AMD | NVIDIA |
+|---|---|---|---|---|
+| 파이널 판타지 XVI | Final Fantasy XVI | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| 진・삼국무쌍 ORIGINS | Dynasty Warriors: Origins | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| 몬스터 헌터 와일즈 | Monster Hunter Wilds | Intel Arc | Not Supported | Not Supported |
 
 > [!CAUTION]
 > 각종 MOD 사용 시 게임 실행이 불가능하거나 호환되지 않을 수 있습니다.
