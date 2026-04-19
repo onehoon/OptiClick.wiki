@@ -45,7 +45,7 @@
 | 사일런트 힐 f | Silent Hill f | Intel Arc | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30/40/50 Series |
 | 진・삼국무쌍 ORIGINS | Dynasty Warriors: Origins | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 클레르 옵스퀴르: 33 원정대 | Clair Obscur: Expedition 33 | Native XeFG Support | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
-| 킹덤컴 딜리버런스2 | Kingdom Come: Deliverance II | Supported | Supported | Supported |
+| 킹덤컴 딜리버런스2 | Kingdom Come: Deliverance II | Intel Arc | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30/40/50 Series |
 | 타이탄 퀘스트 2 | Titan Quest II | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 파이널 판타지 VII 리버스 | Final Fantasy VII Rebirth | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 파이널 판타지 XVI | Final Fantasy XVI | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
