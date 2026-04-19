@@ -51,4 +51,4 @@
 | 파이널 판타지 XVI | Final Fantasy XVI | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 포르자 호라이즌 5 | Forza Horizon 5 | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 프로스트펑크 2 | Frostpunk 2 | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
-| 호라이즌 포비든 웨스트 컴플리트 에디션 | Horizon Forbidden West Complete Edition | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30/40 Series |
+| 호라이즌 포비든 웨스트 컴플리트 에디션 | Horizon Forbidden West Complete Edition | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
