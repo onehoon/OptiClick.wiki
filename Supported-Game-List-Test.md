@@ -55,9 +55,15 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| 갓 오브 워 라그나로크 | God of War Ragnarok | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 검은 신화 오공 | Black Myth Wukong | Native XeFG Support | Not Supported | Not Supported |
+| 고스트 오브 쓰시마 디렉터스컷 | Ghost of Tsushima Director's Cut | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| 데스 스트랜딩 디렉터스컷 | Death Stranding Director's Cut | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| 마블 스마이더맨 리마스터 | Marvel's Spider-Man Remastered | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| 마블 스파이더맨2 | Marvel's Spider-Man 2 | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 몬스터 헌터 와일즈 | Monster Hunter Wilds | Intel Arc | Not Supported | Not Supported |
 | 사이버펑크 2077 | Cyberpunk 2077 | Native XeFG Support | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| 사일런트 힐 2 | Silent Hill 2 | Not Supported | Not Supported | RTX 20/30/40/50 Series |
 | 사일런트 힐 f | Silent Hill f | Intel Arc | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30/40/50 Series |
 | 스텔라 블레이드 | Stellar Blade | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 진・삼국무쌍 ORIGINS | Dynasty Warriors: Origins | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
@@ -68,4 +74,6 @@
 | 파이널 판타지 XVI | Final Fantasy XVI | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 포르자 호라이즌 5 | Forza Horizon 5 | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 프로스트펑크 2 | Frostpunk 2 | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| 피의 거짓 | Lies of P | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| 호라이즌 제로던 리마스터 | Horizon Zero Dawn Remastered | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 호라이즌 포비든 웨스트 컴플리트 에디션 | Horizon Forbidden West Complete Edition | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
