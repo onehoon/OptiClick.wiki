@@ -72,29 +72,29 @@
 | 디 얼터스 | The Alters | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 딥 락 갤럭틱 | Deep Rock Galactic | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 라스트 오브 어스 Part2 | The Last of Us Part II | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
-| 라이즈 오브 더 툼 레이더 | Rise of the Tomb Raider | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| 라이즈 오브 더 툼 레이더 | Rise of the Tomb Raider | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30/40/50 Series |
 | 라쳇 & 클랭크: 리프트 어파트 | Ratchet & Clank: Rift Apart | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 레드 데드 리뎀션 2 | Red Dead Redemption 2 | Intel Arc Series | Radeon iGPU* | Not Supported |
-| 렘넌트 2 | Remnant II | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30/40 Series |
+| 렘넌트 2 | Remnant II | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 마블 스마이더맨 리마스터 | Marvel's Spider-Man Remastered | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 마블 스파이더맨2 | Marvel's Spider-Man 2 | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
-| 명말: 공허의 깃털 | Wuchang: Fallen Feathers | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30/40 Series |
+| 명말: 공허의 깃털 | Wuchang: Fallen Feathers | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 몬스터 헌터 와일즈 | Monster Hunter Wilds | Intel Arc 140V | Not Supported | Not Supported |
 | 몬스터헌터 스토리즈 3 엇갈린 운명 | Monster Hunter Stories 3: Twisted Reflection | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 붉은사막 | Crimson Desert | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 사이버펑크 2077 | Cyberpunk 2077 | Native XeFG Support | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
-| 사일런트 힐 2 | Silent Hill 2 | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30/40 Series |
+| 사일런트 힐 2 | Silent Hill 2 | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 사일런트 힐 f | Silent Hill f | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30/40/50 Series |
 | 스타워즈 제다이 서바이버 | STAR WARS Jedi: Survivor | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 스타필드 | Starfield | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 스텔라 블레이드 | Stellar Blade | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
-| 스토커 2 : 초르노빌의 심장 | S.T.A.L.K.E.R. 2: Heart of Chornobyl | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30/40 Series |
+| 스토커 2 : 초르노빌의 심장 | S.T.A.L.K.E.R. 2: Heart of Chornobyl | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 아바타: 프론티어 오브 판도라 | Avatar: Frontiers of Pandora | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 앨런 웨이크 2 | Alan Wake 2 | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
-| 어바우드 | Avowed | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30/40 Series |
-| 언차티드: 레거시 오브 시브즈 컬렉션 | UNCHARTED: Legacy of Thieves Collection | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| 어바우드 | Avowed | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| 언차티드: 레거시 오브 시브즈 컬렉션 | UNCHARTED: Legacy of Thieves Collection | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30/40/50 Series |
 | 진・삼국무쌍 ORIGINS | Dynasty Warriors: Origins | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
-| 컨트롤 | Control | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| 컨트롤 | Control | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30/40/50 Series |
 | 클레르 옵스퀴르: 33 원정대 | Clair Obscur: Expedition 33 | Native XeFG Support | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 킹덤컴 딜리버런스2 | Kingdom Come: Deliverance II | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30/40/50 Series |
 | 타이탄 퀘스트 2 | Titan Quest II | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
