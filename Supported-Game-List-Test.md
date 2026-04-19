@@ -23,7 +23,7 @@
     "game_name_en": "Red Dead Redemption 2",
     "Intel": "Intel Arc",
     "AMD": "Radeon iGPU*, RX 6000/7000 Series",
-    "NVIDIA": "RTX 20/30 Series",
+    "NVIDIA": "RTX 20/30/40 Series",
     "detected_on": "2026-04-19"
   },
   {
@@ -41,7 +41,7 @@
 |---|---|---|---|---|
 | 파이널 판타지 XVI | Final Fantasy XVI | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 진・삼국무쌍 ORIGINS | Dynasty Warriors: Origins | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
-| 레드 데드 리뎀션 2 | Red Dead Redemption 2 | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| 레드 데드 리뎀션 2 | Red Dead Redemption 2 | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30/40 Series |
 | 몬스터 헌터 와일즈 | Monster Hunter Wilds | Intel Arc | Not Supported | Not Supported |
 
 > [!CAUTION]
@@ -74,7 +74,7 @@
 | 라스트 오브 어스 Part2 | The Last of Us Part II | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 라이즈 오브 더 툼 레이더 | Rise of the Tomb Raider | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 라쳇 & 클랭크: 리프트 어파트 | Ratchet & Clank: Rift Apart | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
-| 레드 데드 리뎀션 2 | Red Dead Redemption 2 | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| 레드 데드 리뎀션 2 | Red Dead Redemption 2 | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30/40 Series |
 | 렘넌트 2 | Remnant II | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30/40 Series |
 | 마블 스마이더맨 리마스터 | Marvel's Spider-Man Remastered | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 마블 스파이더맨2 | Marvel's Spider-Man 2 | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
