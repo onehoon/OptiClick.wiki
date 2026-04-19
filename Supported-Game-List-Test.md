@@ -29,7 +29,7 @@
   {
     "game_name_kr": "몬스터 헌터 와일즈",
     "game_name_en": "Monster Hunter Wilds",
-    "Intel": "Intel Arc",
+    "Intel": "Supported",
     "AMD": "Not Supported",
     "NVIDIA": "Not Supported",
     "detected_on": "2026-04-19"
@@ -42,7 +42,7 @@
 | 파이널 판타지 XVI | Final Fantasy XVI | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 진・삼국무쌍 ORIGINS | Dynasty Warriors: Origins | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 레드 데드 리뎀션 2 | Red Dead Redemption 2 | Intel Arc | Radeon iGPU* | Not Supported |
-| 몬스터 헌터 와일즈 | Monster Hunter Wilds | Intel Arc | Not Supported | Not Supported |
+| 몬스터 헌터 와일즈 | Monster Hunter Wilds | Supported | Not Supported | Not Supported |
 
 > [!CAUTION]
 > 각종 MOD 사용 시 게임 실행이 불가능하거나 호환되지 않을 수 있습니다.
@@ -79,7 +79,7 @@
 | 마블 스마이더맨 리마스터 | Marvel's Spider-Man Remastered | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 마블 스파이더맨2 | Marvel's Spider-Man 2 | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 명말: 공허의 깃털 | Wuchang: Fallen Feathers | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30/40 Series |
-| 몬스터 헌터 와일즈 | Monster Hunter Wilds | Intel Arc | Not Supported | Not Supported |
+| 몬스터 헌터 와일즈 | Monster Hunter Wilds | Supported | Not Supported | Not Supported |
 | 몬스터헌터 스토리즈 3 엇갈린 운명 | Monster Hunter Stories 3: Twisted Reflection | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 붉은사막 | Crimson Desert | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 사이버펑크 2077 | Cyberpunk 2077 | Native XeFG Support | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
