@@ -11,6 +11,11 @@
     "game_name_kr": "진・삼국무쌍 ORIGINS",
     "game_name_en": "Dynasty Warriors: Origins",
     "detected_on": "2026-04-11"
+  },
+  {
+    "game_name_kr": "몬스터 헌터 와일즈",
+    "game_name_en": "Monster Hunter Wilds",
+    "detected_on": "2026-04-19"
   }
 ]
 -->
@@ -19,6 +24,7 @@
 |---|---|
 | 파이널 판타지 XVI | Final Fantasy XVI |
 | 진・삼국무쌍 ORIGINS | Dynasty Warriors: Origins |
+| 몬스터 헌터 와일즈 | Monster Hunter Wilds |
 
 > [!CAUTION]
 > 각종 MOD 사용 시 게임 실행이 불가능하거나 호환되지 않을 수 있습니다.
@@ -41,6 +47,7 @@
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
 | 검은 신화 오공 | Black Myth Wukong | Native XeFG Support | Not Supported | Not Supported |
+| 몬스터 헌터 와일즈 | Monster Hunter Wilds | Intel Arc | Not Supported | Not Supported |
 | 사이버펑크 2077 | Cyberpunk 2077 | Native XeFG Support | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 사일런트 힐 f | Silent Hill f | Intel Arc | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30/40/50 Series |
 | 진・삼국무쌍 ORIGINS | Dynasty Warriors: Origins | Intel Arc | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
