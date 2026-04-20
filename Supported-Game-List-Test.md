@@ -24,7 +24,7 @@
     "Intel": "Intel Arc Series",
     "AMD": "Radeon iGPU*",
     "NVIDIA": "Not Supported",
-    "detected_on": "2026-04-19"
+    "detected_on": "2026-04-20"
   },
   {
     "game_name_kr": "몬스터 헌터 와일즈",
@@ -32,7 +32,7 @@
     "Intel": "Intel Arc 140V",
     "AMD": "Not Supported",
     "NVIDIA": "Not Supported",
-    "detected_on": "2026-04-19"
+    "detected_on": "2026-04-20"
   }
 ]
 -->
