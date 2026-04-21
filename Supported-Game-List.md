@@ -3,22 +3,6 @@
 <!-- newly-supported-games
 [
   {
-    "game_name_kr": "파이널 판타지 XVI",
-    "game_name_en": "Final Fantasy XVI",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6000/7000 Series",
-    "NVIDIA": "RTX 20/30 Series",
-    "detected_on": "2026-04-11"
-  },
-  {
-    "game_name_kr": "진・삼국무쌍 ORIGINS",
-    "game_name_en": "Dynasty Warriors: Origins",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6000/7000 Series",
-    "NVIDIA": "RTX 20/30 Series",
-    "detected_on": "2026-04-11"
-  },
-  {
     "game_name_kr": "레드 데드 리뎀션 2",
     "game_name_en": "Red Dead Redemption 2",
     "Intel": "Intel Arc Series",
@@ -351,8 +335,6 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
-| 파이널 판타지 XVI | Final Fantasy XVI | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
-| 진・삼국무쌍 ORIGINS | Dynasty Warriors: Origins | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 레드 데드 리뎀션 2 | Red Dead Redemption 2 | Intel Arc Series | Radeon iGPU* | RTX 20/30/40 Series |
 | 몬스터 헌터 와일즈 | Monster Hunter Wilds | Intel Arc 140V | Not Supported | Not Supported |
 | 갓 오브 워 라그나로크 | God of War Ragnarok | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
