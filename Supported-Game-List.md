@@ -25,6 +25,14 @@
     "AMD": "Radeon iGPU*, RX 6000/7000 Series",
     "NVIDIA": "RTX 20/30 Series",
     "detected_on": "2026-04-26"
+  },
+  {
+    "game_name_kr": "레드 데드 리뎀션",
+    "game_name_en": "Red Dead Redemption",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6000/7000 Series",
+    "NVIDIA": "RTX 20/30 Series",
+    "detected_on": "2026-04-26"
   }
 ]
 -->
@@ -34,6 +42,7 @@
 | Samson | Samson | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | Styx: Blades of Greed | Styx: Blades of Greed | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | Windrose | Windrose | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| 레드 데드 리뎀션 | Red Dead Redemption | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 
 > [!CAUTION]
 > 각종 MOD 사용 시 게임 실행이 불가능하거나 호환되지 않을 수 있습니다.
@@ -68,6 +77,7 @@
 | 라스트 오브 어스 Part2 | The Last of Us Part II | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 라이즈 오브 더 툼 레이더 | Rise of the Tomb Raider | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30/40/50 Series |
 | 라쳇 & 클랭크: 리프트 어파트 | Ratchet & Clank: Rift Apart | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| 레드 데드 리뎀션 | Red Dead Redemption | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 레드 데드 리뎀션 2 | Red Dead Redemption 2 | Intel Arc Series | Radeon iGPU* | RTX 20/30/40 Series |
 | 렘넌트 2 | Remnant II | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 마블 스마이더맨 리마스터 | Marvel's Spider-Man Remastered | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
