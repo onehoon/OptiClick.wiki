@@ -1,3 +1,40 @@
+## 신규 지원 게임 추가 / Newly Supported Games
+
+<!-- newly-supported-games
+[
+  {
+    "game_name_kr": "Samson",
+    "game_name_en": "Samson",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6000/7000 Series",
+    "NVIDIA": "RTX 20/30 Series",
+    "detected_on": "2026-04-26"
+  },
+  {
+    "game_name_kr": "Styx: Blades of Greed",
+    "game_name_en": "Styx: Blades of Greed",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6000/7000 Series",
+    "NVIDIA": "RTX 20/30 Series",
+    "detected_on": "2026-04-26"
+  },
+  {
+    "game_name_kr": "Windrose",
+    "game_name_en": "Windrose",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6000/7000 Series",
+    "NVIDIA": "RTX 20/30 Series",
+    "detected_on": "2026-04-26"
+  }
+]
+-->
+
+| Korean Title | English Title | Intel | AMD | NVIDIA |
+|---|---|---|---|---|
+| Samson | Samson | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| Styx: Blades of Greed | Styx: Blades of Greed | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| Windrose | Windrose | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+
 > [!CAUTION]
 > 각종 MOD 사용 시 게임 실행이 불가능하거나 호환되지 않을 수 있습니다.
 > - ReShade, Special K, RenoDX 등
@@ -18,11 +55,14 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| Samson | Samson | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| Styx: Blades of Greed | Styx: Blades of Greed | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| Windrose | Windrose | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 갓 오브 워 라그나로크 | God of War Ragnarok | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 검은 신화 오공 | Black Myth Wukong | Native XeFG Support | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 고스트 오브 쓰시마 디렉터스컷 | Ghost of Tsushima Director's Cut | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 더 위쳐 3: 와일드 헌트 | The Witcher 3: Wild Hunt | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
-| 데스 스트랜딩 디렉터스컷 | Death Stranding Director's Cut | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| 데스 스트랜딩 디렉터스컷 | Death Stranding Director's Cut | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30/40/50 Series |
 | 디 얼터스 | The Alters | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 딥 락 갤럭틱 | Deep Rock Galactic | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 라스트 오브 어스 Part2 | The Last of Us Part II | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
@@ -35,7 +75,7 @@
 | 마블 스파이더맨: 마일즈 모랄레스 | Marvel's Spider-Man: Miles Morales | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 명말: 공허의 깃털 | Wuchang: Fallen Feathers | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 몬스터 헌터 와일즈 | Monster Hunter Wilds | Intel Arc 140V | Not Supported | Not Supported |
-| 몬스터헌터 스토리즈 3 엇갈린 운명 | Monster Hunter Stories 3: Twisted Reflection | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| 몬스터헌터 스토리즈 3 엇갈린 운명 | Monster Hunter Stories 3: Twisted Reflection | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30/40/50 Series |
 | 붉은사막 | Crimson Desert | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 사이버펑크 2077 | Cyberpunk 2077 | Native XeFG Support | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 사일런트 힐 2 | Silent Hill 2 | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
@@ -57,7 +97,7 @@
 | 파이널 판타지 XVI | Final Fantasy XVI | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 포르자 호라이즌 5 | Forza Horizon 5 | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 프로스트펑크 2 | Frostpunk 2 | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
-| 피의 거짓 | Lies of P | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| 피의 거짓 | Lies of P | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30/40/50 Series |
 | 호라이즌 제로던 리마스터 | Horizon Zero Dawn Remastered | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 호라이즌 포비든 웨스트 컴플리트 에디션 | Horizon Forbidden West Complete Edition | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 히트맨 암살의 세계 | Hitman: World of Assassination | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
