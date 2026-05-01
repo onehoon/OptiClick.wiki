@@ -57,6 +57,14 @@
     "AMD": "Radeon iGPU*, RX 6000/7000 Series",
     "NVIDIA": "RTX 20/30 Series",
     "detected_on": "2026-04-30"
+  },
+  {
+    "game_name_kr": "프래그마타",
+    "game_name_en": "Pragmata",
+    "Intel": "Intel Arc 140V",
+    "AMD": "Not Supported",
+    "NVIDIA": "Not Supported",
+    "detected_on": "2026-05-01"
   }
 ]
 -->
@@ -70,6 +78,7 @@
 | The Elder Scrolls IV: Oblivion Remastered | The Elder Scrolls IV: Oblivion Remastered | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 이환 | Neverness to Everness | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 연운 (스팀) | Where Winds Meet (Steam) | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| 프래그마타 | Pragmata | Intel Arc 140V | Not Supported | Not Supported |
 
 > [!CAUTION]
 > 각종 MOD 사용 시 게임 실행이 불가능하거나 호환되지 않을 수 있습니다.
@@ -137,6 +146,7 @@
 | 파이널 판타지 VII 리버스 | Final Fantasy VII Rebirth | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 파이널 판타지 XVI | Final Fantasy XVI | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 포르자 호라이즌 5 | Forza Horizon 5 | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| 프래그마타 | Pragmata | Intel Arc 140V | Not Supported | Not Supported |
 | 프로스트펑크 2 | Frostpunk 2 | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 피의 거짓 | Lies of P | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30/40/50 Series |
 | 호라이즌 제로던 리마스터 | Horizon Zero Dawn Remastered | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
