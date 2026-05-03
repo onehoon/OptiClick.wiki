@@ -45,7 +45,7 @@
   {
     "game_name_kr": "이환",
     "game_name_en": "Neverness to Everness",
-    "Intel": "Intel Arc 130V/140V/130T/140T",
+    "Intel": "Intel Arc 130V/140V/130T/140T/B570/B580",
     "AMD": "Radeon iGPU*, RX 6000/7000 Series",
     "NVIDIA": "RTX 20/30 Series",
     "detected_on": "2026-04-30"
@@ -100,7 +100,7 @@
 | Windrose | Windrose | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 레드 데드 리뎀션 | Red Dead Redemption | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | The Elder Scrolls IV: Oblivion Remastered | The Elder Scrolls IV: Oblivion Remastered | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
-| 이환 | Neverness to Everness | Intel Arc 130V/140V/130T/140T | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| 이환 | Neverness to Everness | Intel Arc 130V/140V/130T/140T/B570/B580 | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 연운 (스팀) | Where Winds Meet (Steam) | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 프래그마타 | Pragmata | Intel Arc 130V/140V/130T/140T | Not Supported | Not Supported |
 | Far Far West | Far Far West | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
@@ -167,7 +167,7 @@
 | 어바우드 | Avowed | Native XeFG Support | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 언차티드: 레거시 오브 시브즈 컬렉션 | UNCHARTED: Legacy of Thieves Collection | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30/40/50 Series |
 | 연운 (스팀) | Where Winds Meet (Steam) | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
-| 이환 | Neverness to Everness | Intel Arc 130V/140V/130T/140T | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| 이환 | Neverness to Everness | Intel Arc 130V/140V/130T/140T/B570/B580 | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 진・삼국무쌍 ORIGINS | Dynasty Warriors: Origins | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 컨트롤 | Control | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30/40/50 Series |
 | 클레르 옵스퀴르: 33 원정대 | Clair Obscur: Expedition 33 | Native XeFG Support | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
