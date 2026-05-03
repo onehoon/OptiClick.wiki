@@ -65,6 +65,30 @@
     "AMD": "Not Supported",
     "NVIDIA": "Not Supported",
     "detected_on": "2026-05-01"
+  },
+  {
+    "game_name_kr": "Far Far West",
+    "game_name_en": "Far Far West",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6000/7000 Series",
+    "NVIDIA": "RTX 20/30 Series",
+    "detected_on": "2026-05-03"
+  },
+  {
+    "game_name_kr": "High On Life 2",
+    "game_name_en": "High On Life 2",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6000/7000 Series",
+    "NVIDIA": "RTX 20/30 Series",
+    "detected_on": "2026-05-03"
+  },
+  {
+    "game_name_kr": "Industria 2",
+    "game_name_en": "Industria 2",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6000/7000 Series",
+    "NVIDIA": "RTX 20/30 Series",
+    "detected_on": "2026-05-03"
   }
 ]
 -->
@@ -79,6 +103,9 @@
 | 이환 | Neverness to Everness | Intel Arc 130V/140V/130T/140T | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 연운 (스팀) | Where Winds Meet (Steam) | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 프래그마타 | Pragmata | Intel Arc 130V/140V/130T/140T | Not Supported | Not Supported |
+| Far Far West | Far Far West | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| High On Life 2 | High On Life 2 | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| Industria 2 | Industria 2 | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 
 > [!CAUTION]
 > 각종 MOD 사용 시 게임 실행이 불가능하거나 호환되지 않을 수 있습니다.
@@ -100,6 +127,9 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| Far Far West | Far Far West | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| High On Life 2 | High On Life 2 | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| Industria 2 | Industria 2 | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | Samson | Samson | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | Styx: Blades of Greed | Styx: Blades of Greed | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | The Elder Scrolls IV: Oblivion Remastered | The Elder Scrolls IV: Oblivion Remastered | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
