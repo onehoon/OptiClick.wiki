@@ -45,7 +45,7 @@
   {
     "game_name_kr": "이환",
     "game_name_en": "Neverness to Everness",
-    "Intel": "Intel Arc 130V/140V/130T/140T/B570/B580",
+    "Intel": "Intel LunarLake, Intel PantherLake, Intel Arc B Series",
     "AMD": "Radeon iGPU*, RX 6000/7000 Series",
     "NVIDIA": "RTX 20/30 Series",
     "detected_on": "2026-04-30"
@@ -61,7 +61,7 @@
   {
     "game_name_kr": "프래그마타",
     "game_name_en": "Pragmata",
-    "Intel": "Intel Arc 130V/140V/130T/140T",
+    "Intel": "Intel LunarLake",
     "AMD": "Not Supported",
     "NVIDIA": "Not Supported",
     "detected_on": "2026-05-01"
@@ -89,6 +89,14 @@
     "AMD": "Radeon iGPU*, RX 6000/7000 Series",
     "NVIDIA": "RTX 20/30 Series",
     "detected_on": "2026-05-03"
+  },
+  {
+    "game_name_kr": "명조 (Steam)",
+    "game_name_en": "Wuthering Waves (Steam)",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6000/7000 Series",
+    "NVIDIA": "RTX 20/30 Series",
+    "detected_on": "2026-05-05"
   }
 ]
 -->
@@ -100,12 +108,13 @@
 | Windrose | Windrose | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 레드 데드 리뎀션 | Red Dead Redemption | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | The Elder Scrolls IV: Oblivion Remastered | The Elder Scrolls IV: Oblivion Remastered | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
-| 이환 | Neverness to Everness | Intel Arc 130V/140V/130T/140T/B570/B580 | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| 이환 | Neverness to Everness | Intel LunarLake, Intel PantherLake, Intel Arc B Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 연운 (스팀) | Where Winds Meet (Steam) | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
-| 프래그마타 | Pragmata | Intel Arc 130V/140V/130T/140T | Not Supported | Not Supported |
+| 프래그마타 | Pragmata | Intel LunarLake | Not Supported | Not Supported |
 | Far Far West | Far Far West | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | High On Life 2 | High On Life 2 | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | Industria 2 | Industria 2 | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| 명조 (Steam) | Wuthering Waves (Steam) | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 
 > [!CAUTION]
 > 각종 MOD 사용 시 게임 실행이 불가능하거나 호환되지 않을 수 있습니다.
@@ -152,9 +161,10 @@
 | 마블 스파이더맨2 | Marvel's Spider-Man 2 | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 마블 스파이더맨: 마일즈 모랄레스 | Marvel's Spider-Man: Miles Morales | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 명말: 공허의 깃털 | Wuchang: Fallen Feathers | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
-| 몬스터 헌터 와일즈 | Monster Hunter Wilds | Intel Arc 140V | Not Supported | Not Supported |
+| 명조 (Steam) | Wuthering Waves (Steam) | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| 몬스터 헌터 와일즈 | Monster Hunter Wilds | Intel LunarLake | Not Supported | Not Supported |
 | 몬스터헌터 스토리즈 3 엇갈린 운명 | Monster Hunter Stories 3: Twisted Reflection | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30/40/50 Series |
-| 붉은사막 | Crimson Desert | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| 붉은사막 | Crimson Desert | Native XeFG Support | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 사이버펑크 2077 | Cyberpunk 2077 | Native XeFG Support | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 사일런트 힐 2 | Silent Hill 2 | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 사일런트 힐 f | Silent Hill f | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30/40/50 Series |
@@ -167,7 +177,7 @@
 | 어바우드 | Avowed | Native XeFG Support | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 언차티드: 레거시 오브 시브즈 컬렉션 | UNCHARTED: Legacy of Thieves Collection | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30/40/50 Series |
 | 연운 (스팀) | Where Winds Meet (Steam) | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
-| 이환 | Neverness to Everness | Intel Arc 130V/140V/130T/140T/B570/B580 | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
+| 이환 | Neverness to Everness | Intel LunarLake, Intel PantherLake, Intel Arc B Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 진・삼국무쌍 ORIGINS | Dynasty Warriors: Origins | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 컨트롤 | Control | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30/40/50 Series |
 | 클레르 옵스퀴르: 33 원정대 | Clair Obscur: Expedition 33 | Native XeFG Support | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
@@ -176,7 +186,7 @@
 | 파이널 판타지 VII 리버스 | Final Fantasy VII Rebirth | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 파이널 판타지 XVI | Final Fantasy XVI | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 포르자 호라이즌 5 | Forza Horizon 5 | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
-| 프래그마타 | Pragmata | Intel Arc 130V/140V/130T/140T | Not Supported | Not Supported |
+| 프래그마타 | Pragmata | Intel LunarLake | Not Supported | Not Supported |
 | 프로스트펑크 2 | Frostpunk 2 | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 피의 거짓 | Lies of P | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30/40/50 Series |
 | 호라이즌 제로던 리마스터 | Horizon Zero Dawn Remastered | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
