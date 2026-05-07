@@ -105,6 +105,14 @@
     "AMD": "Radeon iGPU*, RX 6000/7000/9000 Series",
     "NVIDIA": "RTX 20/30 Series",
     "detected_on": "2026-05-07"
+  },
+  {
+    "game_name_kr": "Dead as Disco",
+    "game_name_en": "Dead as Disco",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6000/7000/9000 Series",
+    "NVIDIA": "RTX 20/30 Series",
+    "detected_on": "2026-05-07"
   }
 ]
 -->
@@ -124,6 +132,7 @@
 | Industria 2 | Industria 2 | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | 명조 (Steam) | Wuthering Waves (Steam) | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | 인조이 | inZOI | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
+| Dead as Disco | Dead as Disco | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 
 > [!CAUTION]
 > 각종 MOD 사용 시 게임 실행이 불가능하거나 호환되지 않을 수 있습니다.
@@ -145,6 +154,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| Dead as Disco | Dead as Disco | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | Far Far West | Far Far West | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | High On Life 2 | High On Life 2 | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | Industria 2 | Industria 2 | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
