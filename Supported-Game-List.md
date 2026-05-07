@@ -97,6 +97,14 @@
     "AMD": "Radeon iGPU*, RX 6000/7000/9000 Series",
     "NVIDIA": "RTX 20/30 Series",
     "detected_on": "2026-05-05"
+  },
+  {
+    "game_name_kr": "인조이",
+    "game_name_en": "inZOI",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6000/7000/9000 Series",
+    "NVIDIA": "RTX 20/30 Series",
+    "detected_on": "2026-05-07"
   }
 ]
 -->
@@ -115,6 +123,7 @@
 | High On Life 2 | High On Life 2 | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | Industria 2 | Industria 2 | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | 명조 (Steam) | Wuthering Waves (Steam) | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
+| 인조이 | inZOI | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 
 > [!CAUTION]
 > 각종 MOD 사용 시 게임 실행이 불가능하거나 호환되지 않을 수 있습니다.
@@ -131,8 +140,8 @@
 > OptiScaler may not work properly depending on your PC environment.
 
 > [!NOTE]
-> AMD Radeon iGPU* in this list refers to Radeon 780M, 880M, 890M, and 8060S.
-> 이 리스트에서 AMD Radeon iGPU* 지원은 Radeon 780M, 880M, 890M, 8060S를 의미합니다.
+> AMD Radeon iGPU* in this list refers to Radeon 780M, 880M, 890M, 8050S, and 8060S.
+> 이 리스트에서 AMD Radeon iGPU* 지원은 Radeon 780M, 880M, 890M, 8050S, 8060S를 의미합니다.
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
@@ -178,6 +187,7 @@
 | 언차티드: 레거시 오브 시브즈 컬렉션 | UNCHARTED: Legacy of Thieves Collection | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30/40/50 Series |
 | 연운 (스팀) | Where Winds Meet (Steam) | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | 이환 | Neverness to Everness | Intel LunarLake, Intel PantherLake, Intel Arc B Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
+| 인조이 | inZOI | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | 진・삼국무쌍 ORIGINS | Dynasty Warriors: Origins | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | 컨트롤 | Control | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30/40/50 Series |
 | 클레르 옵스퀴르: 33 원정대 | Clair Obscur: Expedition 33 | Native XeFG Support | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
