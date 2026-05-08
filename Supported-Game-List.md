@@ -183,7 +183,7 @@
 | 명조 (Steam) | Wuthering Waves (Steam) | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | 몬스터 헌터 와일즈 | Monster Hunter Wilds | Intel LunarLake | Not Supported | Not Supported |
 | 몬스터헌터 스토리즈 3 엇갈린 운명 | Monster Hunter Stories 3: Twisted Reflection | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30/40/50 Series |
-| 붉은사막 | Crimson Desert | Native XeFG Support | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
+| 붉은사막 | Crimson Desert | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | 사이버펑크 2077 | Cyberpunk 2077 | Native XeFG Support | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | 사일런트 힐 2 | Silent Hill 2 | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 사일런트 힐 f | Silent Hill f | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30/40/50 Series |
