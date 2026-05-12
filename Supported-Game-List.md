@@ -3,36 +3,36 @@
 <!-- newly-supported-games
 [
   {
-    "game_name_kr": "The Elder Scrolls IV: Oblivion Remastered",
-    "game_name_en": "The Elder Scrolls IV: Oblivion Remastered",
+    "game_name_kr": "포르자 호라이즌 6",
+    "game_name_en": "Forza Horizon 6",
     "Intel": "Intel Arc Series",
     "AMD": "Radeon iGPU*, RX 6000/7000/9000 Series",
     "NVIDIA": "RTX 20/30 Series",
-    "detected_on": "2026-04-28"
+    "detected_on": "2026-05-12"
   },
   {
-    "game_name_kr": "이환",
-    "game_name_en": "Neverness to Everness",
-    "Intel": "Intel LunarLake, Intel PantherLake, Intel Arc B Series",
-    "AMD": "Radeon iGPU*, RX 6000/7000/9000 Series",
-    "NVIDIA": "RTX 20/30 Series",
-    "detected_on": "2026-04-30"
-  },
-  {
-    "game_name_kr": "연운 (스팀)",
-    "game_name_en": "Where Winds Meet (Steam)",
+    "game_name_kr": "Dead as Disco",
+    "game_name_en": "Dead as Disco",
     "Intel": "Intel Arc Series",
     "AMD": "Radeon iGPU*, RX 6000/7000/9000 Series",
     "NVIDIA": "RTX 20/30 Series",
-    "detected_on": "2026-04-30"
+    "detected_on": "2026-05-07"
   },
   {
-    "game_name_kr": "프래그마타",
-    "game_name_en": "Pragmata",
-    "Intel": "Intel LunarLake",
-    "AMD": "Not Supported",
-    "NVIDIA": "Not Supported",
-    "detected_on": "2026-05-01"
+    "game_name_kr": "인조이",
+    "game_name_en": "inZOI",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6000/7000/9000 Series",
+    "NVIDIA": "RTX 20/30 Series",
+    "detected_on": "2026-05-07"
+  },
+  {
+    "game_name_kr": "명조 (Steam)",
+    "game_name_en": "Wuthering Waves (Steam)",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6000/7000/9000 Series",
+    "NVIDIA": "RTX 20/30 Series",
+    "detected_on": "2026-05-05"
   },
   {
     "game_name_kr": "Far Far West",
@@ -59,53 +59,53 @@
     "detected_on": "2026-05-03"
   },
   {
-    "game_name_kr": "명조 (Steam)",
-    "game_name_en": "Wuthering Waves (Steam)",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6000/7000/9000 Series",
-    "NVIDIA": "RTX 20/30 Series",
-    "detected_on": "2026-05-05"
+    "game_name_kr": "프래그마타",
+    "game_name_en": "Pragmata",
+    "Intel": "Intel LunarLake",
+    "AMD": "Not Supported",
+    "NVIDIA": "Not Supported",
+    "detected_on": "2026-05-01"
   },
   {
-    "game_name_kr": "인조이",
-    "game_name_en": "inZOI",
+    "game_name_kr": "연운 (스팀)",
+    "game_name_en": "Where Winds Meet (Steam)",
     "Intel": "Intel Arc Series",
     "AMD": "Radeon iGPU*, RX 6000/7000/9000 Series",
     "NVIDIA": "RTX 20/30 Series",
-    "detected_on": "2026-05-07"
+    "detected_on": "2026-04-30"
   },
   {
-    "game_name_kr": "Dead as Disco",
-    "game_name_en": "Dead as Disco",
-    "Intel": "Intel Arc Series",
+    "game_name_kr": "이환",
+    "game_name_en": "Neverness to Everness",
+    "Intel": "Intel LunarLake, Intel PantherLake, Intel Arc B Series",
     "AMD": "Radeon iGPU*, RX 6000/7000/9000 Series",
     "NVIDIA": "RTX 20/30 Series",
-    "detected_on": "2026-05-07"
+    "detected_on": "2026-04-30"
   },
   {
-    "game_name_kr": "포르자 호라이즌 6",
-    "game_name_en": "Forza Horizon 6",
+    "game_name_kr": "The Elder Scrolls IV: Oblivion Remastered",
+    "game_name_en": "The Elder Scrolls IV: Oblivion Remastered",
     "Intel": "Intel Arc Series",
     "AMD": "Radeon iGPU*, RX 6000/7000/9000 Series",
     "NVIDIA": "RTX 20/30 Series",
-    "detected_on": "2026-05-12"
+    "detected_on": "2026-04-28"
   }
 ]
 -->
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
-| The Elder Scrolls IV: Oblivion Remastered | The Elder Scrolls IV: Oblivion Remastered | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
-| 이환 | Neverness to Everness | Intel LunarLake, Intel PantherLake, Intel Arc B Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
-| 연운 (스팀) | Where Winds Meet (Steam) | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
-| 프래그마타 | Pragmata | Intel LunarLake | Not Supported | Not Supported |
+| 포르자 호라이즌 6 | Forza Horizon 6 | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
+| Dead as Disco | Dead as Disco | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
+| 인조이 | inZOI | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
+| 명조 (Steam) | Wuthering Waves (Steam) | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | Far Far West | Far Far West | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | High On Life 2 | High On Life 2 | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | Industria 2 | Industria 2 | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
-| 명조 (Steam) | Wuthering Waves (Steam) | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
-| 인조이 | inZOI | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
-| Dead as Disco | Dead as Disco | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
-| 포르자 호라이즌 6 | Forza Horizon 6 | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
+| 프래그마타 | Pragmata | Intel LunarLake | Not Supported | Not Supported |
+| 연운 (스팀) | Where Winds Meet (Steam) | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
+| 이환 | Neverness to Everness | Intel LunarLake, Intel PantherLake, Intel Arc B Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
+| The Elder Scrolls IV: Oblivion Remastered | The Elder Scrolls IV: Oblivion Remastered | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 
 > [!CAUTION]
 > 각종 MOD 사용 시 게임 실행이 불가능하거나 호환되지 않을 수 있습니다.
