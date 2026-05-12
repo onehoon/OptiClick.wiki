@@ -130,11 +130,9 @@
 | Dead as Disco | Dead as Disco | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | Far Far West | Far Far West | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | High On Life 2 | High On Life 2 | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
-| High On Life 2 | High On Life 2 | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | Industria 2 | Industria 2 | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | Samson | Samson | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | Styx: Blades of Greed | Styx: Blades of Greed | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
-| The Elder Scrolls IV: Oblivion Remastered | The Elder Scrolls IV: Oblivion Remastered | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | The Elder Scrolls IV: Oblivion Remastered | The Elder Scrolls IV: Oblivion Remastered | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | Windrose | Windrose | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | 갓 오브 워 라그나로크 | God of War Ragnarok | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
