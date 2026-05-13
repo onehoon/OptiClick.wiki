@@ -89,14 +89,6 @@
     "AMD": "Radeon iGPU*, RX 6000/7000/9000 Series",
     "NVIDIA": "RTX 20/30 Series",
     "detected_on": "2026-04-30"
-  },
-  {
-    "game_name_kr": "The Elder Scrolls IV: Oblivion Remastered",
-    "game_name_en": "The Elder Scrolls IV: Oblivion Remastered",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6000/7000/9000 Series",
-    "NVIDIA": "RTX 20/30 Series",
-    "detected_on": "2026-04-28"
   }
 ]
 -->
@@ -114,7 +106,6 @@
 | 프래그마타 | Pragmata | Intel LunarLake | Not Supported | Not Supported |
 | 연운 (스팀) | Where Winds Meet (Steam) | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | 이환 | Neverness to Everness | Intel LunarLake, Intel PantherLake, Intel Arc B Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
-| The Elder Scrolls IV: Oblivion Remastered | The Elder Scrolls IV: Oblivion Remastered | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 
 > [!CAUTION]
 > 각종 MOD 사용 시 게임 실행이 불가능하거나 호환되지 않을 수 있습니다.
