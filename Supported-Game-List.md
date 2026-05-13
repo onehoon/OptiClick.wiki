@@ -165,7 +165,7 @@
 | 스토커 2 : 초르노빌의 심장 | S.T.A.L.K.E.R. 2: Heart of Chornobyl | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | 아바타: 프론티어 오브 판도라 | Avatar: Frontiers of Pandora | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | 앨런 웨이크 2 | Alan Wake 2 | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
-| 어바우드 | Avowed | Native XeFG Support | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
+| 어바우드 | Avowed | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | 언차티드: 레거시 오브 시브즈 컬렉션 | UNCHARTED: Legacy of Thieves Collection | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30/40/50 Series |
 | 연운 (스팀) | Where Winds Meet (Steam) | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | 이환 | Neverness to Everness | Intel LunarLake, Intel PantherLake, Intel Arc B Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
