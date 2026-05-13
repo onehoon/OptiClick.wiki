@@ -1,6 +1,6 @@
 ﻿# OptiClick Wiki
 
-OptiClick is an unofficial helper app for OptiScaler.
+OptiClick is an unofficial installer for OptiScaler.
 
 ## 한국어
 
