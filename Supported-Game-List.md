@@ -136,7 +136,7 @@
 | The Elder Scrolls IV: Oblivion Remastered | The Elder Scrolls IV: Oblivion Remastered | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | Windrose | Windrose | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | 갓 오브 워 라그나로크 | God of War Ragnarok | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
-| 검은 신화 오공 | Black Myth Wukong | Native XeFG Support | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
+| 검은 신화 오공 | Black Myth Wukong | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | 고스트 오브 쓰시마 디렉터스컷 | Ghost of Tsushima Director's Cut | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | 더 위쳐 3: 와일드 헌트 | The Witcher 3: Wild Hunt | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | 데스 스트랜딩 디렉터스컷 | Death Stranding Director's Cut | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30/40/50 Series |
@@ -156,7 +156,7 @@
 | 몬스터 헌터 와일즈 | Monster Hunter Wilds | Intel LunarLake | Not Supported | Not Supported |
 | 몬스터헌터 스토리즈 3 엇갈린 운명 | Monster Hunter Stories 3: Twisted Reflection | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30/40/50 Series |
 | 붉은사막 | Crimson Desert | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
-| 사이버펑크 2077 | Cyberpunk 2077 | Native XeFG Support | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
+| 사이버펑크 2077 | Cyberpunk 2077 | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | 사일런트 힐 2 | Silent Hill 2 | Intel Arc Series | Radeon iGPU*, RX 6000/7000 Series | RTX 20/30 Series |
 | 사일런트 힐 f | Silent Hill f | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30/40/50 Series |
 | 스타워즈 제다이 서바이버 | STAR WARS Jedi: Survivor | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
@@ -172,7 +172,7 @@
 | 인조이 | inZOI | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | 진・삼국무쌍 ORIGINS | Dynasty Warriors: Origins | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | 컨트롤 | Control | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30/40/50 Series |
-| 클레르 옵스퀴르: 33 원정대 | Clair Obscur: Expedition 33 | Native XeFG Support | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
+| 클레르 옵스퀴르: 33 원정대 | Clair Obscur: Expedition 33 | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | 킹덤컴 딜리버런스2 | Kingdom Come: Deliverance II | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30/40/50 Series |
 | 타이탄 퀘스트 2 | Titan Quest II | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | 파이널 판타지 VII 리버스 | Final Fantasy VII Rebirth | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
