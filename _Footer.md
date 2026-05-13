@@ -1,4 +1,3 @@
-﻿---
 - [Supported Game List](Supported-Game-List)
 - [OptiScaler GitHub](https://github.com/optiscaler/OptiScaler)
 - [Report an Issue](https://github.com/onehoon/OptiClick/issues)
