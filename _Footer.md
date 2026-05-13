@@ -1,4 +1,8 @@
-## [Supported Games List (지원 게임 리스트)](https://github.com/onehoon/OptiScalerInstaller/wiki/Supported-Game-List)
+﻿---
 
+OptiClick은 OptiScaler를 더 쉽게 설치하고 설정하기 위한 비공식 도우미 앱입니다.  
+OptiClick is an unofficial helper app for OptiScaler.
 
-## [한국어 세부 기능 및 사용 가이드](https://github.com/onehoon/OptiScalerInstaller/wiki/%ED%95%9C%EA%B5%AD%EC%96%B4-%EC%84%B8%EB%B6%80-%EA%B8%B0%EB%8A%A5-%EB%B0%8F-%EC%82%AC%EC%9A%A9-%EA%B0%80%EC%9D%B4%EB%93%9C)
+- [Supported Game List](Supported-Game-List)
+- [OptiScaler GitHub](https://github.com/optiscaler/OptiScaler)
+- [Report an Issue](https://github.com/onehoon/OptiClick/issues)
