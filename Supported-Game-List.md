@@ -73,22 +73,6 @@
     "AMD": "Not Supported",
     "NVIDIA": "Not Supported",
     "detected_on": "2026-05-01"
-  },
-  {
-    "game_name_kr": "연운 (스팀)",
-    "game_name_en": "Where Winds Meet (Steam)",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-04-30"
-  },
-  {
-    "game_name_kr": "이환",
-    "game_name_en": "Neverness to Everness",
-    "Intel": "Intel Lunar Lake, Panther Lake, Arc B Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-04-30"
   }
 ]
 -->
@@ -104,8 +88,6 @@
 | High On Life 2 | High On Life 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Industria 2 | Industria 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 프래그마타 | Pragmata | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
-| 연운 (스팀) | Where Winds Meet (Steam) | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 이환 | Neverness to Everness | Intel Lunar Lake, Panther Lake, Arc B Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 
 > [!CAUTION]
 > 각종 MOD 사용 시 게임 실행이 불가능하거나 호환되지 않을 수 있습니다.
