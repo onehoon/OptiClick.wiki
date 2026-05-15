@@ -11,14 +11,6 @@
     "detected_on": "2026-05-13"
   },
   {
-    "game_name_kr": "포르자 호라이즌 6",
-    "game_name_en": "Forza Horizon 6",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-05-12"
-  },
-  {
     "game_name_kr": "Dead as Disco",
     "game_name_en": "Dead as Disco",
     "Intel": "Intel Arc Series",
