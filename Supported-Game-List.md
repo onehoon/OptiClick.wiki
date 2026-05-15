@@ -173,7 +173,7 @@
 | 인조이 | inZOI | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | 진・삼국무쌍 ORIGINS | Dynasty Warriors: Origins | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | 컨트롤 | Control | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30/40/50 Series |
-| 클레르 옵스퀴르: 33 원정대 | Clair Obscur: Expedition 33 | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
+| 클레르 옵스퀴르: 33 원정대 | Clair Obscur: Expedition 33 | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30/40/50 Series |
 | 킹덤컴 딜리버런스2 | Kingdom Come: Deliverance II | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30/40/50 Series |
 | 타이탄 퀘스트 2 | Titan Quest II | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
 | 파이널 판타지 VII 리버스 | Final Fantasy VII Rebirth | Intel Arc Series | Radeon iGPU*, RX 6000/7000/9000 Series | RTX 20/30 Series |
