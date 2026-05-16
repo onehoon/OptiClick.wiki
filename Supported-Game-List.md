@@ -73,14 +73,6 @@
     "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
     "NVIDIA": "RTX 20/30/40/50 Series",
     "detected_on": "2026-05-03"
-  },
-  {
-    "game_name_kr": "프래그마타",
-    "game_name_en": "Pragmata",
-    "Intel": "Intel Lunar Lake, Panther Lake",
-    "AMD": "Not Supported",
-    "NVIDIA": "Not Supported",
-    "detected_on": "2026-05-01"
   }
 ]
 -->
@@ -96,7 +88,6 @@
 | Far Far West | Far Far West | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | High On Life 2 | High On Life 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Industria 2 | Industria 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 프래그마타 | Pragmata | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
 
 > [!CAUTION]
 > 각종 MOD 사용 시 게임 실행이 불가능하거나 호환되지 않을 수 있습니다.
