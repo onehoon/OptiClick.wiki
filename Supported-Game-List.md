@@ -148,7 +148,7 @@
 | 명말: 공허의 깃털 | Wuchang: Fallen Feathers | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 명조 (Steam) | Wuthering Waves (Steam) | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 몬스터 헌터 와일즈 | Monster Hunter Wilds | Intel Lunar Lake | Not Supported | Not Supported |
-| 몬스터헌터 스토리즈 3 엇갈린 운명 | Monster Hunter Stories 3: Twisted Reflection | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
+| 몬스터헌터 스토리즈 3 엇갈린 운명 | Monster Hunter Stories 3: Twisted Reflection | Intel Lunar Lake | Not Supported | Not Supported |
 | 붉은사막 | Crimson Desert | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 사이버펑크 2077 | Cyberpunk 2077 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 사일런트 힐 2 | Silent Hill 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -174,7 +174,7 @@
 | 팰월드 | Palworld | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 포르자 호라이즌 5 | Forza Horizon 5 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 포르자 호라이즌 6 | Forza Horizon 6 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 프래그마타 | Pragmata | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
+| 프래그마타 | Pragmata | Intel Lunar Lake | Not Supported | Not Supported |
 | 프로스트펑크 2 | Frostpunk 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 피의 거짓 | Lies of P | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 호라이즌 제로던 리마스터 | Horizon Zero Dawn Remastered | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
