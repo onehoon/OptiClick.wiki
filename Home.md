@@ -1,12 +1,11 @@
 ﻿# OptiClick Wiki
 
-- OptiClick은 OptiScaler를 더 쉽게 설치하고 설정하기 위한 비공식 도우미 앱입니다.
-- OptiClick is an unofficial installer for OptiScaler.
-
+- OptiClick은 OptiScaler 설치와 설정을 쉽게 도와주는 비공식 인스톨러 앱입니다.  
+- OptiClick is an unofficial app for installing and configuring OptiScaler more easily.
 ## 한국어
 
-- [한국어 세부 기능 및 사용 가이드](한국어-세부-기능-및-사용-가이드)
-- [Supported Game List](Supported-Game-List)
+- [한국어 사용 가이드](한국어-세부-기능-및-사용-가이드)
+- [지원 게임 리스트](Supported-Game-List)
 
 ## English
 
