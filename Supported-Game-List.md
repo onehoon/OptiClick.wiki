@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "닌자 가이덴 4",
+    "game_name_en": "NINJA GAIDEN 4",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-05-22"
+  },
+  {
     "game_name_kr": "크로노스: 더 뉴 던",
     "game_name_en": "Cronos: The New Dawn",
     "Intel": "Intel Arc Series",
@@ -71,6 +79,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| 닌자 가이덴 4 | NINJA GAIDEN 4 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 크로노스: 더 뉴 던 | Cronos: The New Dawn | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 헬 이즈 어스 | Hell is Us | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 팰월드 | Palworld | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -114,6 +123,7 @@
 | 갓 오브 워 라그나로크 | God of War Ragnarok | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 검은 신화 오공 | Black Myth Wukong | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 고스트 오브 쓰시마 디렉터스컷 | Ghost of Tsushima Director's Cut | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 닌자 가이덴 4 | NINJA GAIDEN 4 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 더 위쳐 3: 와일드 헌트 | The Witcher 3: Wild Hunt | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 데스 스트랜딩 디렉터스컷 | Death Stranding Director's Cut | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 디 얼터스 | The Alters | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
