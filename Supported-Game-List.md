@@ -3,14 +3,6 @@
 <!-- newly-supported-games
 [
   {
-    "game_name_kr": "메탈 기어 솔리드 Δ: 스네이크 이터",
-    "game_name_en": "Metal Gear Solid Delta: Snake Eater",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-05-25"
-  },
-  {
     "game_name_kr": "메탈 기어 솔리드 델타: 스네이크 이터",
     "game_name_en": "METAL GEAR SOLID Δ: SNAKE EATER",
     "Intel": "Intel Arc Series",
