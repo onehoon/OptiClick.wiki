@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "007 퍼스트 라이트 [Experimental]",
+    "game_name_en": "007 First Light [Experimental]",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-05-28"
+  },
+  {
     "game_name_kr": "메탈 기어 솔리드 델타: 스네이크 이터",
     "game_name_en": "METAL GEAR SOLID Δ: SNAKE EATER",
     "Intel": "Intel Arc Series",
@@ -87,6 +95,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| 007 퍼스트 라이트 [Experimental] | 007 First Light [Experimental] | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 메탈 기어 솔리드 델타: 스네이크 이터 | METAL GEAR SOLID Δ: SNAKE EATER | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | LEGO® Batman™: 레거시 오브 더 다크나이트 | LEGO® Batman™: Legacy of the Dark Knight | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 마피아: 올드 컨트리 | Mafia: The Old Country | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -119,6 +128,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| 007 퍼스트 라이트 [Experimental] | 007 First Light [Experimental] | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Dead as Disco | Dead as Disco | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Directive 8020 | Directive 8020 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Far Far West | Far Far West | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
