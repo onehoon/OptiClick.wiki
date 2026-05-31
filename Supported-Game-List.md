@@ -117,6 +117,967 @@
 > AMD Radeon iGPU* in this list refers to Radeon 780M, 880M, 890M, 8050S, and 8060S.
 > 이 리스트에서 AMD Radeon iGPU* 지원은 Radeon 780M, 880M, 890M, 8050S, 8060S를 의미합니다.
 
+<!-- opticlick-supported-games-meta
+{
+  "schema_version": 1,
+  "generated_on": "2026-05-31",
+  "games": [
+    {
+      "game_name_kr": "007 퍼스트 라이트 [Experimental]",
+      "game_name_en": "007 First Light [Experimental]",
+      "game_id": "oo7FL",
+      "game_ids": [
+        "oo7FL"
+      ],
+      "cover_steam_app_id": "3768760",
+      "cover_steam_app_ids": [
+        "3768760"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "Dead as Disco",
+      "game_name_en": "Dead as Disco",
+      "game_id": "DeadasDisco",
+      "game_ids": [
+        "DeadasDisco"
+      ],
+      "cover_steam_app_id": "3404260",
+      "cover_steam_app_ids": [
+        "3404260"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "Directive 8020",
+      "game_name_en": "Directive 8020",
+      "game_id": "Directive8020",
+      "game_ids": [
+        "Directive8020"
+      ],
+      "cover_steam_app_id": "2255370",
+      "cover_steam_app_ids": [
+        "2255370"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "Far Far West",
+      "game_name_en": "Far Far West",
+      "game_id": "FFWEST",
+      "game_ids": [
+        "FFWEST"
+      ],
+      "cover_steam_app_id": "3124540",
+      "cover_steam_app_ids": [
+        "3124540"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "High On Life 2",
+      "game_name_en": "High On Life 2",
+      "game_id": "HighOnLife2",
+      "game_ids": [
+        "HighOnLife2"
+      ],
+      "cover_steam_app_id": "2069250",
+      "cover_steam_app_ids": [
+        "2069250"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "Industria 2",
+      "game_name_en": "Industria 2",
+      "game_id": "Industria2",
+      "game_ids": [
+        "Industria2"
+      ],
+      "cover_steam_app_id": "2154070",
+      "cover_steam_app_ids": [
+        "2154070"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "LEGO® Batman™: 레거시 오브 더 다크나이트",
+      "game_name_en": "LEGO® Batman™: Legacy of the Dark Knight",
+      "game_id": "legoldk",
+      "game_ids": [
+        "legoldk"
+      ],
+      "cover_steam_app_id": "2215200",
+      "cover_steam_app_ids": [
+        "2215200"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "Samson",
+      "game_name_en": "Samson",
+      "game_id": "Samson",
+      "game_ids": [
+        "Samson"
+      ],
+      "cover_steam_app_id": "3634520",
+      "cover_steam_app_ids": [
+        "3634520"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "Styx: Blades of Greed",
+      "game_name_en": "Styx: Blades of Greed",
+      "game_id": "Styx",
+      "game_ids": [
+        "Styx"
+      ],
+      "cover_steam_app_id": "3290690",
+      "cover_steam_app_ids": [
+        "3290690"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "The Elder Scrolls IV: Oblivion Remastered",
+      "game_name_en": "The Elder Scrolls IV: Oblivion Remastered",
+      "game_id": "oblivion",
+      "game_ids": [
+        "oblivion"
+      ],
+      "cover_steam_app_id": "2623190",
+      "cover_steam_app_ids": [
+        "2623190"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "The Outer Worlds 2",
+      "game_name_en": "The Outer Worlds 2",
+      "game_id": "TOW2",
+      "game_ids": [
+        "TOW2"
+      ],
+      "cover_steam_app_id": "1449110",
+      "cover_steam_app_ids": [
+        "1449110"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "Windrose",
+      "game_name_en": "Windrose",
+      "game_id": "Windrose",
+      "game_ids": [
+        "Windrose"
+      ],
+      "cover_steam_app_id": "3041230",
+      "cover_steam_app_ids": [
+        "3041230"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "갓 오브 워 라그나로크",
+      "game_name_en": "God of War Ragnarok",
+      "game_id": "GOWR",
+      "game_ids": [
+        "GOWR"
+      ],
+      "cover_steam_app_id": "2322010",
+      "cover_steam_app_ids": [
+        "2322010"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "검은 신화 오공",
+      "game_name_en": "Black Myth Wukong",
+      "game_id": "BMW",
+      "game_ids": [
+        "BMW"
+      ],
+      "cover_steam_app_id": "2358720",
+      "cover_steam_app_ids": [
+        "2358720"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "고스트 오브 쓰시마 디렉터스컷",
+      "game_name_en": "Ghost of Tsushima Director's Cut",
+      "game_id": "GOT",
+      "game_ids": [
+        "GOT"
+      ],
+      "cover_steam_app_id": "2215430",
+      "cover_steam_app_ids": [
+        "2215430"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "닌자 가이덴 4",
+      "game_name_en": "NINJA GAIDEN 4",
+      "game_id": "NG4",
+      "game_ids": [
+        "NG4"
+      ],
+      "cover_steam_app_id": "2627260",
+      "cover_steam_app_ids": [
+        "2627260"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "더 위쳐 3: 와일드 헌트",
+      "game_name_en": "The Witcher 3: Wild Hunt",
+      "game_id": "TW3",
+      "game_ids": [
+        "TW3"
+      ],
+      "cover_steam_app_id": "292030",
+      "cover_steam_app_ids": [
+        "292030"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "데스 스트랜딩 디렉터스컷",
+      "game_name_en": "Death Stranding Director's Cut",
+      "game_id": "DSD",
+      "game_ids": [
+        "DSD"
+      ],
+      "cover_steam_app_id": "1850570",
+      "cover_steam_app_ids": [
+        "1850570"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "디 얼터스",
+      "game_name_en": "The Alters",
+      "game_id": "TheAlters",
+      "game_ids": [
+        "TheAlters"
+      ],
+      "cover_steam_app_id": "1601570",
+      "cover_steam_app_ids": [
+        "1601570"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "딥 락 갤럭틱",
+      "game_name_en": "Deep Rock Galactic",
+      "game_id": "DRG",
+      "game_ids": [
+        "DRG"
+      ],
+      "cover_steam_app_id": "548430",
+      "cover_steam_app_ids": [
+        "548430"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "라스트 오브 어스 Part2",
+      "game_name_en": "The Last of Us Part II",
+      "game_id": "TLOU2",
+      "game_ids": [
+        "TLOU2"
+      ],
+      "cover_steam_app_id": "2531310",
+      "cover_steam_app_ids": [
+        "2531310"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "라이즈 오브 더 툼 레이더",
+      "game_name_en": "Rise of the Tomb Raider",
+      "game_id": "ROTTR",
+      "game_ids": [
+        "ROTTR"
+      ],
+      "cover_steam_app_id": "391220",
+      "cover_steam_app_ids": [
+        "391220"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "라쳇 & 클랭크: 리프트 어파트",
+      "game_name_en": "Ratchet & Clank: Rift Apart",
+      "game_id": "RiftApart",
+      "game_ids": [
+        "RiftApart"
+      ],
+      "cover_steam_app_id": "1895880",
+      "cover_steam_app_ids": [
+        "1895880"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "레드 데드 리뎀션",
+      "game_name_en": "Red Dead Redemption",
+      "game_id": "RDR1",
+      "game_ids": [
+        "RDR1"
+      ],
+      "cover_steam_app_id": "2668510",
+      "cover_steam_app_ids": [
+        "2668510"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "레드 데드 리뎀션 2",
+      "game_name_en": "Red Dead Redemption 2",
+      "game_id": "RDR2",
+      "game_ids": [
+        "RDR2"
+      ],
+      "cover_steam_app_id": "1174180",
+      "cover_steam_app_ids": [
+        "1174180"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "렘넌트 2",
+      "game_name_en": "Remnant II",
+      "game_id": "Remnant2",
+      "game_ids": [
+        "Remnant2"
+      ],
+      "cover_steam_app_id": "1282100",
+      "cover_steam_app_ids": [
+        "1282100"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "마블 스파이더맨 리마스터",
+      "game_name_en": "Marvel's Spider-Man Remastered",
+      "game_id": "SMR",
+      "game_ids": [
+        "SMR"
+      ],
+      "cover_steam_app_id": "1817070",
+      "cover_steam_app_ids": [
+        "1817070"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "마블 스파이더맨2",
+      "game_name_en": "Marvel's Spider-Man 2",
+      "game_id": "SM2",
+      "game_ids": [
+        "SM2"
+      ],
+      "cover_steam_app_id": "2651280",
+      "cover_steam_app_ids": [
+        "2651280"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "마블 스파이더맨: 마일즈 모랄레스",
+      "game_name_en": "Marvel's Spider-Man: Miles Morales",
+      "game_id": "Morales",
+      "game_ids": [
+        "Morales"
+      ],
+      "cover_steam_app_id": "1817190",
+      "cover_steam_app_ids": [
+        "1817190"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "마피아: 올드 컨트리",
+      "game_name_en": "Mafia: The Old Country",
+      "game_id": "mafiaoc",
+      "game_ids": [
+        "mafiaoc"
+      ],
+      "cover_steam_app_id": "1941540",
+      "cover_steam_app_ids": [
+        "1941540"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "메탈 기어 솔리드 델타: 스네이크 이터",
+      "game_name_en": "METAL GEAR SOLID Δ: SNAKE EATER",
+      "game_id": "MGSD",
+      "game_ids": [
+        "MGSD"
+      ],
+      "cover_steam_app_id": "2417610",
+      "cover_steam_app_ids": [
+        "2417610"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "명말: 공허의 깃털",
+      "game_name_en": "Wuchang: Fallen Feathers",
+      "game_id": "Wuchang",
+      "game_ids": [
+        "Wuchang"
+      ],
+      "cover_steam_app_id": "2277560",
+      "cover_steam_app_ids": [
+        "2277560"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "명조 (Steam)",
+      "game_name_en": "Wuthering Waves (Steam)",
+      "game_id": "WUWA",
+      "game_ids": [
+        "WUWA"
+      ],
+      "cover_steam_app_id": "3513350",
+      "cover_steam_app_ids": [
+        "3513350"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "몬스터 헌터 와일즈",
+      "game_name_en": "Monster Hunter Wilds",
+      "game_id": "MHW",
+      "game_ids": [
+        "MHW"
+      ],
+      "cover_steam_app_id": "2246340",
+      "cover_steam_app_ids": [
+        "2246340"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "몬스터헌터 스토리즈 3 엇갈린 운명",
+      "game_name_en": "Monster Hunter Stories 3: Twisted Reflection",
+      "game_id": "MHS3",
+      "game_ids": [
+        "MHS3"
+      ],
+      "cover_steam_app_id": "2852190",
+      "cover_steam_app_ids": [
+        "2852190"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "붉은사막",
+      "game_name_en": "Crimson Desert",
+      "game_id": "CrimsonDesert",
+      "game_ids": [
+        "CrimsonDesert"
+      ],
+      "cover_steam_app_id": "3321460",
+      "cover_steam_app_ids": [
+        "3321460"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "사이버펑크 2077",
+      "game_name_en": "Cyberpunk 2077",
+      "game_id": "CP2077",
+      "game_ids": [
+        "CP2077"
+      ],
+      "cover_steam_app_id": "1091500",
+      "cover_steam_app_ids": [
+        "1091500"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "사일런트 힐 2",
+      "game_name_en": "Silent Hill 2",
+      "game_id": "SH2",
+      "game_ids": [
+        "SH2"
+      ],
+      "cover_steam_app_id": "2124490",
+      "cover_steam_app_ids": [
+        "2124490"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "사일런트 힐 f",
+      "game_name_en": "Silent Hill f",
+      "game_id": "SHF",
+      "game_ids": [
+        "SHF"
+      ],
+      "cover_steam_app_id": "2947440",
+      "cover_steam_app_ids": [
+        "2947440"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "스타워즈 제다이 서바이버",
+      "game_name_en": "STAR WARS Jedi: Survivor",
+      "game_id": "Jedisurvivor",
+      "game_ids": [
+        "Jedisurvivor"
+      ],
+      "cover_steam_app_id": "1774580",
+      "cover_steam_app_ids": [
+        "1774580"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "스타필드",
+      "game_name_en": "Starfield",
+      "game_id": "starfield",
+      "game_ids": [
+        "starfield"
+      ],
+      "cover_steam_app_id": "1716740",
+      "cover_steam_app_ids": [
+        "1716740"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "스텔라 블레이드",
+      "game_name_en": "Stellar Blade",
+      "game_id": "SB",
+      "game_ids": [
+        "SB"
+      ],
+      "cover_steam_app_id": "3489700",
+      "cover_steam_app_ids": [
+        "3489700"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "스토커 2 : 초르노빌의 심장",
+      "game_name_en": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+      "game_id": "Stalker2",
+      "game_ids": [
+        "Stalker2"
+      ],
+      "cover_steam_app_id": "1643320",
+      "cover_steam_app_ids": [
+        "1643320"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "아바타: 프론티어 오브 판도라",
+      "game_name_en": "Avatar: Frontiers of Pandora",
+      "game_id": "Avatar",
+      "game_ids": [
+        "Avatar"
+      ],
+      "cover_steam_app_id": "2840770",
+      "cover_steam_app_ids": [
+        "2840770"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "앨런 웨이크 2",
+      "game_name_en": "Alan Wake 2",
+      "game_id": "AW2",
+      "game_ids": [
+        "AW2"
+      ],
+      "cover_steam_app_id": "",
+      "cover_steam_app_ids": [],
+      "cover_url": "https://cdn2.steamgriddb.com/grid/a7147fd59ab64d16e49e819733ad2187.png",
+      "cover_urls": [
+        "https://cdn2.steamgriddb.com/grid/a7147fd59ab64d16e49e819733ad2187.png"
+      ]
+    },
+    {
+      "game_name_kr": "어바우드",
+      "game_name_en": "Avowed",
+      "game_id": "Avowed",
+      "game_ids": [
+        "Avowed"
+      ],
+      "cover_steam_app_id": "2457220",
+      "cover_steam_app_ids": [
+        "2457220"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "언차티드: 레거시 오브 시브즈 컬렉션",
+      "game_name_en": "UNCHARTED: Legacy of Thieves Collection",
+      "game_id": "UNCHARTED",
+      "game_ids": [
+        "UNCHARTED"
+      ],
+      "cover_steam_app_id": "1659420",
+      "cover_steam_app_ids": [
+        "1659420"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "연운 (스팀)",
+      "game_name_en": "Where Winds Meet (Steam)",
+      "game_id": "WWM",
+      "game_ids": [
+        "WWM"
+      ],
+      "cover_steam_app_id": "3564740",
+      "cover_steam_app_ids": [
+        "3564740"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "이환",
+      "game_name_en": "Neverness to Everness",
+      "game_id": "NTE",
+      "game_ids": [
+        "NTE"
+      ],
+      "cover_steam_app_id": "",
+      "cover_steam_app_ids": [],
+      "cover_url": "https://static.actugaming.net/media/2024/10/neverness-to-evenerss-nte-jaquette.jpg",
+      "cover_urls": [
+        "https://static.actugaming.net/media/2024/10/neverness-to-evenerss-nte-jaquette.jpg"
+      ]
+    },
+    {
+      "game_name_kr": "인조이",
+      "game_name_en": "inZOI",
+      "game_id": "inZOI",
+      "game_ids": [
+        "inZOI"
+      ],
+      "cover_steam_app_id": "2456740",
+      "cover_steam_app_ids": [
+        "2456740"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "진・삼국무쌍 ORIGINS",
+      "game_name_en": "Dynasty Warriors: Origins",
+      "game_id": "DWORIGINS",
+      "game_ids": [
+        "DWORIGINS"
+      ],
+      "cover_steam_app_id": "2384580",
+      "cover_steam_app_ids": [
+        "2384580"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "컨트롤",
+      "game_name_en": "Control",
+      "game_id": "Control",
+      "game_ids": [
+        "Control"
+      ],
+      "cover_steam_app_id": "870780",
+      "cover_steam_app_ids": [
+        "870780"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "크로노스: 더 뉴 던",
+      "game_name_en": "Cronos: The New Dawn",
+      "game_id": "cronos",
+      "game_ids": [
+        "cronos"
+      ],
+      "cover_steam_app_id": "2101960",
+      "cover_steam_app_ids": [
+        "2101960"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "클레르 옵스퀴르: 33 원정대",
+      "game_name_en": "Clair Obscur: Expedition 33",
+      "game_id": "E33",
+      "game_ids": [
+        "E33"
+      ],
+      "cover_steam_app_id": "1903340",
+      "cover_steam_app_ids": [
+        "1903340"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "킹덤컴 딜리버런스2",
+      "game_name_en": "Kingdom Come: Deliverance II",
+      "game_id": "KCD2",
+      "game_ids": [
+        "KCD2"
+      ],
+      "cover_steam_app_id": "1771300",
+      "cover_steam_app_ids": [
+        "1771300"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "타이탄 퀘스트 2",
+      "game_name_en": "Titan Quest II",
+      "game_id": "TQ2",
+      "game_ids": [
+        "TQ2"
+      ],
+      "cover_steam_app_id": "1154030",
+      "cover_steam_app_ids": [
+        "1154030"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "파이널 판타지 VII 리버스",
+      "game_name_en": "Final Fantasy VII Rebirth",
+      "game_id": "FF7R",
+      "game_ids": [
+        "FF7R"
+      ],
+      "cover_steam_app_id": "2909400",
+      "cover_steam_app_ids": [
+        "2909400"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "파이널 판타지 XVI",
+      "game_name_en": "Final Fantasy XVI",
+      "game_id": "FFXVI",
+      "game_ids": [
+        "FFXVI"
+      ],
+      "cover_steam_app_id": "2515020",
+      "cover_steam_app_ids": [
+        "2515020"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "팰월드",
+      "game_name_en": "Palworld",
+      "game_id": "PAL",
+      "game_ids": [
+        "PAL"
+      ],
+      "cover_steam_app_id": "1623730",
+      "cover_steam_app_ids": [
+        "1623730"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "포르자 호라이즌 5",
+      "game_name_en": "Forza Horizon 5",
+      "game_id": "FH5",
+      "game_ids": [
+        "FH5"
+      ],
+      "cover_steam_app_id": "1551360",
+      "cover_steam_app_ids": [
+        "1551360"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "포르자 호라이즌 6",
+      "game_name_en": "Forza Horizon 6",
+      "game_id": "FH6",
+      "game_ids": [
+        "FH6"
+      ],
+      "cover_steam_app_id": "2483190",
+      "cover_steam_app_ids": [
+        "2483190"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "프래그마타",
+      "game_name_en": "Pragmata",
+      "game_id": "PRAGMATA",
+      "game_ids": [
+        "PRAGMATA"
+      ],
+      "cover_steam_app_id": "3357650",
+      "cover_steam_app_ids": [
+        "3357650"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "프로스트펑크 2",
+      "game_name_en": "Frostpunk 2",
+      "game_id": "FP2",
+      "game_ids": [
+        "FP2"
+      ],
+      "cover_steam_app_id": "1601580",
+      "cover_steam_app_ids": [
+        "1601580"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "피의 거짓",
+      "game_name_en": "Lies of P",
+      "game_id": "LOP",
+      "game_ids": [
+        "LOP"
+      ],
+      "cover_steam_app_id": "1627720",
+      "cover_steam_app_ids": [
+        "1627720"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "헬 이즈 어스",
+      "game_name_en": "Hell is Us",
+      "game_id": "HELLISUS",
+      "game_ids": [
+        "HELLISUS"
+      ],
+      "cover_steam_app_id": "1620730",
+      "cover_steam_app_ids": [
+        "1620730"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "호라이즌 제로던 리마스터",
+      "game_name_en": "Horizon Zero Dawn Remastered",
+      "game_id": "HZDR",
+      "game_ids": [
+        "HZDR"
+      ],
+      "cover_steam_app_id": "2561580",
+      "cover_steam_app_ids": [
+        "2561580"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "호라이즌 포비든 웨스트 컴플리트 에디션",
+      "game_name_en": "Horizon Forbidden West Complete Edition",
+      "game_id": "HFW",
+      "game_ids": [
+        "HFW"
+      ],
+      "cover_steam_app_id": "2420110",
+      "cover_steam_app_ids": [
+        "2420110"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "히트맨 암살의 세계",
+      "game_name_en": "Hitman: World of Assassination",
+      "game_id": "HITMAN3",
+      "game_ids": [
+        "HITMAN3"
+      ],
+      "cover_steam_app_id": "1659040",
+      "cover_steam_app_ids": [
+        "1659040"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    }
+  ]
+}
+-->
+
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
 | 007 퍼스트 라이트 [Experimental] | 007 First Light [Experimental] | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
