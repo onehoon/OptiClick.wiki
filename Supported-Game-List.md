@@ -1123,7 +1123,7 @@
 | 클레르 옵스퀴르: 33 원정대 | Clair Obscur: Expedition 33 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 킹덤컴 딜리버런스2 | Kingdom Come: Deliverance II | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 타이탄 퀘스트 2 | Titan Quest II | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 파이널 판타지 VII 리버스 | Final Fantasy VII Rebirth | Not Supported | Not Supported | RTX 20/30/40/50 Series |
+| 파이널 판타지 VII 리버스 | Final Fantasy VII Rebirth | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 파이널 판타지 XVI | Final Fantasy XVI | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 팰월드 | Palworld | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 페이트키퍼 | Fatekeeper | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
