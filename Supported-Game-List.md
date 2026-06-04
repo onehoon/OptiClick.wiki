@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "귀무자 Way of the Sword 데모 [Intel only]",
+    "game_name_en": "Onimusha: Way of the Sword DEMO [Intel only]",
+    "Intel": "Intel Arc Series",
+    "AMD": "Not Supported",
+    "NVIDIA": "Not Supported",
+    "detected_on": "2026-06-04"
+  },
+  {
     "game_name_kr": "패스 오브 엑자일 2",
     "game_name_en": "Path of Exile 2",
     "Intel": "Intel Arc Series",
@@ -71,6 +79,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| 귀무자 Way of the Sword 데모 [Intel only] | Onimusha: Way of the Sword DEMO [Intel only] | Intel Arc Series | Not Supported | Not Supported |
 | 패스 오브 엑자일 2 | Path of Exile 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 페이트키퍼 | Fatekeeper | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 007 퍼스트 라이트 [Experimental] | 007 First Light [Experimental] | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -310,6 +319,20 @@
       "cover_steam_app_id": "2215430",
       "cover_steam_app_ids": [
         "2215430"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "귀무자 Way of the Sword 데모 [Intel only]",
+      "game_name_en": "Onimusha: Way of the Sword DEMO [Intel only]",
+      "game_id": "onimushademo",
+      "game_ids": [
+        "onimushademo"
+      ],
+      "cover_steam_app_id": "2638890",
+      "cover_steam_app_ids": [
+        "2638890"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -1105,6 +1128,7 @@
 | 갓 오브 워 라그나로크 | God of War Ragnarok | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 검은 신화 오공 | Black Myth Wukong | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 고스트 오브 쓰시마 디렉터스컷 | Ghost of Tsushima Director's Cut | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 귀무자 Way of the Sword 데모 [Intel only] | Onimusha: Way of the Sword DEMO [Intel only] | Intel Arc Series | Not Supported | Not Supported |
 | 닌자 가이덴 4 | NINJA GAIDEN 4 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 더 위쳐 3: 와일드 헌트 | The Witcher 3: Wild Hunt | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 데스 스트랜딩 디렉터스컷 | Death Stranding Director's Cut | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
