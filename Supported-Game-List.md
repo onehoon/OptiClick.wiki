@@ -111,7 +111,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-06-04",
+  "generated_on": "2026-06-05",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트 [Experimental]",
