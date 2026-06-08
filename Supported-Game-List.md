@@ -49,22 +49,6 @@
     "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
     "NVIDIA": "RTX 20/30/40/50 Series",
     "detected_on": "2026-05-25"
-  },
-  {
-    "game_name_kr": "LEGO® Batman™: 레거시 오브 더 다크나이트",
-    "game_name_en": "LEGO® Batman™: Legacy of the Dark Knight",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-05-23"
-  },
-  {
-    "game_name_kr": "마피아: 올드 컨트리",
-    "game_name_en": "Mafia: The Old Country",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-05-23"
   }
 ]
 -->
@@ -77,8 +61,6 @@
 | 페이트키퍼 | Fatekeeper | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 007 퍼스트 라이트 [Experimental] | 007 First Light [Experimental] | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 메탈 기어 솔리드 델타: 스네이크 이터 | METAL GEAR SOLID Δ: SNAKE EATER | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| LEGO® Batman™: 레거시 오브 더 다크나이트 | LEGO® Batman™: Legacy of the Dark Knight | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 마피아: 올드 컨트리 | Mafia: The Old Country | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 
 
 > [!CAUTION]
@@ -102,7 +84,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-06-07",
+  "generated_on": "2026-06-08",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트 [Experimental]",
