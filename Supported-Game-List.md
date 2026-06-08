@@ -11,6 +11,14 @@
     "detected_on": "2026-06-08"
   },
   {
+    "game_name_kr": "새티스팩토리",
+    "game_name_en": "Satisfactory",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-06-08"
+  },
+  {
     "game_name_kr": "고딕 1 리메이크",
     "game_name_en": "Gothic 1 Remake",
     "Intel": "Intel Arc Series",
@@ -64,6 +72,7 @@
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
 | Mortal Shell II - 오픈 베타 | Mortal Shell II - Open Beta | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 새티스팩토리 | Satisfactory | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 고딕 1 리메이크 | Gothic 1 Remake | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 귀무자 Way of the Sword 데모 [Intel only] | Onimusha: Way of the Sword DEMO [Intel only] | Intel Arc Series | Not Supported | Not Supported |
 | 패스 오브 엑자일 2 | Path of Exile 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -684,6 +693,20 @@
       "cover_urls": []
     },
     {
+      "game_name_kr": "새티스팩토리",
+      "game_name_en": "Satisfactory",
+      "game_id": "satisfactory",
+      "game_ids": [
+        "satisfactory"
+      ],
+      "cover_steam_app_id": "526870",
+      "cover_steam_app_ids": [
+        "526870"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
       "game_name_kr": "스타워즈 제다이 서바이버",
       "game_name_en": "STAR WARS Jedi: Survivor",
       "game_id": "Jedisurvivor",
@@ -1165,6 +1188,7 @@
 | 사이버펑크 2077 | Cyberpunk 2077 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 사일런트 힐 2 | Silent Hill 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 사일런트 힐 f | Silent Hill f | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 새티스팩토리 | Satisfactory | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 스타워즈 제다이 서바이버 | STAR WARS Jedi: Survivor | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 스타필드 | Starfield | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 스텔라 블레이드 | Stellar Blade | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
