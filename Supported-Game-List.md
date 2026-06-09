@@ -3,14 +3,6 @@
 <!-- newly-supported-games
 [
   {
-    "game_name_kr": "라스트 오브 어스 Part 1",
-    "game_name_en": "The Last of Us Part I",
-    "Intel": "Intel Arc Series",
-    "AMD": "Not Supported",
-    "NVIDIA": "Not Supported",
-    "detected_on": "2026-06-09"
-  },
-  {
     "game_name_kr": "라스트 오브 어스 Part 1 [인텔 Only]",
     "game_name_en": "The Last of Us Part I [Intel Only]",
     "Intel": "Intel Arc Series",
@@ -95,7 +87,6 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
-| 라스트 오브 어스 Part 1 | The Last of Us Part I | Intel Arc Series | Not Supported | Not Supported |
 | 라스트 오브 어스 Part 1 [인텔 Only] | The Last of Us Part I [Intel Only] | Intel Arc Series | Not Supported | Not Supported |
 | 레지던트 이블 레퀴엠 [인텔 루나레이크 Only] | Resident Evil Requiem [Intel Lunarlake Only] | Intel Lunar Lake | Not Supported | Not Supported |
 | Mortal Shell II - 오픈 베타 | Mortal Shell II - Open Beta | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
