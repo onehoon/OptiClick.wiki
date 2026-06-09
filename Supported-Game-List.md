@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "레지던트 이블 레퀴엠 [인텔 루나레이크 Only]",
+    "game_name_en": "Resident Evil Requiem [Intel Lunarlake Only]",
+    "Intel": "Intel Lunar Lake",
+    "AMD": "Not Supported",
+    "NVIDIA": "Not Supported",
+    "detected_on": "2026-06-09"
+  },
+  {
     "game_name_kr": "Mortal Shell II - 오픈 베타",
     "game_name_en": "Mortal Shell II - Open Beta",
     "Intel": "Intel Arc Series",
@@ -71,6 +79,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| 레지던트 이블 레퀴엠 [인텔 루나레이크 Only] | Resident Evil Requiem [Intel Lunarlake Only] | Intel Lunar Lake | Not Supported | Not Supported |
 | Mortal Shell II - 오픈 베타 | Mortal Shell II - Open Beta | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 새티스팩토리 | Satisfactory | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 고딕 1 리메이크 | Gothic 1 Remake | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -492,6 +501,20 @@
       "cover_steam_app_id": "1174180",
       "cover_steam_app_ids": [
         "1174180"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "레지던트 이블 레퀴엠 [인텔 루나레이크 Only]",
+      "game_name_en": "Resident Evil Requiem [Intel Lunarlake Only]",
+      "game_id": "re9",
+      "game_ids": [
+        "re9"
+      ],
+      "cover_steam_app_id": "3764200",
+      "cover_steam_app_ids": [
+        "3764200"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -1174,6 +1197,7 @@
 | 라쳇 & 클랭크: 리프트 어파트 | Ratchet & Clank: Rift Apart | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 레드 데드 리뎀션 | Red Dead Redemption | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 레드 데드 리뎀션 2 | Red Dead Redemption 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 레지던트 이블 레퀴엠 [인텔 루나레이크 Only] | Resident Evil Requiem [Intel Lunarlake Only] | Intel Lunar Lake | Not Supported | Not Supported |
 | 렘넌트 2 | Remnant II | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 마블 스파이더맨 리마스터 | Marvel's Spider-Man Remastered | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 마블 스파이더맨2 | Marvel's Spider-Man 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
