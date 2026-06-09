@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "라스트 오브 어스 Part 1",
+    "game_name_en": "The Last of Us Part I",
+    "Intel": "Intel Arc Series",
+    "AMD": "Not Supported",
+    "NVIDIA": "Not Supported",
+    "detected_on": "2026-06-09"
+  },
+  {
     "game_name_kr": "레지던트 이블 레퀴엠 [인텔 루나레이크 Only]",
     "game_name_en": "Resident Evil Requiem [Intel Lunarlake Only]",
     "Intel": "Intel Lunar Lake",
@@ -79,6 +87,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| 라스트 오브 어스 Part 1 | The Last of Us Part I | Intel Arc Series | Not Supported | Not Supported |
 | 레지던트 이블 레퀴엠 [인텔 루나레이크 Only] | Resident Evil Requiem [Intel Lunarlake Only] | Intel Lunar Lake | Not Supported | Not Supported |
 | Mortal Shell II - 오픈 베타 | Mortal Shell II - Open Beta | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 새티스팩토리 | Satisfactory | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -431,6 +440,20 @@
       "cover_steam_app_id": "548430",
       "cover_steam_app_ids": [
         "548430"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "라스트 오브 어스 Part 1",
+      "game_name_en": "The Last of Us Part I",
+      "game_id": "TLOU1",
+      "game_ids": [
+        "TLOU1"
+      ],
+      "cover_steam_app_id": "1888930",
+      "cover_steam_app_ids": [
+        "1888930"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -1192,6 +1215,7 @@
 | 데스 스트랜딩 디렉터스컷 | Death Stranding Director's Cut | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 디 얼터스 | The Alters | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 딥 락 갤럭틱 | Deep Rock Galactic | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 라스트 오브 어스 Part 1 | The Last of Us Part I | Intel Arc Series | Not Supported | Not Supported |
 | 라스트 오브 어스 Part2 | The Last of Us Part II | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 라이즈 오브 더 툼 레이더 | Rise of the Tomb Raider | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 라쳇 & 클랭크: 리프트 어파트 | Ratchet & Clank: Rift Apart | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
