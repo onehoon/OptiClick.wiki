@@ -73,14 +73,6 @@
     "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
     "NVIDIA": "RTX 20/30/40/50 Series",
     "detected_on": "2026-05-28"
-  },
-  {
-    "game_name_kr": "메탈 기어 솔리드 델타: 스네이크 이터",
-    "game_name_en": "METAL GEAR SOLID Δ: SNAKE EATER",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-05-25"
   }
 ]
 -->
@@ -96,7 +88,6 @@
 | 패스 오브 엑자일 2 | Path of Exile 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 페이트키퍼 | Fatekeeper | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 007 퍼스트 라이트 [Experimental] | 007 First Light [Experimental] | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 메탈 기어 솔리드 델타: 스네이크 이터 | METAL GEAR SOLID Δ: SNAKE EATER | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 
 
 > [!CAUTION]
@@ -120,7 +111,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-06-09",
+  "generated_on": "2026-06-10",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트 [Experimental]",
