@@ -11,6 +11,14 @@
     "detected_on": "2026-06-11"
   },
   {
+    "game_name_kr": "쿠니츠가미: 패스 오브 더 가디스 [인텔 루나레이크 Only]",
+    "game_name_en": "Kunitsu-Gami: Path of the Goddess [Intel Lunarlake Only]",
+    "Intel": "Intel Lunar Lake",
+    "AMD": "Not Supported",
+    "NVIDIA": "Not Supported",
+    "detected_on": "2026-06-11"
+  },
+  {
     "game_name_kr": "라스트 오브 어스 Part 1 [인텔 Only]",
     "game_name_en": "The Last of Us Part I [Intel Only]",
     "Intel": "Intel Arc Series",
@@ -88,6 +96,7 @@
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
 | 쿠니츠가미: 패스 오브 더 가디스 | Kunitsu-Gami: Path of the Goddess | Intel Lunar Lake | Not Supported | Not Supported |
+| 쿠니츠가미: 패스 오브 더 가디스 [인텔 루나레이크 Only] | Kunitsu-Gami: Path of the Goddess [Intel Lunarlake Only] | Intel Lunar Lake | Not Supported | Not Supported |
 | 라스트 오브 어스 Part 1 [인텔 Only] | The Last of Us Part I [Intel Only] | Intel Arc Series | Not Supported | Not Supported |
 | 레지던트 이블 레퀴엠 [인텔 루나레이크 Only] | Resident Evil Requiem [Intel Lunarlake Only] | Intel Lunar Lake | Not Supported | Not Supported |
 | Mortal Shell II - 오픈 베타 | Mortal Shell II - Open Beta | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -949,6 +958,20 @@
       "cover_urls": []
     },
     {
+      "game_name_kr": "쿠니츠가미: 패스 오브 더 가디스 [인텔 루나레이크 Only]",
+      "game_name_en": "Kunitsu-Gami: Path of the Goddess [Intel Lunarlake Only]",
+      "game_id": "kunitsugami",
+      "game_ids": [
+        "kunitsugami"
+      ],
+      "cover_steam_app_id": "2510710",
+      "cover_steam_app_ids": [
+        "2510710"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
       "game_name_kr": "크로노스: 더 뉴 던",
       "game_name_en": "Cronos: The New Dawn",
       "game_id": "cronos",
@@ -1265,6 +1288,7 @@
 | 진・삼국무쌍 ORIGINS | Dynasty Warriors: Origins | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 컨트롤 | Control | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 쿠니츠가미: 패스 오브 더 가디스 | Kunitsu-Gami: Path of the Goddess | Intel Lunar Lake | Not Supported | Not Supported |
+| 쿠니츠가미: 패스 오브 더 가디스 [인텔 루나레이크 Only] | Kunitsu-Gami: Path of the Goddess [Intel Lunarlake Only] | Intel Lunar Lake | Not Supported | Not Supported |
 | 크로노스: 더 뉴 던 | Cronos: The New Dawn | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 클레르 옵스퀴르: 33 원정대 | Clair Obscur: Expedition 33 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 킹덤컴 딜리버런스2 | Kingdom Come: Deliverance II | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
