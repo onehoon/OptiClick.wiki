@@ -3,14 +3,6 @@
 <!-- newly-supported-games
 [
   {
-    "game_name_kr": "쿠니츠가미: 패스 오브 더 가디스",
-    "game_name_en": "Kunitsu-Gami: Path of the Goddess",
-    "Intel": "Intel Lunar Lake",
-    "AMD": "Not Supported",
-    "NVIDIA": "Not Supported",
-    "detected_on": "2026-06-11"
-  },
-  {
     "game_name_kr": "쿠니츠가미: 패스 오브 더 가디스 [인텔 루나레이크 Only]",
     "game_name_en": "Kunitsu-Gami: Path of the Goddess [Intel Lunarlake Only]",
     "Intel": "Intel Lunar Lake",
@@ -95,7 +87,6 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
-| 쿠니츠가미: 패스 오브 더 가디스 | Kunitsu-Gami: Path of the Goddess | Intel Lunar Lake | Not Supported | Not Supported |
 | 쿠니츠가미: 패스 오브 더 가디스 [인텔 루나레이크 Only] | Kunitsu-Gami: Path of the Goddess [Intel Lunarlake Only] | Intel Lunar Lake | Not Supported | Not Supported |
 | 라스트 오브 어스 Part 1 [인텔 Only] | The Last of Us Part I [Intel Only] | Intel Arc Series | Not Supported | Not Supported |
 | 레지던트 이블 레퀴엠 [인텔 루나레이크 Only] | Resident Evil Requiem [Intel Lunarlake Only] | Intel Lunar Lake | Not Supported | Not Supported |
