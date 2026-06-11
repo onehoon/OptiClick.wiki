@@ -655,8 +655,8 @@
       "cover_urls": []
     },
     {
-      "game_name_kr": "몬스터 헌터 와일즈  [인텔 루나/팬서레이크 Only]",
-      "game_name_en": "Monster Hunter Wilds [Intel Lunar/Panther lake Only]",
+      "game_name_kr": "몬스터 헌터 와일즈",
+      "game_name_en": "Monster Hunter Wilds",
       "game_id": "MHW",
       "game_ids": [
         "MHW"
@@ -669,8 +669,8 @@
       "cover_urls": []
     },
     {
-      "game_name_kr": "몬스터헌터 스토리즈 3 엇갈린 운명  [인텔 only]",
-      "game_name_en": "Monster Hunter Stories 3: Twisted Reflection [Intel Only]",
+      "game_name_kr": "몬스터헌터 스토리즈 3 엇갈린 운명",
+      "game_name_en": "Monster Hunter Stories 3: Twisted Reflection",
       "game_id": "MHS3",
       "game_ids": [
         "MHS3"
@@ -1103,8 +1103,8 @@
       "cover_urls": []
     },
     {
-      "game_name_kr": "프래그마타 [인텔 루나/팬서레이크 Only]",
-      "game_name_en": "Pragmata [Intel Lunar/Panther lake Only]",
+      "game_name_kr": "프래그마타",
+      "game_name_en": "Pragmata",
       "game_id": "PRAGMATA",
       "game_ids": [
         "PRAGMATA"
@@ -1244,8 +1244,8 @@
 | 메탈 기어 솔리드 델타: 스네이크 이터 | METAL GEAR SOLID Δ: SNAKE EATER | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 명말: 공허의 깃털 | Wuchang: Fallen Feathers | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 명조 (Steam) | Wuthering Waves (Steam) | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 몬스터 헌터 와일즈  [인텔 루나/팬서레이크 Only] | Monster Hunter Wilds [Intel Lunar/Panther lake Only] | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
-| 몬스터헌터 스토리즈 3 엇갈린 운명  [인텔 only] | Monster Hunter Stories 3: Twisted Reflection [Intel Only] | Intel Arc Series | Not Supported | Not Supported |
+| 몬스터 헌터 와일즈 | Monster Hunter Wilds | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
+| 몬스터헌터 스토리즈 3 엇갈린 운명 | Monster Hunter Stories 3: Twisted Reflection | Intel Arc Series | Not Supported | Not Supported |
 | 붉은사막 | Crimson Desert | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 사이버펑크 2077 | Cyberpunk 2077 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 사일런트 힐 2 | Silent Hill 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -1276,7 +1276,7 @@
 | 페이트키퍼 | Fatekeeper | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 포르자 호라이즌 5 | Forza Horizon 5 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 포르자 호라이즌 6 | Forza Horizon 6 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 프래그마타 [인텔 루나/팬서레이크 Only] | Pragmata [Intel Lunar/Panther lake Only] | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
+| 프래그마타 | Pragmata | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
 | 프로스트펑크 2 | Frostpunk 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 피의 거짓 | Lies of P | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 헬 이즈 어스 | Hell is Us | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
