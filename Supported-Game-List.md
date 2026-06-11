@@ -3,8 +3,8 @@
 <!-- newly-supported-games
 [
   {
-    "game_name_kr": "쿠니츠가미: 패스 오브 더 가디스 [인텔 루나레이크 Only]",
-    "game_name_en": "Kunitsu-Gami: Path of the Goddess [Intel Lunarlake Only]",
+    "game_name_kr": "쿠니츠가미: 패스 오브 더 가디스 [인텔 루나/팬서레이크 Only]",
+    "game_name_en": "Kunitsu-Gami: Path of the Goddess [Intel Lunar/Panther lake Only]",
     "Intel": "Intel Lunar Lake, Panther Lake",
     "AMD": "Not Supported",
     "NVIDIA": "Not Supported",
@@ -19,8 +19,8 @@
     "detected_on": "2026-06-09"
   },
   {
-    "game_name_kr": "레지던트 이블 레퀴엠 [인텔 루나레이크 Only]",
-    "game_name_en": "Resident Evil Requiem [Intel Lunarlake Only]",
+    "game_name_kr": "레지던트 이블 레퀴엠 [인텔 루나/팬서레이크 Only]",
+    "game_name_en": "Resident Evil Requiem [Intel Lunar/Panther lake Only]",
     "Intel": "Intel Lunar Lake, Panther Lake",
     "AMD": "Not Supported",
     "NVIDIA": "Not Supported",
@@ -51,7 +51,7 @@
     "detected_on": "2026-06-06"
   },
   {
-    "game_name_kr": "귀무자 Way of the Sword 데모 [Intel only]",
+    "game_name_kr": "귀무자 Way of the Sword 데모 [인텔 only]",
     "game_name_en": "Onimusha: Way of the Sword DEMO [Intel only]",
     "Intel": "Intel Arc Series",
     "AMD": "Not Supported",
@@ -87,13 +87,13 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
-| 쿠니츠가미: 패스 오브 더 가디스 [인텔 루나레이크 Only] | Kunitsu-Gami: Path of the Goddess [Intel Lunarlake Only] | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
+| 쿠니츠가미: 패스 오브 더 가디스 [인텔 루나/팬서레이크 Only] | Kunitsu-Gami: Path of the Goddess [Intel Lunar/Panther lake Only] | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
 | 라스트 오브 어스 Part 1 [인텔 Only] | The Last of Us Part I [Intel Only] | Intel Arc Series | Not Supported | Not Supported |
-| 레지던트 이블 레퀴엠 [인텔 루나레이크 Only] | Resident Evil Requiem [Intel Lunarlake Only] | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
+| 레지던트 이블 레퀴엠 [인텔 루나/팬서레이크 Only] | Resident Evil Requiem [Intel Lunar/Panther lake Only] | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
 | Mortal Shell II - 오픈 베타 | Mortal Shell II - Open Beta | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 새티스팩토리 | Satisfactory | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 고딕 1 리메이크 | Gothic 1 Remake | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 귀무자 Way of the Sword 데모 [Intel only] | Onimusha: Way of the Sword DEMO [Intel only] | Intel Arc Series | Not Supported | Not Supported |
+| 귀무자 Way of the Sword 데모 [인텔 only] | Onimusha: Way of the Sword DEMO [Intel only] | Intel Arc Series | Not Supported | Not Supported |
 | 패스 오브 엑자일 2 | Path of Exile 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 페이트키퍼 | Fatekeeper | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 007 퍼스트 라이트 [Experimental] | 007 First Light [Experimental] | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -361,7 +361,7 @@
       "cover_urls": []
     },
     {
-      "game_name_kr": "귀무자 Way of the Sword 데모 [Intel only]",
+      "game_name_kr": "귀무자 Way of the Sword 데모 [인텔 only]",
       "game_name_en": "Onimusha: Way of the Sword DEMO [Intel only]",
       "game_id": "onimushademo",
       "game_ids": [
@@ -529,8 +529,8 @@
       "cover_urls": []
     },
     {
-      "game_name_kr": "레지던트 이블 레퀴엠 [인텔 루나레이크 Only]",
-      "game_name_en": "Resident Evil Requiem [Intel Lunarlake Only]",
+      "game_name_kr": "레지던트 이블 레퀴엠 [인텔 루나/팬서레이크 Only]",
+      "game_name_en": "Resident Evil Requiem [Intel Lunar/Panther lake Only]",
       "game_id": "re9",
       "game_ids": [
         "re9"
@@ -655,8 +655,8 @@
       "cover_urls": []
     },
     {
-      "game_name_kr": "몬스터 헌터 와일즈",
-      "game_name_en": "Monster Hunter Wilds",
+      "game_name_kr": "몬스터 헌터 와일즈  [인텔 루나/팬서레이크 Only]",
+      "game_name_en": "Monster Hunter Wilds [Intel Lunar/Panther lake Only]",
       "game_id": "MHW",
       "game_ids": [
         "MHW"
@@ -669,8 +669,8 @@
       "cover_urls": []
     },
     {
-      "game_name_kr": "몬스터헌터 스토리즈 3 엇갈린 운명",
-      "game_name_en": "Monster Hunter Stories 3: Twisted Reflection",
+      "game_name_kr": "몬스터헌터 스토리즈 3 엇갈린 운명  [인텔 only]",
+      "game_name_en": "Monster Hunter Stories 3: Twisted Reflection [Intel Only]",
       "game_id": "MHS3",
       "game_ids": [
         "MHS3"
@@ -935,8 +935,8 @@
       "cover_urls": []
     },
     {
-      "game_name_kr": "쿠니츠가미: 패스 오브 더 가디스 [인텔 루나레이크 Only]",
-      "game_name_en": "Kunitsu-Gami: Path of the Goddess [Intel Lunarlake Only]",
+      "game_name_kr": "쿠니츠가미: 패스 오브 더 가디스 [인텔 루나/팬서레이크 Only]",
+      "game_name_en": "Kunitsu-Gami: Path of the Goddess [Intel Lunar/Panther lake Only]",
       "game_id": "kunitsugami",
       "game_ids": [
         "kunitsugami"
@@ -1103,8 +1103,8 @@
       "cover_urls": []
     },
     {
-      "game_name_kr": "프래그마타",
-      "game_name_en": "Pragmata",
+      "game_name_kr": "프래그마타 [인텔 루나/팬서레이크 Only]",
+      "game_name_en": "Pragmata [Intel Lunar/Panther lake Only]",
       "game_id": "PRAGMATA",
       "game_ids": [
         "PRAGMATA"
@@ -1223,7 +1223,7 @@
 | 검은 신화 오공 | Black Myth Wukong | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 고딕 1 리메이크 | Gothic 1 Remake | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 고스트 오브 쓰시마 디렉터스컷 | Ghost of Tsushima Director's Cut | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 귀무자 Way of the Sword 데모 [Intel only] | Onimusha: Way of the Sword DEMO [Intel only] | Intel Arc Series | Not Supported | Not Supported |
+| 귀무자 Way of the Sword 데모 [인텔 only] | Onimusha: Way of the Sword DEMO [Intel only] | Intel Arc Series | Not Supported | Not Supported |
 | 닌자 가이덴 4 | NINJA GAIDEN 4 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 더 위쳐 3: 와일드 헌트 | The Witcher 3: Wild Hunt | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 데스 스트랜딩 디렉터스컷 | Death Stranding Director's Cut | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -1235,7 +1235,7 @@
 | 라쳇 & 클랭크: 리프트 어파트 | Ratchet & Clank: Rift Apart | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 레드 데드 리뎀션 | Red Dead Redemption | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 레드 데드 리뎀션 2 | Red Dead Redemption 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 레지던트 이블 레퀴엠 [인텔 루나레이크 Only] | Resident Evil Requiem [Intel Lunarlake Only] | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
+| 레지던트 이블 레퀴엠 [인텔 루나/팬서레이크 Only] | Resident Evil Requiem [Intel Lunar/Panther lake Only] | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
 | 렘넌트 2 | Remnant II | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 마블 스파이더맨 리마스터 | Marvel's Spider-Man Remastered | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 마블 스파이더맨2 | Marvel's Spider-Man 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -1244,8 +1244,8 @@
 | 메탈 기어 솔리드 델타: 스네이크 이터 | METAL GEAR SOLID Δ: SNAKE EATER | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 명말: 공허의 깃털 | Wuchang: Fallen Feathers | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 명조 (Steam) | Wuthering Waves (Steam) | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 몬스터 헌터 와일즈 | Monster Hunter Wilds | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
-| 몬스터헌터 스토리즈 3 엇갈린 운명 | Monster Hunter Stories 3: Twisted Reflection | Intel Arc Series | Not Supported | Not Supported |
+| 몬스터 헌터 와일즈  [인텔 루나/팬서레이크 Only] | Monster Hunter Wilds [Intel Lunar/Panther lake Only] | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
+| 몬스터헌터 스토리즈 3 엇갈린 운명  [인텔 only] | Monster Hunter Stories 3: Twisted Reflection [Intel Only] | Intel Arc Series | Not Supported | Not Supported |
 | 붉은사막 | Crimson Desert | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 사이버펑크 2077 | Cyberpunk 2077 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 사일런트 힐 2 | Silent Hill 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -1264,7 +1264,7 @@
 | 인조이 | inZOI | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 진・삼국무쌍 ORIGINS | Dynasty Warriors: Origins | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 컨트롤 | Control | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 쿠니츠가미: 패스 오브 더 가디스 [인텔 루나레이크 Only] | Kunitsu-Gami: Path of the Goddess [Intel Lunarlake Only] | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
+| 쿠니츠가미: 패스 오브 더 가디스 [인텔 루나/팬서레이크 Only] | Kunitsu-Gami: Path of the Goddess [Intel Lunar/Panther lake Only] | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
 | 크로노스: 더 뉴 던 | Cronos: The New Dawn | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 클레르 옵스퀴르: 33 원정대 | Clair Obscur: Expedition 33 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 킹덤컴 딜리버런스2 | Kingdom Come: Deliverance II | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -1276,7 +1276,7 @@
 | 페이트키퍼 | Fatekeeper | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 포르자 호라이즌 5 | Forza Horizon 5 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 포르자 호라이즌 6 | Forza Horizon 6 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 프래그마타 | Pragmata | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
+| 프래그마타 [인텔 루나/팬서레이크 Only] | Pragmata [Intel Lunar/Panther lake Only] | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
 | 프로스트펑크 2 | Frostpunk 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 피의 거짓 | Lies of P | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 헬 이즈 어스 | Hell is Us | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
