@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "호그와트 레거시",
+    "game_name_en": "Hogwarts Legacy",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-06-16"
+  },
+  {
     "game_name_kr": "쿠니츠가미: 패스 오브 더 가디스 [인텔 루나/팬서레이크 Only]",
     "game_name_en": "Kunitsu-Gami: Path of the Goddess [Intel Lunar/Panther lake Only]",
     "Intel": "Intel Lunar Lake, Panther Lake",
@@ -79,6 +87,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| 호그와트 레거시 | Hogwarts Legacy | Intel Arc Series | Radeon iGPU*, RX 9000 Series | RTX 20/30/40/50 Series |
 | 쿠니츠가미: 패스 오브 더 가디스 [인텔 루나/팬서레이크 Only] | Kunitsu-Gami: Path of the Goddess [Intel Lunar/Panther lake Only] | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
 | 라스트 오브 어스 Part 1 [인텔 Only] | The Last of Us Part I [Intel Only] | Intel Arc Series | Not Supported | Not Supported |
 | 레지던트 이블 레퀴엠 [인텔 루나/팬서레이크 Only] | Resident Evil Requiem [Intel Lunar/Panther lake Only] | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
@@ -1150,6 +1159,20 @@
       "cover_urls": []
     },
     {
+      "game_name_kr": "호그와트 레거시",
+      "game_name_en": "Hogwarts Legacy",
+      "game_id": "hogwarts",
+      "game_ids": [
+        "hogwarts"
+      ],
+      "cover_steam_app_id": "990080",
+      "cover_steam_app_ids": [
+        "990080"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
       "game_name_kr": "호라이즌 제로던 리마스터",
       "game_name_en": "Horizon Zero Dawn Remastered",
       "game_id": "HZDR",
@@ -1271,6 +1294,7 @@
 | 프로스트펑크 2 | Frostpunk 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 피의 거짓 | Lies of P | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 헬 이즈 어스 | Hell is Us | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 호그와트 레거시 | Hogwarts Legacy | Intel Arc Series | Radeon iGPU*, RX 9000 Series | RTX 20/30/40/50 Series |
 | 호라이즌 제로던 리마스터 | Horizon Zero Dawn Remastered | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 호라이즌 포비든 웨스트 컴플리트 에디션 | Horizon Forbidden West Complete Edition | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 히트맨 암살의 세계 | Hitman: World of Assassination | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
