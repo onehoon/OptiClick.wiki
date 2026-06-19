@@ -3,6 +3,7 @@
 ### 한국어
 
 - [Home](Home)
+- [게임별 설정](Game-Settings)
 - [한국어 세부 기능 및 사용 가이드](한국어-세부-기능-및-사용-가이드)
 - [Supported Game List](Supported-Game-List)
 
@@ -17,6 +18,7 @@
 ### English
 
 - [Home](Home)
+- [Game Settings](Game-Settings)
 - [Supported Game List](Supported-Game-List)
 
 > English detailed guide will be added later.
