@@ -1,4 +1,4 @@
-# Zenless Zone Zero
+# 게임별 설정 - Zenless Zone Zero
 
 ## 한국어
 
