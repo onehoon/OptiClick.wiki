@@ -73,14 +73,6 @@
     "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
     "NVIDIA": "RTX 20/30/40/50 Series",
     "detected_on": "2026-06-04"
-  },
-  {
-    "game_name_kr": "페이트키퍼",
-    "game_name_en": "Fatekeeper",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-06-03"
   }
 ]
 -->
@@ -96,7 +88,6 @@
 | 고딕 1 리메이크 | Gothic 1 Remake | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 귀무자 Way of the Sword 데모 [인텔 only] | Onimusha: Way of the Sword DEMO [Intel only] | Intel Arc Series | Not Supported | Not Supported |
 | 패스 오브 엑자일 2 | Path of Exile 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 페이트키퍼 | Fatekeeper | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 
 
 > [!CAUTION]
@@ -120,7 +111,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-06-18",
+  "generated_on": "2026-06-19",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트 [Experimental]",
