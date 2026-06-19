@@ -1,6 +1,10 @@
 # Scroll down for English guide
 
 > [!CAUTION]
+> 본 게임에 OptiScaler 사용 시 개발사 정책에 따라 계정정지(Ban) 당할 수 있습니다.  
+> 사용에 따른 모든 책임은 사용자 본인에게 있음을 알립니다.
+
+> [!CAUTION]
 > OptiScaler 설치 전 아래 절차 적용 후 게임이 정상적으로 실행되는지 확인한 뒤 설치해야 합니다.  
 > 아래 적용 후 게임이 정상 실행되지 않으면 OptiScaler를 설치해도 동작하지 않습니다.
 
@@ -28,6 +32,10 @@
 - 처음에는 실행 중 크래쉬가 발생할 수 있습니다. 재실행해주세요
 
 ----
+
+> [!CAUTION]
+> When using OptiScaler with this game, your account may be suspended (banned) depending on the developer’s policy.  
+> Please be aware that all responsibility for its use rests solely with the user.
 
 > [!CAUTION]
 > Before installing OptiScaler, make sure the game runs normally after applying the steps below.  
