@@ -114,8 +114,8 @@
   "generated_on": "2026-06-19",
   "games": [
     {
-      "game_name_kr": "007 퍼스트 라이트 [Experimental]",
-      "game_name_en": "007 First Light [Experimental]",
+      "game_name_kr": "007 퍼스트 라이트",
+      "game_name_en": "007 First Light",
       "game_id": "oo7FL",
       "game_ids": [
         "oo7FL"
@@ -1211,7 +1211,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
-| 007 퍼스트 라이트 [Experimental] | 007 First Light [Experimental] | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 007 퍼스트 라이트 | 007 First Light | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Dead as Disco | Dead as Disco | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Directive 8020 | Directive 8020 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Far Far West | Far Far West | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
