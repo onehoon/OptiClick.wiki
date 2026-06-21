@@ -65,22 +65,6 @@
     "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
     "NVIDIA": "RTX 20/30/40/50 Series",
     "detected_on": "2026-06-06"
-  },
-  {
-    "game_name_kr": "귀무자 Way of the Sword 데모 [인텔 only]",
-    "game_name_en": "Onimusha: Way of the Sword DEMO [Intel only]",
-    "Intel": "Intel Arc Series",
-    "AMD": "Not Supported",
-    "NVIDIA": "Not Supported",
-    "detected_on": "2026-06-04"
-  },
-  {
-    "game_name_kr": "패스 오브 엑자일 2",
-    "game_name_en": "Path of Exile 2",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-06-04"
   }
 ]
 -->
@@ -95,8 +79,6 @@
 | Mortal Shell II - 오픈 베타 | Mortal Shell II - Open Beta | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 새티스팩토리 | Satisfactory | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 고딕 1 리메이크 | Gothic 1 Remake | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 귀무자 Way of the Sword 데모 [인텔 only] | Onimusha: Way of the Sword DEMO [Intel only] | Intel Arc Series | Not Supported | Not Supported |
-| 패스 오브 엑자일 2 | Path of Exile 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 
 
 > [!CAUTION]
@@ -120,7 +102,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-06-19",
+  "generated_on": "2026-06-21",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
