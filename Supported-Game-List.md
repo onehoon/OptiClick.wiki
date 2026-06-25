@@ -25,22 +25,6 @@
     "AMD": "Not Supported",
     "NVIDIA": "Not Supported",
     "detected_on": "2026-06-11"
-  },
-  {
-    "game_name_kr": "라스트 오브 어스 Part 1 [인텔 Only]",
-    "game_name_en": "The Last of Us Part I [Intel Only]",
-    "Intel": "Intel Arc Series",
-    "AMD": "Not Supported",
-    "NVIDIA": "Not Supported",
-    "detected_on": "2026-06-09"
-  },
-  {
-    "game_name_kr": "레지던트 이블 레퀴엠 [인텔 루나/팬서레이크 Only]",
-    "game_name_en": "Resident Evil Requiem [Intel Lunar/Panther lake Only]",
-    "Intel": "Intel Lunar Lake, Panther Lake",
-    "AMD": "Not Supported",
-    "NVIDIA": "Not Supported",
-    "detected_on": "2026-06-09"
   }
 ]
 -->
@@ -50,8 +34,6 @@
 | 젠레스 존 제로 | Zenless Zone Zero | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 호그와트 레거시 | Hogwarts Legacy | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 쿠니츠가미: 패스 오브 더 가디스 [인텔 루나/팬서레이크 Only] | Kunitsu-Gami: Path of the Goddess [Intel Lunar/Panther lake Only] | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
-| 라스트 오브 어스 Part 1 [인텔 Only] | The Last of Us Part I [Intel Only] | Intel Arc Series | Not Supported | Not Supported |
-| 레지던트 이블 레퀴엠 [인텔 루나/팬서레이크 Only] | Resident Evil Requiem [Intel Lunar/Panther lake Only] | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
 
 
 > [!CAUTION]
@@ -75,7 +57,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-06-24",
+  "generated_on": "2026-06-25",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
