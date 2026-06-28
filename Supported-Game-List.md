@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "아토믹 하트",
+    "game_name_en": "Atomic Heart",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-06-28"
+  },
+  {
     "game_name_kr": "젠레스 존 제로",
     "game_name_en": "Zenless Zone Zero",
     "Intel": "Intel Arc Series",
@@ -23,6 +31,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| 아토믹 하트 | Atomic Heart | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 젠레스 존 제로 | Zenless Zone Zero | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 호그와트 레거시 | Hogwarts Legacy | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 
@@ -751,6 +760,20 @@
       "cover_urls": []
     },
     {
+      "game_name_kr": "아토믹 하트",
+      "game_name_en": "Atomic Heart",
+      "game_id": "atomicheart",
+      "game_ids": [
+        "atomicheart"
+      ],
+      "cover_steam_app_id": "668580",
+      "cover_steam_app_ids": [
+        "668580"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
       "game_name_kr": "앨런 웨이크 2",
       "game_name_en": "Alan Wake 2",
       "game_id": "AW2",
@@ -1212,6 +1235,7 @@
 | 스텔라 블레이드 | Stellar Blade | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 스토커 2 : 초르노빌의 심장 | S.T.A.L.K.E.R. 2: Heart of Chornobyl | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 아바타: 프론티어 오브 판도라 | Avatar: Frontiers of Pandora | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 아토믹 하트 | Atomic Heart | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 앨런 웨이크 2 | Alan Wake 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 어바우드 | Avowed | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 언차티드: 레거시 오브 시브즈 컬렉션 | UNCHARTED: Legacy of Thieves Collection | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
