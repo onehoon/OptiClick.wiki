@@ -6,6 +6,7 @@
 - [게임별 설정](Game-Settings)
 - [한국어 세부 기능 및 사용 가이드](한국어-세부-기능-및-사용-가이드)
 - [Supported Game List](Supported-Game-List)
+- [개인정보 처리방침](Privacy-Policy)
 
 ### 중요 안내
 
@@ -20,5 +21,6 @@
 - [Home](Home)
 - [Game Settings](Game-Settings)
 - [Supported Game List](Supported-Game-List)
+- [Privacy Policy](Privacy-Policy-English)
 
 > English detailed guide will be added later.
