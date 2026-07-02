@@ -33,14 +33,6 @@
     "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
     "NVIDIA": "RTX 20/30/40/50 Series",
     "detected_on": "2026-06-19"
-  },
-  {
-    "game_name_kr": "호그와트 레거시",
-    "game_name_en": "Hogwarts Legacy",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-06-16"
   }
 ]
 -->
@@ -51,7 +43,6 @@
 | Tainted Grail: The Fall of Avalon | Tainted Grail: The Fall of Avalon | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 아토믹 하트 | Atomic Heart | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 젠레스 존 제로 | Zenless Zone Zero | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 호그와트 레거시 | Hogwarts Legacy | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 
 
 > [!CAUTION]
@@ -75,7 +66,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-07-01",
+  "generated_on": "2026-07-02",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
