@@ -27,6 +27,14 @@
     "detected_on": "2026-07-12"
   },
   {
+    "game_name_kr": "하늘의 궤적 the 1st",
+    "game_name_en": "Sora no Kiseki the 1st",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-07-12"
+  },
+  {
     "game_name_kr": "Star Wars Outlaws",
     "game_name_en": "Star Wars Outlaws",
     "Intel": "Intel Arc Series",
@@ -58,6 +66,7 @@
 | MOUSE: P.I. For Hire | MOUSE: P.I. For Hire | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 마인즈아이 | MindsEye | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 발더스 게이트 3 | Baldur's Gate 3 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
+| 하늘의 궤적 the 1st | Sora no Kiseki the 1st | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Star Wars Outlaws | Star Wars Outlaws | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Tainted Grail: The Fall of Avalon | Tainted Grail: The Fall of Avalon | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 아토믹 하트 | Atomic Heart | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -1207,6 +1216,20 @@
       "cover_urls": []
     },
     {
+      "game_name_kr": "하늘의 궤적 the 1st",
+      "game_name_en": "Sora no Kiseki the 1st",
+      "game_id": "sora",
+      "game_ids": [
+        "sora"
+      ],
+      "cover_steam_app_id": "3447040",
+      "cover_steam_app_ids": [
+        "3447040"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
       "game_name_kr": "헬 이즈 어스",
       "game_name_en": "Hell is Us",
       "game_id": "HELLISUS",
@@ -1362,6 +1385,7 @@
 | 프래그마타 | Pragmata | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
 | 프로스트펑크 2 | Frostpunk 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 피의 거짓 | Lies of P | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 하늘의 궤적 the 1st | Sora no Kiseki the 1st | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 헬 이즈 어스 | Hell is Us | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 호그와트 레거시 | Hogwarts Legacy | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 호라이즌 제로던 리마스터 | Horizon Zero Dawn Remastered | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
