@@ -31,7 +31,7 @@
     "game_name_en": "Baldur's Gate 3",
     "Intel": "Intel Arc Series",
     "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
+    "NVIDIA": "Not Supported",
     "detected_on": "2026-07-12"
   },
   {
@@ -74,7 +74,7 @@
 | MOUSE: P.I. For Hire | MOUSE: P.I. For Hire | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 노 레스트 포 더 위키드 | No Rest for the Wicked | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 마인즈아이 | MindsEye | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 발더스 게이트 3 | Baldur's Gate 3 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 발더스 게이트 3 | Baldur's Gate 3 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
 | 하늘의 궤적 the 1st | Sora no Kiseki the 1st | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Star Wars Outlaws | Star Wars Outlaws | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Tainted Grail: The Fall of Avalon | Tainted Grail: The Fall of Avalon | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -1373,7 +1373,7 @@
 | 명조 (Steam) | Wuthering Waves (Steam) | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 몬스터 헌터 와일즈 | Monster Hunter Wilds | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
 | 몬스터헌터 스토리즈 3 엇갈린 운명 | Monster Hunter Stories 3: Twisted Reflection | Intel Arc Series | Not Supported | Not Supported |
-| 발더스 게이트 3 | Baldur's Gate 3 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 발더스 게이트 3 | Baldur's Gate 3 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
 | 붉은사막 | Crimson Desert | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 사이버펑크 2077 | Cyberpunk 2077 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 사일런트 힐 2 | Silent Hill 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
