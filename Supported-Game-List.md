@@ -31,7 +31,7 @@
     "game_name_en": "Baldur's Gate 3",
     "Intel": "Intel Arc Series",
     "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "Not Supported",
+    "NVIDIA": "RTX 20/30/40/50 Series",
     "detected_on": "2026-07-12"
   },
   {
