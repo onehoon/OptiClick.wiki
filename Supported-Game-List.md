@@ -35,6 +35,14 @@
     "detected_on": "2026-07-12"
   },
   {
+    "game_name_kr": "케나: 브릿지 오브 스피릿",
+    "game_name_en": "Kena: Bridge of Spirits",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-07-12"
+  },
+  {
     "game_name_kr": "하늘의 궤적 the 1st",
     "game_name_en": "Sora no Kiseki the 1st",
     "Intel": "Intel Arc Series",
@@ -75,6 +83,7 @@
 | 노 레스트 포 더 위키드 | No Rest for the Wicked | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 마인즈아이 | MindsEye | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 발더스 게이트 3 | Baldur's Gate 3 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
+| 케나: 브릿지 오브 스피릿 | Kena: Bridge of Spirits | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 하늘의 궤적 the 1st | Sora no Kiseki the 1st | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Star Wars Outlaws | Star Wars Outlaws | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Tainted Grail: The Fall of Avalon | Tainted Grail: The Fall of Avalon | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -1029,6 +1038,20 @@
       "cover_urls": []
     },
     {
+      "game_name_kr": "케나: 브릿지 오브 스피릿",
+      "game_name_en": "Kena: Bridge of Spirits",
+      "game_id": "kena",
+      "game_ids": [
+        "kena"
+      ],
+      "cover_steam_app_id": "1954200",
+      "cover_steam_app_ids": [
+        "1954200"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
       "game_name_kr": "쿠니츠가미: 패스 오브 더 가디스 [인텔 루나/팬서레이크 Only]",
       "game_name_en": "Kunitsu-Gami: Path of the Goddess [Intel Lunar/Panther lake Only]",
       "game_id": "kunitsugami",
@@ -1394,6 +1417,7 @@
 | 젠레스 존 제로 | Zenless Zone Zero | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 진・삼국무쌍 ORIGINS | Dynasty Warriors: Origins | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 컨트롤 | Control | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 케나: 브릿지 오브 스피릿 | Kena: Bridge of Spirits | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 쿠니츠가미: 패스 오브 더 가디스 [인텔 루나/팬서레이크 Only] | Kunitsu-Gami: Path of the Goddess [Intel Lunar/Panther lake Only] | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
 | 크로노스: 더 뉴 던 | Cronos: The New Dawn | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 클레르 옵스퀴르: 33 원정대 | Clair Obscur: Expedition 33 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
