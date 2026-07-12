@@ -217,20 +217,6 @@
       "cover_urls": []
     },
     {
-      "game_name_kr": "MOUSE: P.I. For Hire",
-      "game_name_en": "MOUSE: P.I. For Hire",
-      "game_id": "mousepi",
-      "game_ids": [
-        "mousepi"
-      ],
-      "cover_steam_app_id": "2416450",
-      "cover_steam_app_ids": [
-        "2416450"
-      ],
-      "cover_url": "",
-      "cover_urls": []
-    },
-    {
       "game_name_kr": "Samson",
       "game_name_en": "Samson",
       "game_id": "Samson",
@@ -1336,7 +1322,6 @@
 | Industria 2 | Industria 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | LEGO® Batman™: 레거시 오브 더 다크나이트 | LEGO® Batman™: Legacy of the Dark Knight | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Mortal Shell II - 오픈 베타 | Mortal Shell II - Open Beta | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| MOUSE: P.I. For Hire | MOUSE: P.I. For Hire | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Samson | Samson | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Star Wars Outlaws | Star Wars Outlaws | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Styx: Blades of Greed | Styx: Blades of Greed | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
