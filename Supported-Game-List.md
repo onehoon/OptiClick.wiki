@@ -11,6 +11,14 @@
     "detected_on": "2026-07-12"
   },
   {
+    "game_name_kr": "발더스 게이트 3",
+    "game_name_en": "Baldur's Gate 3",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*",
+    "NVIDIA": "Not Supported",
+    "detected_on": "2026-07-12"
+  },
+  {
     "game_name_kr": "Star Wars Outlaws",
     "game_name_en": "Star Wars Outlaws",
     "Intel": "Intel Arc Series",
@@ -40,6 +48,7 @@
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
 | 마인즈아이 | MindsEye | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 발더스 게이트 3 | Baldur's Gate 3 | Intel Arc Series | Radeon iGPU* | Not Supported |
 | Star Wars Outlaws | Star Wars Outlaws | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Tainted Grail: The Fall of Avalon | Tainted Grail: The Fall of Avalon | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 아토믹 하트 | Atomic Heart | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -671,6 +680,20 @@
       "cover_urls": []
     },
     {
+      "game_name_kr": "발더스 게이트 3",
+      "game_name_en": "Baldur's Gate 3",
+      "game_id": "bg3",
+      "game_ids": [
+        "bg3"
+      ],
+      "cover_steam_app_id": "1086940",
+      "cover_steam_app_ids": [
+        "1086940"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
       "game_name_kr": "붉은사막",
       "game_name_en": "Crimson Desert",
       "game_id": "CrimsonDesert",
@@ -1279,6 +1302,7 @@
 | 명조 (Steam) | Wuthering Waves (Steam) | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 몬스터 헌터 와일즈 | Monster Hunter Wilds | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
 | 몬스터헌터 스토리즈 3 엇갈린 운명 | Monster Hunter Stories 3: Twisted Reflection | Intel Arc Series | Not Supported | Not Supported |
+| 발더스 게이트 3 | Baldur's Gate 3 | Intel Arc Series | Radeon iGPU* | Not Supported |
 | 붉은사막 | Crimson Desert | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 사이버펑크 2077 | Cyberpunk 2077 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 사일런트 힐 2 | Silent Hill 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
