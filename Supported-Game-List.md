@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "마인즈아이",
+    "game_name_en": "MindsEye",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-07-12"
+  },
+  {
     "game_name_kr": "Star Wars Outlaws",
     "game_name_en": "Star Wars Outlaws",
     "Intel": "Intel Arc Series",
@@ -31,6 +39,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| 마인즈아이 | MindsEye | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Star Wars Outlaws | Star Wars Outlaws | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Tainted Grail: The Fall of Avalon | Tainted Grail: The Fall of Avalon | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 아토믹 하트 | Atomic Heart | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -559,6 +568,20 @@
       "cover_steam_app_id": "1817190",
       "cover_steam_app_ids": [
         "1817190"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "마인즈아이",
+      "game_name_en": "MindsEye",
+      "game_id": "mindseye",
+      "game_ids": [
+        "mindseye"
+      ],
+      "cover_steam_app_id": "3265250",
+      "cover_steam_app_ids": [
+        "3265250"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -1249,6 +1272,7 @@
 | 마블 스파이더맨 리마스터 | Marvel's Spider-Man Remastered | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 마블 스파이더맨2 | Marvel's Spider-Man 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 마블 스파이더맨: 마일즈 모랄레스 | Marvel's Spider-Man: Miles Morales | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 마인즈아이 | MindsEye | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 마피아: 올드 컨트리 | Mafia: The Old Country | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 메탈 기어 솔리드 델타: 스네이크 이터 | METAL GEAR SOLID Δ: SNAKE EATER | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 명말: 공허의 깃털 | Wuchang: Fallen Feathers | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
