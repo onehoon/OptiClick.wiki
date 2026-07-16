@@ -1066,8 +1066,8 @@
       "cover_urls": []
     },
     {
-      "game_name_kr": "쿠니츠가미: 패스 오브 더 가디스 [인텔 루나/팬서레이크 Only]",
-      "game_name_en": "Kunitsu-Gami: Path of the Goddess [Intel Lunar/Panther lake Only]",
+      "game_name_kr": "쿠니츠가미: 패스 오브 더 가디스",
+      "game_name_en": "Kunitsu-Gami: Path of the Goddess",
       "game_id": "kunitsugami",
       "game_ids": [
         "kunitsugami"
@@ -1433,7 +1433,7 @@
 | 진・삼국무쌍 ORIGINS | Dynasty Warriors: Origins | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 컨트롤 | Control | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 케나: 브릿지 오브 스피릿 | Kena: Bridge of Spirits | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 쿠니츠가미: 패스 오브 더 가디스 [인텔 루나/팬서레이크 Only] | Kunitsu-Gami: Path of the Goddess [Intel Lunar/Panther lake Only] | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
+| 쿠니츠가미: 패스 오브 더 가디스 | Kunitsu-Gami: Path of the Goddess | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
 | 크로노스: 더 뉴 던 | Cronos: The New Dawn | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 클레르 옵스퀴르: 33 원정대 | Clair Obscur: Expedition 33 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 킹덤컴 딜리버런스2 | Kingdom Come: Deliverance II | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
