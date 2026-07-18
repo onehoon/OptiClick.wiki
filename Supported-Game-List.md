@@ -3,6 +3,22 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "쥬라기 월드 에볼루션 2",
+    "game_name_en": "Jurassic World Evolution 2",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-07-18"
+  },
+  {
+    "game_name_kr": "쥬라기 월드 에볼루션 3",
+    "game_name_en": "Jurassic World Evolution 3",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-07-18"
+  },
+  {
     "game_name_kr": "갓 오브 워",
     "game_name_en": "God of War",
     "Intel": "Intel Arc Series",
@@ -63,6 +79,8 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| 쥬라기 월드 에볼루션 2 | Jurassic World Evolution 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 쥬라기 월드 에볼루션 3 | Jurassic World Evolution 3 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 갓 오브 워 | God of War | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | MOUSE: P.I. For Hire | MOUSE: P.I. For Hire | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 노 레스트 포 더 위키드 | No Rest for the Wicked | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -1006,6 +1024,34 @@
       "cover_urls": []
     },
     {
+      "game_name_kr": "쥬라기 월드 에볼루션 2",
+      "game_name_en": "Jurassic World Evolution 2",
+      "game_id": "jwe2",
+      "game_ids": [
+        "jwe2"
+      ],
+      "cover_steam_app_id": "1244460",
+      "cover_steam_app_ids": [
+        "1244460"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "쥬라기 월드 에볼루션 3",
+      "game_name_en": "Jurassic World Evolution 3",
+      "game_id": "jwe3",
+      "game_ids": [
+        "jwe3"
+      ],
+      "cover_steam_app_id": "2958130",
+      "cover_steam_app_ids": [
+        "2958130"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
       "game_name_kr": "진・삼국무쌍 ORIGINS",
       "game_name_en": "Dynasty Warriors: Origins",
       "game_id": "DWORIGINS",
@@ -1412,6 +1458,8 @@
 | 이환 | Neverness to Everness | Intel Lunar Lake, Panther Lake, Arc B Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 인조이 | inZOI | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 젠레스 존 제로 | Zenless Zone Zero | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 쥬라기 월드 에볼루션 2 | Jurassic World Evolution 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 쥬라기 월드 에볼루션 3 | Jurassic World Evolution 3 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 진・삼국무쌍 ORIGINS | Dynasty Warriors: Origins | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 컨트롤 | Control | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 케나: 브릿지 오브 스피릿 | Kena: Bridge of Spirits | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
