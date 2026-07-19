@@ -27,14 +27,6 @@
     "detected_on": "2026-07-16"
   },
   {
-    "game_name_kr": "MOUSE: P.I. For Hire",
-    "game_name_en": "MOUSE: P.I. For Hire",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-07-12"
-  },
-  {
     "game_name_kr": "노 레스트 포 더 위키드",
     "game_name_en": "No Rest for the Wicked",
     "Intel": "Intel Arc Series",
@@ -82,7 +74,6 @@
 | 쥬라기 월드 에볼루션 2 | Jurassic World Evolution 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 쥬라기 월드 에볼루션 3 | Jurassic World Evolution 3 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 갓 오브 워 | God of War | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| MOUSE: P.I. For Hire | MOUSE: P.I. For Hire | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 노 레스트 포 더 위키드 | No Rest for the Wicked | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 마인즈아이 | MindsEye | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 발더스 게이트 3 | Baldur's Gate 3 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -221,20 +212,6 @@
       "cover_steam_app_id": "4711740",
       "cover_steam_app_ids": [
         "4711740"
-      ],
-      "cover_url": "",
-      "cover_urls": []
-    },
-    {
-      "game_name_kr": "MOUSE: P.I. For Hire",
-      "game_name_en": "MOUSE: P.I. For Hire",
-      "game_id": "mousepi",
-      "game_ids": [
-        "mousepi"
-      ],
-      "cover_steam_app_id": "2416450",
-      "cover_steam_app_ids": [
-        "2416450"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -1401,7 +1378,6 @@
 | Industria 2 | Industria 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | LEGO® Batman™: 레거시 오브 더 다크나이트 | LEGO® Batman™: Legacy of the Dark Knight | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Mortal Shell II - 오픈 베타 | Mortal Shell II - Open Beta | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| MOUSE: P.I. For Hire | MOUSE: P.I. For Hire | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Samson | Samson | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Star Wars Outlaws | Star Wars Outlaws | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Styx: Blades of Greed | Styx: Blades of Greed | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
