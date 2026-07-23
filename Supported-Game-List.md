@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "코드 베인 II",
+    "game_name_en": "CODE VEIN II",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-07-23"
+  },
+  {
     "game_name_kr": "노 레스트 포 더 위키드",
     "game_name_en": "No Rest for the Wicked",
     "Intel": "Intel Arc Series",
@@ -71,6 +79,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| 코드 베인 II | CODE VEIN II | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 노 레스트 포 더 위키드 | No Rest for the Wicked | Intel Arc Series | Not Supported | Not Supported |
 | 쥬라기 월드 에볼루션 2 | Jurassic World Evolution 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 쥬라기 월드 에볼루션 3 | Jurassic World Evolution 3 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -102,7 +111,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-07-22",
+  "generated_on": "2026-07-23",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
@@ -1057,6 +1066,20 @@
       "cover_urls": []
     },
     {
+      "game_name_kr": "코드 베인 II",
+      "game_name_en": "CODE VEIN II",
+      "game_id": "cv2",
+      "game_ids": [
+        "cv2"
+      ],
+      "cover_steam_app_id": "2362060",
+      "cover_steam_app_ids": [
+        "2362060"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
       "game_name_kr": "쿠니츠가미: 패스 오브 더 가디스",
       "game_name_en": "Kunitsu-Gami: Path of the Goddess",
       "game_id": "kunitsugami",
@@ -1424,6 +1447,7 @@
 | 진・삼국무쌍 ORIGINS | Dynasty Warriors: Origins | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 컨트롤 | Control | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 케나: 브릿지 오브 스피릿 | Kena: Bridge of Spirits | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 코드 베인 II | CODE VEIN II | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 쿠니츠가미: 패스 오브 더 가디스 | Kunitsu-Gami: Path of the Goddess | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
 | 크로노스: 더 뉴 던 | Cronos: The New Dawn | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 클레르 옵스퀴르: 33 원정대 | Clair Obscur: Expedition 33 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
