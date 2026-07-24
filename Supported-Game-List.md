@@ -403,8 +403,8 @@
       "cover_urls": []
     },
     {
-      "game_name_kr": "귀무자 Way of the Sword 데모 [인텔 only]",
-      "game_name_en": "Onimusha: Way of the Sword DEMO [Intel only]",
+      "game_name_kr": "귀무자 Way of the Sword 데모",
+      "game_name_en": "Onimusha: Way of the Sword Demo",
       "game_id": "onimushademo",
       "game_ids": [
         "onimushademo"
@@ -501,8 +501,8 @@
       "cover_urls": []
     },
     {
-      "game_name_kr": "라스트 오브 어스 Part 1 [인텔 Only]",
-      "game_name_en": "The Last of Us Part I [Intel Only]",
+      "game_name_kr": "라스트 오브 어스 Part 1",
+      "game_name_en": "The Last of Us Part I",
       "game_id": "TLOU1",
       "game_ids": [
         "TLOU1"
@@ -1422,14 +1422,14 @@
 | 검은 신화 오공 | Black Myth Wukong | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 고딕 1 리메이크 | Gothic 1 Remake | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 고스트 오브 쓰시마 디렉터스컷 | Ghost of Tsushima Director's Cut | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 귀무자 Way of the Sword 데모 [인텔 only] | Onimusha: Way of the Sword DEMO [Intel only] | Intel Arc Series | Not Supported | Not Supported |
+| 귀무자 Way of the Sword 데모 | Onimusha: Way of the Sword Demo | Intel Arc Series | Not Supported | Not Supported |
 | 노 레스트 포 더 위키드 | No Rest for the Wicked | Intel Arc Series | Not Supported | Not Supported |
 | 닌자 가이덴 4 | NINJA GAIDEN 4 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 더 위쳐 3: 와일드 헌트 | The Witcher 3: Wild Hunt | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 데스 스트랜딩 디렉터스컷 | Death Stranding Director's Cut | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 디 얼터스 | The Alters | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 딥 락 갤럭틱 | Deep Rock Galactic | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 라스트 오브 어스 Part 1 [인텔 Only] | The Last of Us Part I [Intel Only] | Intel Arc Series | Not Supported | Not Supported |
+| 라스트 오브 어스 Part 1 | The Last of Us Part I | Intel Arc Series | Not Supported | Not Supported |
 | 라스트 오브 어스 Part2 | The Last of Us Part II | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 라이즈 오브 더 툼 레이더 | Rise of the Tomb Raider | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 라쳇 & 클랭크: 리프트 어파트 | Ratchet & Clank: Rift Apart | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
