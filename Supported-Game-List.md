@@ -585,8 +585,8 @@
       "cover_urls": []
     },
     {
-      "game_name_kr": "레지던트 이블 레퀴엠 [인텔 루나/팬서레이크 Only]",
-      "game_name_en": "Resident Evil Requiem [Intel Lunar/Panther lake Only]",
+      "game_name_kr": "레지던트 이블 레퀴엠",
+      "game_name_en": "Resident Evil Requiem",
       "game_id": "re9",
       "game_ids": [
         "re9"
@@ -1435,7 +1435,7 @@
 | 라쳇 & 클랭크: 리프트 어파트 | Ratchet & Clank: Rift Apart | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 레드 데드 리뎀션 | Red Dead Redemption | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 레드 데드 리뎀션 2 | Red Dead Redemption 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 레지던트 이블 레퀴엠 [인텔 루나/팬서레이크 Only] | Resident Evil Requiem [Intel Lunar/Panther lake Only] | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
+| 레지던트 이블 레퀴엠 | Resident Evil Requiem | Intel Lunar Lake, Panther Lake | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
 | 렘넌트 2 | Remnant II | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 마블 스파이더맨 리마스터 | Marvel's Spider-Man Remastered | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 마블 스파이더맨2 | Marvel's Spider-Man 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -1445,7 +1445,7 @@
 | 메탈 기어 솔리드 델타: 스네이크 이터 | METAL GEAR SOLID Δ: SNAKE EATER | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 명말: 공허의 깃털 | Wuchang: Fallen Feathers | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 명조 (Steam) | Wuthering Waves (Steam) | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 몬스터 헌터 와일즈 | Monster Hunter Wilds | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
+| 몬스터 헌터 와일즈 | Monster Hunter Wilds | Intel Lunar Lake, Panther Lake | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
 | 몬스터헌터 스토리즈 3 엇갈린 운명 | Monster Hunter Stories 3: Twisted Reflection | Intel Arc Series | Not Supported | Not Supported |
 | 발더스 게이트 3 | Baldur's Gate 3 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 붉은사막 | Crimson Desert | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
