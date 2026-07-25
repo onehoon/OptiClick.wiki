@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "Halo: Campaign Evolved",
+    "game_name_en": "Halo: Campaign Evolved",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-07-25"
+  },
+  {
     "game_name_kr": "드래곤소드 : 어웨이크닝",
     "game_name_en": "DragonSword : Awakening",
     "Intel": "Intel Arc Series",
@@ -73,20 +81,13 @@
     "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
     "NVIDIA": "RTX 20/30/40/50 Series",
     "detected_on": "2026-07-12"
-  },
-  {
-    "game_name_kr": "발더스 게이트 3",
-    "game_name_en": "Baldur's Gate 3",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-07-12"
   }
 ]
 -->
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| Halo: Campaign Evolved | Halo: Campaign Evolved | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 드래곤소드 : 어웨이크닝 | DragonSword : Awakening | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 퍼스트 버서커: 카잔 | The First Berserker: Khazan | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 디 얼터스 | The Alters | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -96,7 +97,6 @@
 | 쥬라기 월드 에볼루션 3 | Jurassic World Evolution 3 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 갓 오브 워 | God of War | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 마인즈아이 | MindsEye | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 발더스 게이트 3 | Baldur's Gate 3 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 
 
 > [!CAUTION]
@@ -174,6 +174,20 @@
       "cover_steam_app_id": "3124540",
       "cover_steam_app_ids": [
         "3124540"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "Halo: Campaign Evolved",
+      "game_name_en": "Halo: Campaign Evolved",
+      "game_id": "haloce",
+      "game_ids": [
+        "haloce"
+      ],
+      "cover_steam_app_id": "2806050",
+      "cover_steam_app_ids": [
+        "2806050"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -1434,6 +1448,7 @@
 | Dead as Disco | Dead as Disco | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Directive 8020 | Directive 8020 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Far Far West | Far Far West | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| Halo: Campaign Evolved | Halo: Campaign Evolved | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | High On Life 2 | High On Life 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Industria 2 | Industria 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | LEGO® Batman™: 레거시 오브 더 다크나이트 | LEGO® Batman™: Legacy of the Dark Knight | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
