@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "Grounded 2",
+    "game_name_en": "Grounded 2",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-07-26"
+  },
+  {
     "game_name_kr": "Halo: Campaign Evolved",
     "game_name_en": "Halo: Campaign Evolved",
     "Intel": "Intel Arc Series",
@@ -73,20 +81,13 @@
     "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
     "NVIDIA": "RTX 20/30/40/50 Series",
     "detected_on": "2026-07-16"
-  },
-  {
-    "game_name_kr": "마인즈아이",
-    "game_name_en": "MindsEye",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-07-12"
   }
 ]
 -->
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| Grounded 2 | Grounded 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Halo: Campaign Evolved | Halo: Campaign Evolved | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 드래곤소드 : 어웨이크닝 | DragonSword : Awakening | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 퍼스트 버서커: 카잔 | The First Berserker: Khazan | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -96,7 +97,6 @@
 | 쥬라기 월드 에볼루션 2 | Jurassic World Evolution 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 쥬라기 월드 에볼루션 3 | Jurassic World Evolution 3 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 갓 오브 워 | God of War | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 마인즈아이 | MindsEye | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 
 
 > [!CAUTION]
@@ -174,6 +174,20 @@
       "cover_steam_app_id": "3124540",
       "cover_steam_app_ids": [
         "3124540"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "Grounded 2",
+      "game_name_en": "Grounded 2",
+      "game_id": "grounded2",
+      "game_ids": [
+        "grounded2"
+      ],
+      "cover_steam_app_id": "2661300",
+      "cover_steam_app_ids": [
+        "2661300"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -1448,6 +1462,7 @@
 | Dead as Disco | Dead as Disco | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Directive 8020 | Directive 8020 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Far Far West | Far Far West | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| Grounded 2 | Grounded 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Halo: Campaign Evolved | Halo: Campaign Evolved | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | High On Life 2 | High On Life 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Industria 2 | Industria 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
