@@ -65,22 +65,6 @@
     "AMD": "Not Supported",
     "NVIDIA": "Not Supported",
     "detected_on": "2026-07-19"
-  },
-  {
-    "game_name_kr": "쥬라기 월드 에볼루션 2",
-    "game_name_en": "Jurassic World Evolution 2",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-07-18"
-  },
-  {
-    "game_name_kr": "쥬라기 월드 에볼루션 3",
-    "game_name_en": "Jurassic World Evolution 3",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-07-18"
   }
 ]
 -->
@@ -95,8 +79,6 @@
 | 디 얼터스 | The Alters | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 코드 베인 II | CODE VEIN II | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 노 레스트 포 더 위키드 | No Rest for the Wicked | Intel Arc Series | Not Supported | Not Supported |
-| 쥬라기 월드 에볼루션 2 | Jurassic World Evolution 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 쥬라기 월드 에볼루션 3 | Jurassic World Evolution 3 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 
 
 > [!CAUTION]
@@ -120,7 +102,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-08-01",
+  "generated_on": "2026-08-02",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
