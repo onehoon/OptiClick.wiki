@@ -3,6 +3,22 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "Beast of Reincarnation",
+    "game_name_en": "Beast of Reincarnation",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-08-03"
+  },
+  {
+    "game_name_kr": "Dead Island 2",
+    "game_name_en": "Dead Island 2",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-08-03"
+  },
+  {
     "game_name_kr": "언틸 던",
     "game_name_en": "Until Dawn",
     "Intel": "Intel Arc Series",
@@ -63,6 +79,8 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| Beast of Reincarnation | Beast of Reincarnation | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| Dead Island 2 | Dead Island 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 언틸 던 | Until Dawn | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Grounded 2 | Grounded 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Halo: Campaign Evolved | Halo: Campaign Evolved | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -110,6 +128,20 @@
       "cover_urls": []
     },
     {
+      "game_name_kr": "Beast of Reincarnation",
+      "game_name_en": "Beast of Reincarnation",
+      "game_id": "bor",
+      "game_ids": [
+        "bor"
+      ],
+      "cover_steam_app_id": "2001760",
+      "cover_steam_app_ids": [
+        "2001760"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
       "game_name_kr": "Dead as Disco",
       "game_name_en": "Dead as Disco",
       "game_id": "DeadasDisco",
@@ -119,6 +151,20 @@
       "cover_steam_app_id": "3404260",
       "cover_steam_app_ids": [
         "3404260"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "Dead Island 2",
+      "game_name_en": "Dead Island 2",
+      "game_id": "di2",
+      "game_ids": [
+        "di2"
+      ],
+      "cover_steam_app_id": "934700",
+      "cover_steam_app_ids": [
+        "934700"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -1446,7 +1492,9 @@
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
 | 007 퍼스트 라이트 | 007 First Light | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| Beast of Reincarnation | Beast of Reincarnation | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Dead as Disco | Dead as Disco | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| Dead Island 2 | Dead Island 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Directive 8020 | Directive 8020 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Far Far West | Far Far West | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Grounded 2 | Grounded 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
