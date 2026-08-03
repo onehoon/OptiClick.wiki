@@ -57,14 +57,6 @@
     "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
     "NVIDIA": "RTX 20/30/40/50 Series",
     "detected_on": "2026-07-23"
-  },
-  {
-    "game_name_kr": "노 레스트 포 더 위키드",
-    "game_name_en": "No Rest for the Wicked",
-    "Intel": "Intel Arc Series",
-    "AMD": "Not Supported",
-    "NVIDIA": "Not Supported",
-    "detected_on": "2026-07-19"
   }
 ]
 -->
@@ -78,7 +70,6 @@
 | 퍼스트 버서커: 카잔 | The First Berserker: Khazan | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 디 얼터스 | The Alters | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 코드 베인 II | CODE VEIN II | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 노 레스트 포 더 위키드 | No Rest for the Wicked | Intel Arc Series | Not Supported | Not Supported |
 
 
 > [!CAUTION]
@@ -102,7 +93,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-08-02",
+  "generated_on": "2026-08-03",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
