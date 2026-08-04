@@ -3,8 +3,8 @@
 <!-- newly-supported-games
 [
   {
-    "game_name_kr": "Beast of Reincarnation [Steam]",
-    "game_name_en": "Beast of Reincarnation [Steam]",
+    "game_name_kr": "Beast of Reincarnation",
+    "game_name_en": "Beast of Reincarnation",
     "Intel": "Intel Arc Series",
     "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
     "NVIDIA": "RTX 20/30/40/50 Series",
@@ -79,7 +79,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
-| Beast of Reincarnation [Steam] | Beast of Reincarnation [Steam] | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| Beast of Reincarnation | Beast of Reincarnation | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Dead Island 2 | Dead Island 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 언틸 던 | Until Dawn | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Grounded 2 | Grounded 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -128,8 +128,8 @@
       "cover_urls": []
     },
     {
-      "game_name_kr": "Beast of Reincarnation [Steam]",
-      "game_name_en": "Beast of Reincarnation [Steam]",
+      "game_name_kr": "Beast of Reincarnation",
+      "game_name_en": "Beast of Reincarnation",
       "game_id": "bor",
       "game_ids": [
         "bor"
@@ -1492,7 +1492,7 @@
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
 | 007 퍼스트 라이트 | 007 First Light | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| Beast of Reincarnation [Steam] | Beast of Reincarnation [Steam] | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| Beast of Reincarnation | Beast of Reincarnation | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Dead as Disco | Dead as Disco | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Dead Island 2 | Dead Island 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Directive 8020 | Directive 8020 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
