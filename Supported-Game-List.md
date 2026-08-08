@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "Tokyo Xtreme Racer",
+    "game_name_en": "Tokyo Xtreme Racer",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-08-08"
+  },
+  {
     "game_name_kr": "메트로 엑소더스 인핸스드 에디션",
     "game_name_en": "Metro Exodus Enhanced Edition",
     "Intel": "Intel Arc Series",
@@ -73,20 +81,13 @@
     "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
     "NVIDIA": "RTX 20/30/40/50 Series",
     "detected_on": "2026-07-25"
-  },
-  {
-    "game_name_kr": "퍼스트 버서커: 카잔",
-    "game_name_en": "The First Berserker: Khazan",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-07-25"
   }
 ]
 -->
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| Tokyo Xtreme Racer | Tokyo Xtreme Racer | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 메트로 엑소더스 인핸스드 에디션 | Metro Exodus Enhanced Edition | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 보더랜드 4 | Borderlands 4 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 유미아의 아틀리에: 추억의 연금술사와 창환의 땅 | Atelier Yumia: The Alchemist of Memories & the Envisioned Land | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -96,7 +97,6 @@
 | Grounded 2 | Grounded 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Halo: Campaign Evolved | Halo: Campaign Evolved | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 드래곤소드 : 어웨이크닝 | DragonSword : Awakening | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 퍼스트 버서커: 카잔 | The First Berserker: Khazan | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 
 
 > [!CAUTION]
@@ -370,6 +370,20 @@
       "cover_steam_app_id": "1449110",
       "cover_steam_app_ids": [
         "1449110"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "Tokyo Xtreme Racer",
+      "game_name_en": "Tokyo Xtreme Racer",
+      "game_id": "txr",
+      "game_ids": [
+        "txr"
+      ],
+      "cover_steam_app_id": "2634950",
+      "cover_steam_app_ids": [
+        "2634950"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -1560,6 +1574,7 @@
 | Tainted Grail: The Fall of Avalon | Tainted Grail: The Fall of Avalon | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | The Elder Scrolls IV: Oblivion Remastered | The Elder Scrolls IV: Oblivion Remastered | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | The Outer Worlds 2 | The Outer Worlds 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| Tokyo Xtreme Racer | Tokyo Xtreme Racer | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Windrose | Windrose | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 갓 오브 워 | God of War | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 갓 오브 워 라그나로크 | God of War Ragnarok | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
