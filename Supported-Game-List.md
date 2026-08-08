@@ -3,6 +3,22 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "메트로 엑소더스 인핸스드 에디션",
+    "game_name_en": "Metro Exodus Enhanced Edition",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-08-08"
+  },
+  {
+    "game_name_kr": "보더랜드 4",
+    "game_name_en": "Borderlands 4",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-08-08"
+  },
+  {
     "game_name_kr": "유미아의 아틀리에: 추억의 연금술사와 창환의 땅",
     "game_name_en": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land",
     "Intel": "Intel Arc Series",
@@ -71,6 +87,8 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| 메트로 엑소더스 인핸스드 에디션 | Metro Exodus Enhanced Edition | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 보더랜드 4 | Borderlands 4 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 유미아의 아틀리에: 추억의 연금술사와 창환의 땅 | Atelier Yumia: The Alchemist of Memories & the Envisioned Land | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Beast of Reincarnation | Beast of Reincarnation | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Dead Island 2 | Dead Island 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -749,6 +767,20 @@
       "cover_urls": []
     },
     {
+      "game_name_kr": "메트로 엑소더스 인핸스드 에디션",
+      "game_name_en": "Metro Exodus Enhanced Edition",
+      "game_id": "metro",
+      "game_ids": [
+        "metro"
+      ],
+      "cover_steam_app_id": "1449560",
+      "cover_steam_app_ids": [
+        "1449560"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
       "game_name_kr": "명말: 공허의 깃털",
       "game_name_en": "Wuchang: Fallen Feathers",
       "game_id": "Wuchang",
@@ -814,6 +846,20 @@
       "cover_steam_app_id": "1086940",
       "cover_steam_app_ids": [
         "1086940"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "보더랜드 4",
+      "game_name_en": "Borderlands 4",
+      "game_id": "bl4",
+      "game_ids": [
+        "bl4"
+      ],
+      "cover_steam_app_id": "1285190",
+      "cover_steam_app_ids": [
+        "1285190"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -1542,11 +1588,13 @@
 | 마인즈아이 | MindsEye | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 마피아: 올드 컨트리 | Mafia: The Old Country | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 메탈 기어 솔리드 델타: 스네이크 이터 | METAL GEAR SOLID Δ: SNAKE EATER | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 메트로 엑소더스 인핸스드 에디션 | Metro Exodus Enhanced Edition | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 명말: 공허의 깃털 | Wuchang: Fallen Feathers | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 명조 (Steam) | Wuthering Waves (Steam) | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 몬스터 헌터 와일즈 | Monster Hunter Wilds | Intel Lunar Lake, Panther Lake | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
 | 몬스터헌터 스토리즈 3 엇갈린 운명 | Monster Hunter Stories 3: Twisted Reflection | Intel Arc Series | Not Supported | Not Supported |
 | 발더스 게이트 3 | Baldur's Gate 3 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 보더랜드 4 | Borderlands 4 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 붉은사막 | Crimson Desert | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 사이버펑크 2077 | Cyberpunk 2077 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 사일런트 힐 2 | Silent Hill 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
