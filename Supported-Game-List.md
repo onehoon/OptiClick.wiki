@@ -57,30 +57,6 @@
     "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
     "NVIDIA": "RTX 20/30/40/50 Series",
     "detected_on": "2026-07-31"
-  },
-  {
-    "game_name_kr": "Grounded 2",
-    "game_name_en": "Grounded 2",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-07-26"
-  },
-  {
-    "game_name_kr": "Halo: Campaign Evolved",
-    "game_name_en": "Halo: Campaign Evolved",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-07-25"
-  },
-  {
-    "game_name_kr": "드래곤소드 : 어웨이크닝",
-    "game_name_en": "DragonSword : Awakening",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-07-25"
   }
 ]
 -->
@@ -94,9 +70,6 @@
 | Beast of Reincarnation | Beast of Reincarnation | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Dead Island 2 | Dead Island 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 언틸 던 | Until Dawn | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| Grounded 2 | Grounded 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| Halo: Campaign Evolved | Halo: Campaign Evolved | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 드래곤소드 : 어웨이크닝 | DragonSword : Awakening | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 
 
 > [!CAUTION]
@@ -120,7 +93,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-08-08",
+  "generated_on": "2026-08-10",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
