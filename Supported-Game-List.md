@@ -49,14 +49,6 @@
     "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
     "NVIDIA": "RTX 20/30/40/50 Series",
     "detected_on": "2026-08-03"
-  },
-  {
-    "game_name_kr": "언틸 던",
-    "game_name_en": "Until Dawn",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-07-31"
   }
 ]
 -->
@@ -69,7 +61,6 @@
 | 유미아의 아틀리에: 추억의 연금술사와 창환의 땅 | Atelier Yumia: The Alchemist of Memories & the Envisioned Land | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Beast of Reincarnation | Beast of Reincarnation | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Dead Island 2 | Dead Island 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 언틸 던 | Until Dawn | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 
 
 > [!CAUTION]
@@ -93,7 +84,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-08-11",
+  "generated_on": "2026-08-16",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
