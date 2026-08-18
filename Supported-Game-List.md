@@ -792,20 +792,6 @@
       "cover_urls": []
     },
     {
-      "game_name_kr": "몬스터 헌터 와일즈",
-      "game_name_en": "Monster Hunter Wilds",
-      "game_id": "MHW",
-      "game_ids": [
-        "MHW"
-      ],
-      "cover_steam_app_id": "2246340",
-      "cover_steam_app_ids": [
-        "2246340"
-      ],
-      "cover_url": "",
-      "cover_urls": []
-    },
-    {
       "game_name_kr": "몬스터헌터 스토리즈 3 엇갈린 운명",
       "game_name_en": "Monster Hunter Stories 3: Twisted Reflection",
       "game_id": "MHS3",
@@ -1576,7 +1562,6 @@
 | 메트로 엑소더스 인핸스드 에디션 | Metro Exodus Enhanced Edition | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 명말: 공허의 깃털 | Wuchang: Fallen Feathers | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 명조 (Steam) | Wuthering Waves (Steam) | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 몬스터 헌터 와일즈 | Monster Hunter Wilds | Intel Lunar Lake, Panther Lake | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
 | 몬스터헌터 스토리즈 3 엇갈린 운명 | Monster Hunter Stories 3: Twisted Reflection | Intel Arc Series | Not Supported | Not Supported |
 | 발더스 게이트 3 | Baldur's Gate 3 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 보더랜드 4 | Borderlands 4 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
