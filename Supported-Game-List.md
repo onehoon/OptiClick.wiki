@@ -33,14 +33,6 @@
     "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
     "NVIDIA": "RTX 20/30/40/50 Series",
     "detected_on": "2026-08-08"
-  },
-  {
-    "game_name_kr": "유미아의 아틀리에: 추억의 연금술사와 창환의 땅",
-    "game_name_en": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-08-05"
   }
 ]
 -->
@@ -51,7 +43,6 @@
 | Tokyo Xtreme Racer | Tokyo Xtreme Racer | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 메트로 엑소더스 인핸스드 에디션 | Metro Exodus Enhanced Edition | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 보더랜드 4 | Borderlands 4 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 유미아의 아틀리에: 추억의 연금술사와 창환의 땅 | Atelier Yumia: The Alchemist of Memories & the Envisioned Land | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 
 
 > [!CAUTION]
@@ -75,7 +66,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-08-18",
+  "generated_on": "2026-08-20",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
