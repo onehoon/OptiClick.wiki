@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "AI LIMIT",
+    "game_name_en": "AI LIMIT",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-08-22"
+  },
+  {
     "game_name_kr": "The Sinking City 2",
     "game_name_en": "The Sinking City 2",
     "Intel": "Intel Arc Series",
@@ -39,6 +47,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| AI LIMIT | AI LIMIT | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | The Sinking City 2 | The Sinking City 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Tokyo Xtreme Racer | Tokyo Xtreme Racer | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 메트로 엑소더스 인핸스드 에디션 | Metro Exodus Enhanced Edition | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -78,6 +87,20 @@
       "cover_steam_app_id": "3768760",
       "cover_steam_app_ids": [
         "3768760"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "AI LIMIT",
+      "game_name_en": "AI LIMIT",
+      "game_id": "ailmit",
+      "game_ids": [
+        "ailmit"
+      ],
+      "cover_steam_app_id": "2407270",
+      "cover_steam_app_ids": [
+        "2407270"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -1489,6 +1512,7 @@
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
 | 007 퍼스트 라이트 | 007 First Light | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| AI LIMIT | AI LIMIT | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Beast of Reincarnation | Beast of Reincarnation | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Dead as Disco | Dead as Disco | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Dead Island 2 | Dead Island 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
