@@ -66,7 +66,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-08-20",
+  "generated_on": "2026-08-22",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
@@ -937,20 +937,6 @@
       "cover_urls": []
     },
     {
-      "game_name_kr": "스토커 2 : 초르노빌의 심장",
-      "game_name_en": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-      "game_id": "Stalker2",
-      "game_ids": [
-        "Stalker2"
-      ],
-      "cover_steam_app_id": "1643320",
-      "cover_steam_app_ids": [
-        "1643320"
-      ],
-      "cover_url": "",
-      "cover_urls": []
-    },
-    {
       "game_name_kr": "아바타: 프론티어 오브 판도라",
       "game_name_en": "Avatar: Frontiers of Pandora",
       "game_id": "Avatar",
@@ -1564,7 +1550,6 @@
 | 스타워즈 제다이 서바이버 | STAR WARS Jedi: Survivor | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 스타필드 | Starfield | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 스텔라 블레이드 | Stellar Blade | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 스토커 2 : 초르노빌의 심장 | S.T.A.L.K.E.R. 2: Heart of Chornobyl | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 아바타: 프론티어 오브 판도라 | Avatar: Frontiers of Pandora | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 아토믹 하트 | Atomic Heart | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 앨런 웨이크 2 | Alan Wake 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
