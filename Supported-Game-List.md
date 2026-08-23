@@ -17,30 +17,6 @@
     "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
     "NVIDIA": "RTX 20/30/40/50 Series",
     "detected_on": "2026-08-18"
-  },
-  {
-    "game_name_kr": "Tokyo Xtreme Racer",
-    "game_name_en": "Tokyo Xtreme Racer",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-08-08"
-  },
-  {
-    "game_name_kr": "메트로 엑소더스 인핸스드 에디션",
-    "game_name_en": "Metro Exodus Enhanced Edition",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-08-08"
-  },
-  {
-    "game_name_kr": "보더랜드 4",
-    "game_name_en": "Borderlands 4",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-08-08"
   }
 ]
 -->
@@ -49,9 +25,6 @@
 |---|---|---|---|---|
 | AI LIMIT | AI LIMIT | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | The Sinking City 2 | The Sinking City 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| Tokyo Xtreme Racer | Tokyo Xtreme Racer | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 메트로 엑소더스 인핸스드 에디션 | Metro Exodus Enhanced Edition | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 보더랜드 4 | Borderlands 4 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 
 
 > [!CAUTION]
@@ -75,7 +48,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-08-22",
+  "generated_on": "2026-08-23",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
