@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "하늘의 궤적 the 2nd 데모",
+    "game_name_en": "Trails in the Sky 2nd Chapter Demo",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-08-23"
+  },
+  {
     "game_name_kr": "AI LIMIT",
     "game_name_en": "AI LIMIT",
     "Intel": "Intel Arc Series",
@@ -23,6 +31,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| 하늘의 궤적 the 2nd 데모 | Trails in the Sky 2nd Chapter Demo | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | AI LIMIT | AI LIMIT | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | The Sinking City 2 | The Sinking City 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 
@@ -1395,6 +1404,20 @@
       "cover_urls": []
     },
     {
+      "game_name_kr": "하늘의 궤적 the 2nd 데모",
+      "game_name_en": "Trails in the Sky 2nd Chapter Demo",
+      "game_id": "sora2",
+      "game_ids": [
+        "sora2"
+      ],
+      "cover_steam_app_id": "4225980",
+      "cover_steam_app_ids": [
+        "4225980"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
       "game_name_kr": "헬 이즈 어스",
       "game_name_en": "Hell is Us",
       "game_id": "HELLISUS",
@@ -1566,6 +1589,7 @@
 | 프로스트펑크 2 | Frostpunk 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 피의 거짓 | Lies of P | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 하늘의 궤적 the 1st | Sora no Kiseki the 1st | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 하늘의 궤적 the 2nd 데모 | Trails in the Sky 2nd Chapter Demo | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 헬 이즈 어스 | Hell is Us | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 호그와트 레거시 | Hogwarts Legacy | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 호라이즌 제로던 리마스터 | Horizon Zero Dawn Remastered | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
