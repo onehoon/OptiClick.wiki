@@ -11,6 +11,14 @@
     "detected_on": "2026-08-26"
   },
   {
+    "game_name_kr": "스토커 2 : 초르노빌의 심장",
+    "game_name_en": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-08-26"
+  },
+  {
     "game_name_kr": "인조이",
     "game_name_en": "inZOI",
     "Intel": "Intel Arc Series",
@@ -48,6 +56,7 @@
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
 | 몬스터 헌터 와일즈 | Monster Hunter Wilds | Not Supported | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
+| 스토커 2 : 초르노빌의 심장 | S.T.A.L.K.E.R. 2: Heart of Chornobyl | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 인조이 | inZOI | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 하늘의 궤적 the 2nd 데모 | Trails in the Sky 2nd Chapter Demo | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | AI LIMIT | AI LIMIT | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -974,6 +983,20 @@
       "cover_urls": []
     },
     {
+      "game_name_kr": "스토커 2 : 초르노빌의 심장",
+      "game_name_en": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+      "game_id": "Stalker2",
+      "game_ids": [
+        "Stalker2"
+      ],
+      "cover_steam_app_id": "1643320",
+      "cover_steam_app_ids": [
+        "1643320"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
       "game_name_kr": "아바타: 프론티어 오브 판도라",
       "game_name_en": "Avatar: Frontiers of Pandora",
       "game_id": "Avatar",
@@ -1603,6 +1626,7 @@
 | 스타워즈 제다이 서바이버 | STAR WARS Jedi: Survivor | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 스타필드 | Starfield | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 스텔라 블레이드 | Stellar Blade | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 스토커 2 : 초르노빌의 심장 | S.T.A.L.K.E.R. 2: Heart of Chornobyl | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 아바타: 프론티어 오브 판도라 | Avatar: Frontiers of Pandora | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 아토믹 하트 | Atomic Heart | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 앨런 웨이크 2 | Alan Wake 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
