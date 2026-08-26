@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "몬스터 헌터 와일즈",
+    "game_name_en": "Monster Hunter Wilds",
+    "Intel": "Not Supported",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "Not Supported",
+    "detected_on": "2026-08-26"
+  },
+  {
     "game_name_kr": "인조이",
     "game_name_en": "inZOI",
     "Intel": "Intel Arc Series",
@@ -39,6 +47,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| 몬스터 헌터 와일즈 | Monster Hunter Wilds | Not Supported | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
 | 인조이 | inZOI | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 하늘의 궤적 the 2nd 데모 | Trails in the Sky 2nd Chapter Demo | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | AI LIMIT | AI LIMIT | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -66,7 +75,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-08-23",
+  "generated_on": "2026-08-26",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
@@ -792,6 +801,20 @@
       "cover_steam_app_id": "3513350",
       "cover_steam_app_ids": [
         "3513350"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "몬스터 헌터 와일즈",
+      "game_name_en": "Monster Hunter Wilds",
+      "game_id": "MHW",
+      "game_ids": [
+        "MHW"
+      ],
+      "cover_steam_app_id": "2246340",
+      "cover_steam_app_ids": [
+        "2246340"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -1568,6 +1591,7 @@
 | 메트로 엑소더스 인핸스드 에디션 | Metro Exodus Enhanced Edition | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 명말: 공허의 깃털 | Wuchang: Fallen Feathers | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 명조 (Steam) | Wuthering Waves (Steam) | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 몬스터 헌터 와일즈 | Monster Hunter Wilds | Not Supported | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
 | 몬스터헌터 스토리즈 3 엇갈린 운명 | Monster Hunter Stories 3: Twisted Reflection | Intel Arc Series | Not Supported | Not Supported |
 | 발더스 게이트 3 | Baldur's Gate 3 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 보더랜드 4 | Borderlands 4 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
