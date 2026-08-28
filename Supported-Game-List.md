@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "Resonance: A Plague Tale Legacy",
+    "game_name_en": "Resonance: A Plague Tale Legacy",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-08-28"
+  },
+  {
     "game_name_kr": "몬스터 헌터 와일즈",
     "game_name_en": "Monster Hunter Wilds",
     "Intel": "Not Supported",
@@ -55,6 +63,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| Resonance: A Plague Tale Legacy | Resonance: A Plague Tale Legacy | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 몬스터 헌터 와일즈 | Monster Hunter Wilds | Not Supported | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
 | 스토커 2 : 초르노빌의 심장 | S.T.A.L.K.E.R. 2: Heart of Chornobyl | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 인조이 | inZOI | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -84,7 +93,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-08-26",
+  "generated_on": "2026-08-28",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
@@ -264,6 +273,20 @@
       "cover_steam_app_id": "2584270",
       "cover_steam_app_ids": [
         "2584270"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "Resonance: A Plague Tale Legacy",
+      "game_name_en": "Resonance: A Plague Tale Legacy",
+      "game_id": "resonance",
+      "game_ids": [
+        "resonance"
+      ],
+      "cover_steam_app_id": "2713000",
+      "cover_steam_app_ids": [
+        "2713000"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -1575,6 +1598,7 @@
 | Industria 2 | Industria 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | LEGO® Batman™: 레거시 오브 더 다크나이트 | LEGO® Batman™: Legacy of the Dark Knight | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Mortal Shell II | Mortal Shell II | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| Resonance: A Plague Tale Legacy | Resonance: A Plague Tale Legacy | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Samson | Samson | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Star Wars Outlaws | Star Wars Outlaws | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Styx: Blades of Greed | Styx: Blades of Greed | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
