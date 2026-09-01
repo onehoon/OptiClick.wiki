@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "A Plague Tale: Requiem",
+    "game_name_en": "A Plague Tale: Requiem",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "Not Supported",
+    "detected_on": "2026-09-01"
+  },
+  {
     "game_name_kr": "Resonance: A Plague Tale Legacy",
     "game_name_en": "Resonance: A Plague Tale Legacy",
     "Intel": "Intel Arc Series",
@@ -63,6 +71,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| A Plague Tale: Requiem | A Plague Tale: Requiem | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
 | Resonance: A Plague Tale Legacy | Resonance: A Plague Tale Legacy | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 몬스터 헌터 와일즈 | Monster Hunter Wilds | Not Supported | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
 | 스토커 2 : 초르노빌의 심장 | S.T.A.L.K.E.R. 2: Heart of Chornobyl | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -105,6 +114,20 @@
       "cover_steam_app_id": "3768760",
       "cover_steam_app_ids": [
         "3768760"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "A Plague Tale: Requiem",
+      "game_name_en": "A Plague Tale: Requiem",
+      "game_id": "plague",
+      "game_ids": [
+        "plague"
+      ],
+      "cover_steam_app_id": "1182900",
+      "cover_steam_app_ids": [
+        "1182900"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -1586,6 +1609,7 @@
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
 | 007 퍼스트 라이트 | 007 First Light | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| A Plague Tale: Requiem | A Plague Tale: Requiem | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
 | AI LIMIT | AI LIMIT | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Beast of Reincarnation | Beast of Reincarnation | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Dead as Disco | Dead as Disco | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
