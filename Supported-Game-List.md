@@ -57,14 +57,6 @@
     "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
     "NVIDIA": "RTX 20/30/40/50 Series",
     "detected_on": "2026-08-22"
-  },
-  {
-    "game_name_kr": "The Sinking City 2",
-    "game_name_en": "The Sinking City 2",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-08-18"
   }
 ]
 -->
@@ -78,7 +70,6 @@
 | 인조이 | inZOI | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 하늘의 궤적 the 2nd 데모 | Trails in the Sky 2nd Chapter Demo | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | AI LIMIT | AI LIMIT | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| The Sinking City 2 | The Sinking City 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 
 
 > [!CAUTION]
@@ -102,7 +93,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-09-01",
+  "generated_on": "2026-09-02",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
