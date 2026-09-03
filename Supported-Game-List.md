@@ -19,22 +19,6 @@
     "detected_on": "2026-08-28"
   },
   {
-    "game_name_kr": "몬스터 헌터 와일즈",
-    "game_name_en": "Monster Hunter Wilds",
-    "Intel": "Not Supported",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "Not Supported",
-    "detected_on": "2026-08-26"
-  },
-  {
-    "game_name_kr": "스토커 2 : 초르노빌의 심장",
-    "game_name_en": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-08-26"
-  },
-  {
     "game_name_kr": "인조이",
     "game_name_en": "inZOI",
     "Intel": "Intel Arc Series",
@@ -65,8 +49,6 @@
 |---|---|---|---|---|
 | A Plague Tale: Requiem | A Plague Tale: Requiem | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
 | Resonance: A Plague Tale Legacy | Resonance: A Plague Tale Legacy | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 몬스터 헌터 와일즈 | Monster Hunter Wilds | Not Supported | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 스토커 2 : 초르노빌의 심장 | S.T.A.L.K.E.R. 2: Heart of Chornobyl | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 인조이 | inZOI | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 하늘의 궤적 the 2nd 데모 | Trails in the Sky 2nd Chapter Demo | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | AI LIMIT | AI LIMIT | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
