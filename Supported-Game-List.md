@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "더 블러드 오브 던워커",
+    "game_name_en": "The Blood of Dawnwalker",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-09-03"
+  },
+  {
     "game_name_kr": "A Plague Tale: Requiem",
     "game_name_en": "A Plague Tale: Requiem",
     "Intel": "Intel Arc Series",
@@ -47,6 +55,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| 더 블러드 오브 던워커 | The Blood of Dawnwalker | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | A Plague Tale: Requiem | A Plague Tale: Requiem | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
 | Resonance: A Plague Tale Legacy | Resonance: A Plague Tale Legacy | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 인조이 | inZOI | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -75,7 +84,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-09-02",
+  "generated_on": "2026-09-03",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
@@ -521,6 +530,20 @@
       "cover_steam_app_id": "2627260",
       "cover_steam_app_ids": [
         "2627260"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "더 블러드 오브 던워커",
+      "game_name_en": "The Blood of Dawnwalker",
+      "game_id": "dawnwalker",
+      "game_ids": [
+        "dawnwalker"
+      ],
+      "cover_steam_app_id": "3751260",
+      "cover_steam_app_ids": [
+        "3751260"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -1613,6 +1636,7 @@
 | 귀무자 Way of the Sword 데모 | Onimusha: Way of the Sword Demo | Intel Arc Series | Not Supported | Not Supported |
 | 노 레스트 포 더 위키드 | No Rest for the Wicked | Intel Arc Series | Not Supported | Not Supported |
 | 닌자 가이덴 4 | NINJA GAIDEN 4 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 더 블러드 오브 던워커 | The Blood of Dawnwalker | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 더 위쳐 3: 와일드 헌트 | The Witcher 3: Wild Hunt | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 데스 스트랜딩 디렉터스컷 | Death Stranding Director's Cut | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 드래곤소드 : 어웨이크닝 | DragonSword : Awakening | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
