@@ -84,7 +84,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-09-03",
+  "generated_on": "2026-09-05",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
