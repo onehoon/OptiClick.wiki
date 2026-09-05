@@ -11,6 +11,14 @@
     "detected_on": "2026-09-05"
   },
   {
+    "game_name_kr": "Aliens: Fireteam Elite 2",
+    "game_name_en": "Aliens: Fireteam Elite 2",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-09-05"
+  },
+  {
     "game_name_kr": "Breathedge 2",
     "game_name_en": "Breathedge 2",
     "Intel": "Intel Arc Series",
@@ -72,6 +80,7 @@
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
 | 1666: Amsterdam | 1666: Amsterdam | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| Aliens: Fireteam Elite 2 | Aliens: Fireteam Elite 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Breathedge 2 | Breathedge 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 더 블러드 오브 던워커 | The Blood of Dawnwalker | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | A Plague Tale: Requiem | A Plague Tale: Requiem | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
@@ -156,6 +165,20 @@
       "cover_steam_app_id": "2407270",
       "cover_steam_app_ids": [
         "2407270"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "Aliens: Fireteam Elite 2",
+      "game_name_en": "Aliens: Fireteam Elite 2",
+      "game_id": "afe2",
+      "game_ids": [
+        "afe2"
+      ],
+      "cover_steam_app_id": "3448650",
+      "cover_steam_app_ids": [
+        "3448650"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -1654,6 +1677,7 @@
 | 1666: Amsterdam | 1666: Amsterdam | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | A Plague Tale: Requiem | A Plague Tale: Requiem | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
 | AI LIMIT | AI LIMIT | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| Aliens: Fireteam Elite 2 | Aliens: Fireteam Elite 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Beast of Reincarnation | Beast of Reincarnation | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Breathedge 2 | Breathedge 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Dead as Disco | Dead as Disco | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
