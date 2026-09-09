@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "귀무자 Way of the Sword",
+    "game_name_en": "Onimusha: Way of the Sword",
+    "Intel": "Intel Lunar Lake, Panther Lake",
+    "AMD": "Not Supported",
+    "NVIDIA": "Not Supported",
+    "detected_on": "2026-09-09"
+  },
+  {
     "game_name_kr": "1666: Amsterdam",
     "game_name_en": "1666: Amsterdam",
     "Intel": "Intel Arc Series",
@@ -55,6 +63,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| 귀무자 Way of the Sword | Onimusha: Way of the Sword | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
 | 1666: Amsterdam | 1666: Amsterdam | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Aliens: Fireteam Elite 2 | Aliens: Fireteam Elite 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Breathedge 2 | Breathedge 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -84,7 +93,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-09-07",
+  "generated_on": "2026-09-09",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
@@ -530,6 +539,20 @@
       "cover_steam_app_id": "2215430",
       "cover_steam_app_ids": [
         "2215430"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "귀무자 Way of the Sword",
+      "game_name_en": "Onimusha: Way of the Sword",
+      "game_id": "onimusha",
+      "game_ids": [
+        "onimusha"
+      ],
+      "cover_steam_app_id": "2638890",
+      "cover_steam_app_ids": [
+        "2638890"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -1678,6 +1701,7 @@
 | 검은 신화 오공 | Black Myth Wukong | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 고딕 1 리메이크 | Gothic 1 Remake | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 고스트 오브 쓰시마 디렉터스컷 | Ghost of Tsushima Director's Cut | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 귀무자 Way of the Sword | Onimusha: Way of the Sword | Intel Lunar Lake, Panther Lake | Not Supported | Not Supported |
 | 귀무자 Way of the Sword 데모 | Onimusha: Way of the Sword Demo | Intel Arc Series | Not Supported | Not Supported |
 | 노 레스트 포 더 위키드 | No Rest for the Wicked | Intel Arc Series | Not Supported | Not Supported |
 | 닌자 가이덴 4 | NINJA GAIDEN 4 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
