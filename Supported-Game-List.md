@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "Dragon's Dogma 2",
+    "game_name_en": "Dragon's Dogma 2",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-09-10"
+  },
+  {
     "game_name_kr": "귀무자 Way of the Sword",
     "game_name_en": "Onimusha: Way of the Sword",
     "Intel": "Intel Arc Series",
@@ -63,6 +71,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| Dragon's Dogma 2 | Dragon's Dogma 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 귀무자 Way of the Sword | Onimusha: Way of the Sword | Intel Arc Series | Not Supported | Not Supported |
 | 1666: Amsterdam | 1666: Amsterdam | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Aliens: Fireteam Elite 2 | Aliens: Fireteam Elite 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -231,6 +240,20 @@
       "cover_steam_app_id": "2255370",
       "cover_steam_app_ids": [
         "2255370"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "Dragon's Dogma 2",
+      "game_name_en": "Dragon's Dogma 2",
+      "game_id": "dd2",
+      "game_ids": [
+        "dd2"
+      ],
+      "cover_steam_app_id": "2054970",
+      "cover_steam_app_ids": [
+        "2054970"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -1679,6 +1702,7 @@
 | Dead as Disco | Dead as Disco | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Dead Island 2 | Dead Island 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Directive 8020 | Directive 8020 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| Dragon's Dogma 2 | Dragon's Dogma 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Far Far West | Far Far West | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Grounded 2 | Grounded 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Halo: Campaign Evolved | Halo: Campaign Evolved | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -1728,7 +1752,7 @@
 | 메트로 엑소더스 인핸스드 에디션 | Metro Exodus Enhanced Edition | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 명말: 공허의 깃털 | Wuchang: Fallen Feathers | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 명조 (Steam) | Wuthering Waves (Steam) | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 몬스터 헌터 와일즈 | Monster Hunter Wilds | Not Supported | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
+| 몬스터 헌터 와일즈 | Monster Hunter Wilds | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
 | 몬스터헌터 스토리즈 3 엇갈린 운명 | Monster Hunter Stories 3: Twisted Reflection | Intel Arc Series | Not Supported | Not Supported |
 | 발더스 게이트 3 | Baldur's Gate 3 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 보더랜드 4 | Borderlands 4 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
