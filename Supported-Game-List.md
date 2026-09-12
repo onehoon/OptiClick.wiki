@@ -57,14 +57,6 @@
     "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
     "NVIDIA": "Not Supported",
     "detected_on": "2026-09-01"
-  },
-  {
-    "game_name_kr": "Resonance: A Plague Tale Legacy",
-    "game_name_en": "Resonance: A Plague Tale Legacy",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-08-28"
   }
 ]
 -->
@@ -78,7 +70,6 @@
 | Breathedge 2 | Breathedge 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 더 블러드 오브 던워커 | The Blood of Dawnwalker | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | A Plague Tale: Requiem | A Plague Tale: Requiem | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Resonance: A Plague Tale Legacy | Resonance: A Plague Tale Legacy | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 
 
 > [!CAUTION]
@@ -102,7 +93,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-09-11",
+  "generated_on": "2026-09-12",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
