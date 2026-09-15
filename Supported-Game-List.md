@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "배니셔: 고스트 오브 뉴 에덴",
+    "game_name_en": "Banishers: Ghosts of New Eden",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-09-15"
+  },
+  {
     "game_name_kr": "Dragon's Dogma 2",
     "game_name_en": "Dragon's Dogma 2",
     "Intel": "Intel Arc Series",
@@ -63,6 +71,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| 배니셔: 고스트 오브 뉴 에덴 | Banishers: Ghosts of New Eden | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Dragon's Dogma 2 | Dragon's Dogma 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 귀무자 Way of the Sword | Onimusha: Way of the Sword | Intel Arc Series | Not Supported | Not Supported |
 | 1666: Amsterdam | 1666: Amsterdam | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -93,7 +102,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-09-14",
+  "generated_on": "2026-09-15",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
@@ -978,6 +987,20 @@
       "cover_urls": []
     },
     {
+      "game_name_kr": "배니셔: 고스트 오브 뉴 에덴",
+      "game_name_en": "Banishers: Ghosts of New Eden",
+      "game_id": "banishers",
+      "game_ids": [
+        "banishers"
+      ],
+      "cover_steam_app_id": "1493640",
+      "cover_steam_app_ids": [
+        "1493640"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
       "game_name_kr": "보더랜드 4",
       "game_name_en": "Borderlands 4",
       "game_id": "bl4",
@@ -1746,6 +1769,7 @@
 | 몬스터 헌터 와일즈 | Monster Hunter Wilds | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
 | 몬스터헌터 스토리즈 3 엇갈린 운명 | Monster Hunter Stories 3: Twisted Reflection | Intel Arc Series | Not Supported | Not Supported |
 | 발더스 게이트 3 | Baldur's Gate 3 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 배니셔: 고스트 오브 뉴 에덴 | Banishers: Ghosts of New Eden | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 보더랜드 4 | Borderlands 4 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 붉은사막 | Crimson Desert | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 사이버펑크 2077 | Cyberpunk 2077 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
