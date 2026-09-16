@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "The Last Caretaker",
+    "game_name_en": "The Last Caretaker",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-09-16"
+  },
+  {
     "game_name_kr": "배니셔: 고스트 오브 뉴 에덴",
     "game_name_en": "Banishers: Ghosts of New Eden",
     "Intel": "Intel Arc Series",
@@ -63,6 +71,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| The Last Caretaker | The Last Caretaker | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 배니셔: 고스트 오브 뉴 에덴 | Banishers: Ghosts of New Eden | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Dragon's Dogma 2 | Dragon's Dogma 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 귀무자 Way of the Sword | Onimusha: Way of the Sword | Intel Arc Series | Not Supported | Not Supported |
@@ -427,6 +436,20 @@
       "cover_steam_app_id": "2623190",
       "cover_steam_app_ids": [
         "2623190"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "The Last Caretaker",
+      "game_name_en": "The Last Caretaker",
+      "game_id": "caretaker",
+      "game_ids": [
+        "caretaker"
+      ],
+      "cover_steam_app_id": "1783560",
+      "cover_steam_app_ids": [
+        "1783560"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -1721,6 +1744,7 @@
 | Styx: Blades of Greed | Styx: Blades of Greed | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Tainted Grail: The Fall of Avalon | Tainted Grail: The Fall of Avalon | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | The Elder Scrolls IV: Oblivion Remastered | The Elder Scrolls IV: Oblivion Remastered | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| The Last Caretaker | The Last Caretaker | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | The Outer Worlds 2 | The Outer Worlds 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | The Sinking City 2 | The Sinking City 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Tokyo Xtreme Racer | Tokyo Xtreme Racer | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
