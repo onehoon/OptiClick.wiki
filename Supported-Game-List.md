@@ -57,14 +57,6 @@
     "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
     "NVIDIA": "RTX 20/30/40/50 Series",
     "detected_on": "2026-09-05"
-  },
-  {
-    "game_name_kr": "더 블러드 오브 던워커",
-    "game_name_en": "The Blood of Dawnwalker",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-09-03"
   }
 ]
 -->
@@ -78,7 +70,6 @@
 | 1666: Amsterdam | 1666: Amsterdam | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Aliens: Fireteam Elite 2 | Aliens: Fireteam Elite 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Breathedge 2 | Breathedge 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 더 블러드 오브 던워커 | The Blood of Dawnwalker | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 
 
 > [!CAUTION]
@@ -102,7 +93,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-09-17",
+  "generated_on": "2026-09-18",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
