@@ -1879,7 +1879,7 @@
 | 크로노스: 더 뉴 던 | Cronos: The New Dawn | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 클레르 옵스퀴르: 33 원정대 | Clair Obscur: Expedition 33 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 킹덤컴 딜리버런스2 | Kingdom Come: Deliverance II | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 타이탄 퀘스트 2 | Titan Quest II | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 타이탄 퀘스트 2 | Titan Quest II | Not Supported | Not Supported | RTX 20/30/40/50 Series |
 | 파이널 판타지 VII 리버스 | Final Fantasy VII Rebirth | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 파이널 판타지 XVI | Final Fantasy XVI | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 패스 오브 엑자일 2 | Path of Exile 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
