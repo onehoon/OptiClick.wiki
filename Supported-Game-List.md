@@ -65,14 +65,6 @@
     "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
     "NVIDIA": "RTX 20/30/40/50 Series",
     "detected_on": "2026-09-10"
-  },
-  {
-    "game_name_kr": "귀무자 Way of the Sword",
-    "game_name_en": "Onimusha: Way of the Sword",
-    "Intel": "Intel Arc Series",
-    "AMD": "Not Supported",
-    "NVIDIA": "Not Supported",
-    "detected_on": "2026-09-09"
   }
 ]
 -->
@@ -87,7 +79,6 @@
 | The Last Caretaker | The Last Caretaker | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 배니셔: 고스트 오브 뉴 에덴 | Banishers: Ghosts of New Eden | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Dragon's Dogma 2 | Dragon's Dogma 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 귀무자 Way of the Sword | Onimusha: Way of the Sword | Intel Arc Series | Not Supported | Not Supported |
 
 
 > [!CAUTION]
@@ -111,7 +102,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-09-23",
+  "generated_on": "2026-09-24",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
