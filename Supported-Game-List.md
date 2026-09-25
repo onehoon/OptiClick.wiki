@@ -57,14 +57,6 @@
     "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
     "NVIDIA": "RTX 20/30/40/50 Series",
     "detected_on": "2026-09-15"
-  },
-  {
-    "game_name_kr": "Dragon's Dogma 2",
-    "game_name_en": "Dragon's Dogma 2",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-09-10"
   }
 ]
 -->
@@ -78,7 +70,6 @@
 | Shadow of the Tomb Raider | Shadow of the Tomb Raider | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | The Last Caretaker | The Last Caretaker | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 배니셔: 고스트 오브 뉴 에덴 | Banishers: Ghosts of New Eden | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| Dragon's Dogma 2 | Dragon's Dogma 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 
 
 > [!CAUTION]
@@ -102,7 +93,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-09-24",
+  "generated_on": "2026-09-25",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
