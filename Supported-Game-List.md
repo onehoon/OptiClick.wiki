@@ -11,6 +11,14 @@
     "detected_on": "2026-09-27"
   },
   {
+    "game_name_kr": "스타워즈 제로 컴퍼니™",
+    "game_name_en": "STAR WARS Zero Company™",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-09-27"
+  },
+  {
     "game_name_kr": "컨트롤：레조넌트",
     "game_name_en": "CONTROL Resonant",
     "Intel": "Intel Arc Series",
@@ -80,6 +88,7 @@
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
 | DEATH STRANDING 2: ON THE BEACH | DEATH STRANDING 2: ON THE BEACH | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 스타워즈 제로 컴퍼니™ | STAR WARS Zero Company™ | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 컨트롤：레조넌트 | CONTROL Resonant | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | SILENT HILL: Townfall | SILENT HILL: Townfall | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 애니모 | Aniimo | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -1192,6 +1201,20 @@
       "cover_urls": []
     },
     {
+      "game_name_kr": "스타워즈 제로 컴퍼니™",
+      "game_name_en": "STAR WARS Zero Company™",
+      "game_id": "swzc",
+      "game_ids": [
+        "swzc"
+      ],
+      "cover_steam_app_id": "2075800",
+      "cover_steam_app_ids": [
+        "2075800"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
       "game_name_kr": "스타필드",
       "game_name_en": "Starfield",
       "game_id": "starfield",
@@ -1904,6 +1927,7 @@
 | 사일런트 힐 f | Silent Hill f | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 새티스팩토리 | Satisfactory | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 스타워즈 제다이 서바이버 | STAR WARS Jedi: Survivor | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 스타워즈 제로 컴퍼니™ | STAR WARS Zero Company™ | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 스타필드 | Starfield | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 스텔라 블레이드 | Stellar Blade | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 스토커 2 : 초르노빌의 심장 | S.T.A.L.K.E.R. 2: Heart of Chornobyl | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
