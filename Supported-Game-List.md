@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "Dead Space (2023)",
+    "game_name_en": "Dead Space (2023)",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-09-27"
+  },
+  {
     "game_name_kr": "DEATH STRANDING 2: ON THE BEACH",
     "game_name_en": "DEATH STRANDING 2: ON THE BEACH",
     "Intel": "Intel Arc Series",
@@ -73,20 +81,13 @@
     "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
     "NVIDIA": "RTX 20/30/40/50 Series",
     "detected_on": "2026-09-16"
-  },
-  {
-    "game_name_kr": "배니셔: 고스트 오브 뉴 에덴",
-    "game_name_en": "Banishers: Ghosts of New Eden",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-09-15"
   }
 ]
 -->
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| Dead Space (2023) | Dead Space (2023) | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | DEATH STRANDING 2: ON THE BEACH | DEATH STRANDING 2: ON THE BEACH | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 스타워즈 제로 컴퍼니™ | STAR WARS Zero Company™ | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 컨트롤：레조넌트 | CONTROL Resonant | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -96,7 +97,6 @@
 | Marvel's Guardians of the Galaxy | Marvel's Guardians of the Galaxy | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Shadow of the Tomb Raider | Shadow of the Tomb Raider | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | The Last Caretaker | The Last Caretaker | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 배니셔: 고스트 오브 뉴 에덴 | Banishers: Ghosts of New Eden | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 
 
 > [!CAUTION]
@@ -244,6 +244,20 @@
       "cover_steam_app_id": "934700",
       "cover_steam_app_ids": [
         "934700"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "Dead Space (2023)",
+      "game_name_en": "Dead Space (2023)",
+      "game_id": "deadspace",
+      "game_ids": [
+        "deadspace"
+      ],
+      "cover_steam_app_id": "1693980",
+      "cover_steam_app_ids": [
+        "1693980"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -1859,6 +1873,7 @@
 | Breathedge 2 | Breathedge 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Dead as Disco | Dead as Disco | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Dead Island 2 | Dead Island 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| Dead Space (2023) | Dead Space (2023) | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | DEATH STRANDING 2: ON THE BEACH | DEATH STRANDING 2: ON THE BEACH | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Directive 8020 | Directive 8020 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Dragon's Dogma 2 | Dragon's Dogma 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
