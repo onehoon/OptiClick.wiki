@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "The Ascent",
+    "game_name_en": "The Ascent",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-10-07"
+  },
+  {
     "game_name_kr": "룬스케이프: 드래곤와일즈",
     "game_name_en": "RuneScape: Dragonwilds",
     "Intel": "Intel Arc Series",
@@ -55,6 +63,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| The Ascent | The Ascent | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 룬스케이프: 드래곤와일즈 | RuneScape: Dragonwilds | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Dead Space (2023) | Dead Space (2023) | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | DEATH STRANDING 2: ON THE BEACH | DEATH STRANDING 2: ON THE BEACH | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -488,6 +497,20 @@
       "cover_steam_app_id": "1466060",
       "cover_steam_app_ids": [
         "1466060"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "The Ascent",
+      "game_name_en": "The Ascent",
+      "game_id": "ascent",
+      "game_ids": [
+        "ascent"
+      ],
+      "cover_steam_app_id": "979690",
+      "cover_steam_app_ids": [
+        "979690"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -1871,6 +1894,7 @@
 | Star Wars Outlaws | Star Wars Outlaws | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Styx: Blades of Greed | Styx: Blades of Greed | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Tainted Grail: The Fall of Avalon | Tainted Grail: The Fall of Avalon | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| The Ascent | The Ascent | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | The Elder Scrolls IV: Oblivion Remastered | The Elder Scrolls IV: Oblivion Remastered | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | The Last Caretaker | The Last Caretaker | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | The Outer Worlds 2 | The Outer Worlds 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
