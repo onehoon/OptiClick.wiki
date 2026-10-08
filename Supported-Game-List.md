@@ -1925,7 +1925,7 @@
 | 메트로 엑소더스 인핸스드 에디션 | Metro Exodus Enhanced Edition | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 명말: 공허의 깃털 | Wuchang: Fallen Feathers | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 명조 (Steam) | Wuthering Waves (Steam) | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 몬스터 헌터 와일즈 | Monster Hunter Wilds | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
+| 몬스터 헌터 와일즈 | Monster Hunter Wilds | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 몬스터헌터 스토리즈 3 엇갈린 운명 | Monster Hunter Stories 3: Twisted Reflection | Intel Arc Series | Not Supported | Not Supported |
 | 발더스 게이트 3 | Baldur's Gate 3 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 배니셔: 고스트 오브 뉴 에덴 | Banishers: Ghosts of New Eden | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
