@@ -41,14 +41,6 @@
     "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
     "NVIDIA": "RTX 20/30/40/50 Series",
     "detected_on": "2026-09-27"
-  },
-  {
-    "game_name_kr": "컨트롤：레조넌트",
-    "game_name_en": "CONTROL Resonant",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-09-25"
   }
 ]
 -->
@@ -60,7 +52,6 @@
 | Dead Space (2023) | Dead Space (2023) | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | DEATH STRANDING 2: ON THE BEACH | DEATH STRANDING 2: ON THE BEACH | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 스타워즈 제로 컴퍼니™ | STAR WARS Zero Company™ | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 컨트롤：레조넌트 | CONTROL Resonant | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 
 
 > [!CAUTION]
@@ -84,7 +75,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-10-09",
+  "generated_on": "2026-10-10",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
