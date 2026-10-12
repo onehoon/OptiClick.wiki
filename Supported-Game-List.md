@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "Returnal™",
+    "game_name_en": "Returnal™",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-10-12"
+  },
+  {
     "game_name_kr": "The Ascent",
     "game_name_en": "The Ascent",
     "Intel": "Intel Arc Series",
@@ -17,41 +25,15 @@
     "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
     "NVIDIA": "RTX 20/30/40/50 Series",
     "detected_on": "2026-09-29"
-  },
-  {
-    "game_name_kr": "Dead Space (2023)",
-    "game_name_en": "Dead Space (2023)",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-09-27"
-  },
-  {
-    "game_name_kr": "DEATH STRANDING 2: ON THE BEACH",
-    "game_name_en": "DEATH STRANDING 2: ON THE BEACH",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-09-27"
-  },
-  {
-    "game_name_kr": "스타워즈 제로 컴퍼니™",
-    "game_name_en": "STAR WARS Zero Company™",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-09-27"
   }
 ]
 -->
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| Returnal™ | Returnal™ | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | The Ascent | The Ascent | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 룬스케이프: 드래곤와일즈 | RuneScape: Dragonwilds | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| Dead Space (2023) | Dead Space (2023) | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| DEATH STRANDING 2: ON THE BEACH | DEATH STRANDING 2: ON THE BEACH | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 스타워즈 제로 컴퍼니™ | STAR WARS Zero Company™ | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 
 
 > [!CAUTION]
@@ -75,7 +57,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-10-11",
+  "generated_on": "2026-10-12",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
@@ -395,6 +377,20 @@
       "cover_steam_app_id": "2713000",
       "cover_steam_app_ids": [
         "2713000"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "Returnal™",
+      "game_name_en": "Returnal™",
+      "game_id": "returnal",
+      "game_ids": [
+        "returnal"
+      ],
+      "cover_steam_app_id": "1649240",
+      "cover_steam_app_ids": [
+        "1649240"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -1870,6 +1866,7 @@
 | Marvel's Guardians of the Galaxy | Marvel's Guardians of the Galaxy | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Mortal Shell II | Mortal Shell II | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Resonance: A Plague Tale Legacy | Resonance: A Plague Tale Legacy | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| Returnal™ | Returnal™ | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Samson | Samson | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Shadow of the Tomb Raider | Shadow of the Tomb Raider | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | SILENT HILL: Townfall | SILENT HILL: Townfall | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
