@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "Clive Barker's Hellraiser: Revival",
+    "game_name_en": "Clive Barker's Hellraiser: Revival",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-10-12"
+  },
+  {
     "game_name_kr": "Returnal™",
     "game_name_en": "Returnal™",
     "Intel": "Intel Arc Series",
@@ -31,6 +39,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| Clive Barker's Hellraiser: Revival | Clive Barker's Hellraiser: Revival | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Returnal™ | Returnal™ | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | The Ascent | The Ascent | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 룬스케이프: 드래곤와일즈 | RuneScape: Dragonwilds | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -153,6 +162,20 @@
       "cover_steam_app_id": "2412960",
       "cover_steam_app_ids": [
         "2412960"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "Clive Barker's Hellraiser: Revival",
+      "game_name_en": "Clive Barker's Hellraiser: Revival",
+      "game_id": "hellraiser",
+      "game_ids": [
+        "hellraiser"
+      ],
+      "cover_steam_app_id": "1551980",
+      "cover_steam_app_ids": [
+        "1551980"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -1850,6 +1873,7 @@
 | Aliens: Fireteam Elite 2 | Aliens: Fireteam Elite 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Beast of Reincarnation | Beast of Reincarnation | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Breathedge 2 | Breathedge 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| Clive Barker's Hellraiser: Revival | Clive Barker's Hellraiser: Revival | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Dead as Disco | Dead as Disco | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Dead Island 2 | Dead Island 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Dead Space (2023) | Dead Space (2023) | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
