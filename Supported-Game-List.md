@@ -25,14 +25,6 @@
     "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
     "NVIDIA": "RTX 20/30/40/50 Series",
     "detected_on": "2026-10-07"
-  },
-  {
-    "game_name_kr": "룬스케이프: 드래곤와일즈",
-    "game_name_en": "RuneScape: Dragonwilds",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-09-29"
   }
 ]
 -->
@@ -42,7 +34,6 @@
 | Clive Barker's Hellraiser: Revival | Clive Barker's Hellraiser: Revival | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Returnal™ | Returnal™ | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | The Ascent | The Ascent | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 룬스케이프: 드래곤와일즈 | RuneScape: Dragonwilds | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 
 
 > [!CAUTION]
@@ -66,7 +57,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-10-13",
+  "generated_on": "2026-10-14",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
