@@ -676,20 +676,6 @@
       "cover_urls": []
     },
     {
-      "game_name_kr": "귀무자 Way of the Sword 데모",
-      "game_name_en": "Onimusha: Way of the Sword Demo",
-      "game_id": "onimushademo",
-      "game_ids": [
-        "onimushademo"
-      ],
-      "cover_steam_app_id": "2638890",
-      "cover_steam_app_ids": [
-        "2638890"
-      ],
-      "cover_url": "",
-      "cover_urls": []
-    },
-    {
       "game_name_kr": "노 레스트 포 더 위키드",
       "game_name_en": "No Rest for the Wicked",
       "game_id": "norest",
@@ -1901,7 +1887,6 @@
 | 고딕 1 리메이크 | Gothic 1 Remake | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 고스트 오브 쓰시마 디렉터스컷 | Ghost of Tsushima Director's Cut | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 귀무자 Way of the Sword | Onimusha: Way of the Sword | Intel Arc Series | Not Supported | Not Supported |
-| 귀무자 Way of the Sword 데모 | Onimusha: Way of the Sword Demo | Intel Arc Series | Not Supported | Not Supported |
 | 노 레스트 포 더 위키드 | No Rest for the Wicked | Intel Arc Series | Not Supported | Not Supported |
 | 닌자 가이덴 4 | NINJA GAIDEN 4 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 더 블러드 오브 던워커 | The Blood of Dawnwalker | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
