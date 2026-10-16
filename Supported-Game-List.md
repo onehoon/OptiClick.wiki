@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "Valor Mortis",
+    "game_name_en": "Valor Mortis",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-10-16"
+  },
+  {
     "game_name_kr": "Clive Barker's Hellraiser: Revival",
     "game_name_en": "Clive Barker's Hellraiser: Revival",
     "Intel": "Intel Arc Series",
@@ -31,6 +39,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| Valor Mortis | Valor Mortis | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Clive Barker's Hellraiser: Revival | Clive Barker's Hellraiser: Revival | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Returnal™ | Returnal™ | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | The Ascent | The Ascent | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -573,6 +582,20 @@
       "cover_steam_app_id": "2634950",
       "cover_steam_app_ids": [
         "2634950"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "Valor Mortis",
+      "game_name_en": "Valor Mortis",
+      "game_id": "valormortis",
+      "game_ids": [
+        "valormortis"
+      ],
+      "cover_steam_app_id": "2828710",
+      "cover_steam_app_ids": [
+        "2828710"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -1880,6 +1903,7 @@
 | The Outer Worlds 2 | The Outer Worlds 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | The Sinking City 2 | The Sinking City 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Tokyo Xtreme Racer | Tokyo Xtreme Racer | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| Valor Mortis | Valor Mortis | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Windrose | Windrose | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 갓 오브 워 | God of War | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 갓 오브 워 라그나로크 | God of War Ragnarok | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
