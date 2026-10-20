@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "BeamNG.drive",
+    "game_name_en": "BeamNG.drive",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-10-20"
+  },
+  {
     "game_name_kr": "인슈라오디드",
     "game_name_en": "Enshrouded",
     "Intel": "Intel Arc Series",
@@ -63,6 +71,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| BeamNG.drive | BeamNG.drive | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 인슈라오디드 | Enshrouded | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Dying Light: The Beast | Dying Light: The Beast | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Sackboy™: A Big Adventure | Sackboy™: A Big Adventure | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -161,6 +170,20 @@
       "cover_steam_app_id": "3448650",
       "cover_steam_app_ids": [
         "3448650"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "BeamNG.drive",
+      "game_name_en": "BeamNG.drive",
+      "game_id": "beamng",
+      "game_ids": [
+        "beamng"
+      ],
+      "cover_steam_app_id": "284160",
+      "cover_steam_app_ids": [
+        "284160"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -1940,6 +1963,7 @@
 | A Plague Tale: Requiem | A Plague Tale: Requiem | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
 | AI LIMIT | AI LIMIT | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Aliens: Fireteam Elite 2 | Aliens: Fireteam Elite 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| BeamNG.drive | BeamNG.drive | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Beast of Reincarnation | Beast of Reincarnation | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Breathedge 2 | Breathedge 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Clive Barker's Hellraiser: Revival | Clive Barker's Hellraiser: Revival | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
