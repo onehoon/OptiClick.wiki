@@ -96,20 +96,6 @@
   "generated_on": "2026-10-25",
   "games": [
     {
-      "game_name_kr": "007 퍼스트 라이트",
-      "game_name_en": "007 First Light",
-      "game_id": "oo7FL",
-      "game_ids": [
-        "oo7FL"
-      ],
-      "cover_steam_app_id": "3768760",
-      "cover_steam_app_ids": [
-        "3768760"
-      ],
-      "cover_url": "",
-      "cover_urls": []
-    },
-    {
       "game_name_kr": "1666: Amsterdam",
       "game_name_en": "1666: Amsterdam",
       "game_id": "1666amsterdam",
@@ -1949,7 +1935,6 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
-| 007 퍼스트 라이트 | 007 First Light | Not Supported | Not Supported | RTX 20/30/40/50 Series |
 | 1666: Amsterdam | 1666: Amsterdam | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | A Plague Tale: Requiem | A Plague Tale: Requiem | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
 | AI LIMIT | AI LIMIT | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
