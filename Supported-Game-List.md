@@ -93,7 +93,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-10-25",
+  "generated_on": "2026-10-26",
   "games": [
     {
       "game_name_kr": "1666: Amsterdam",
