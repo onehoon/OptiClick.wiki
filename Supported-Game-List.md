@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "DOOM: The Dark Ages",
+    "game_name_en": "DOOM: The Dark Ages",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-10-27"
+  },
+  {
     "game_name_kr": "BeamNG.drive",
     "game_name_en": "BeamNG.drive",
     "Intel": "Intel Arc Series",
@@ -47,6 +55,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| DOOM: The Dark Ages | DOOM: The Dark Ages | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | BeamNG.drive | BeamNG.drive | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 인슈라오디드 | Enshrouded | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Dying Light: The Beast | Dying Light: The Beast | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -255,6 +264,20 @@
       "cover_steam_app_id": "2255370",
       "cover_steam_app_ids": [
         "2255370"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "DOOM: The Dark Ages",
+      "game_name_en": "DOOM: The Dark Ages",
+      "game_id": "darkages",
+      "game_ids": [
+        "darkages"
+      ],
+      "cover_steam_app_id": "3017860",
+      "cover_steam_app_ids": [
+        "3017860"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -1930,6 +1953,7 @@
 | Dead Space (2023) | Dead Space (2023) | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | DEATH STRANDING 2: ON THE BEACH | DEATH STRANDING 2: ON THE BEACH | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Directive 8020 | Directive 8020 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| DOOM: The Dark Ages | DOOM: The Dark Ages | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Dragon's Dogma 2 | Dragon's Dogma 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Dying Light: The Beast | Dying Light: The Beast | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Far Far West | Far Far West | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
