@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "over the hill",
+    "game_name_en": "over the hill",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-10-28"
+  },
+  {
     "game_name_kr": "DOOM: The Dark Ages",
     "game_name_en": "DOOM: The Dark Ages",
     "Intel": "Intel Arc Series",
@@ -55,6 +63,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| over the hill | over the hill | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | DOOM: The Dark Ages | DOOM: The Dark Ages | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | BeamNG.drive | BeamNG.drive | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 인슈라오디드 | Enshrouded | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -84,7 +93,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-10-27",
+  "generated_on": "2026-10-28",
   "games": [
     {
       "game_name_kr": "1666: Amsterdam",
@@ -432,6 +441,20 @@
       "cover_steam_app_id": "2584270",
       "cover_steam_app_ids": [
         "2584270"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "over the hill",
+      "game_name_en": "over the hill",
+      "game_id": "overthehill",
+      "game_ids": [
+        "overthehill"
+      ],
+      "cover_steam_app_id": "2929250",
+      "cover_steam_app_ids": [
+        "2929250"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -1965,6 +1988,7 @@
 | LEGO® Batman™: 레거시 오브 더 다크나이트 | LEGO® Batman™: Legacy of the Dark Knight | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Marvel's Guardians of the Galaxy | Marvel's Guardians of the Galaxy | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Mortal Shell II | Mortal Shell II | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| over the hill | over the hill | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Resonance: A Plague Tale Legacy | Resonance: A Plague Tale Legacy | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Returnal™ | Returnal™ | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Sackboy™: A Big Adventure | Sackboy™: A Big Adventure | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
