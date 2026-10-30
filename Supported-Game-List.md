@@ -3,6 +3,22 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "007 퍼스트 라이트",
+    "game_name_en": "007 First Light",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-10-30"
+  },
+  {
+    "game_name_kr": "인디아나 존스: 그레이트 서클",
+    "game_name_en": "Indiana Jones and the Great Circle",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-10-30"
+  },
+  {
     "game_name_kr": "over the hill",
     "game_name_en": "over the hill",
     "Intel": "Intel Arc Series",
@@ -63,6 +79,8 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| 007 퍼스트 라이트 | 007 First Light | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 인디아나 존스: 그레이트 서클 | Indiana Jones and the Great Circle | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | over the hill | over the hill | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | DOOM: The Dark Ages | DOOM: The Dark Ages | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | BeamNG.drive | BeamNG.drive | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -93,8 +111,22 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-10-29",
+  "generated_on": "2026-10-30",
   "games": [
+    {
+      "game_name_kr": "007 퍼스트 라이트",
+      "game_name_en": "007 First Light",
+      "game_id": "oo7FL",
+      "game_ids": [
+        "oo7FL"
+      ],
+      "cover_steam_app_id": "3768760",
+      "cover_steam_app_ids": [
+        "3768760"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
     {
       "game_name_kr": "1666: Amsterdam",
       "game_name_en": "1666: Amsterdam",
@@ -1496,6 +1528,20 @@
       ]
     },
     {
+      "game_name_kr": "인디아나 존스: 그레이트 서클",
+      "game_name_en": "Indiana Jones and the Great Circle",
+      "game_id": "indiana",
+      "game_ids": [
+        "indiana"
+      ],
+      "cover_steam_app_id": "2677660",
+      "cover_steam_app_ids": [
+        "2677660"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
       "game_name_kr": "인슈라오디드",
       "game_name_en": "Enshrouded",
       "game_id": "enshrouded",
@@ -1963,6 +2009,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| 007 퍼스트 라이트 | 007 First Light | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 1666: Amsterdam | 1666: Amsterdam | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | A Plague Tale: Requiem | A Plague Tale: Requiem | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
 | AI LIMIT | AI LIMIT | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -2063,6 +2110,7 @@
 | 연운 (스팀) | Where Winds Meet (Steam) | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 유미아의 아틀리에: 추억의 연금술사와 창환의 땅 | Atelier Yumia: The Alchemist of Memories & the Envisioned Land | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 이환 | Neverness to Everness | Intel Lunar Lake, Panther Lake, Arc B Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 인디아나 존스: 그레이트 서클 | Indiana Jones and the Great Circle | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 인슈라오디드 | Enshrouded | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 인조이 | inZOI | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 젠레스 존 제로 | Zenless Zone Zero | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
