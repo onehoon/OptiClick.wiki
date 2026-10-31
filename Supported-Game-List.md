@@ -2110,7 +2110,7 @@
 | 검은 신화 오공 | Black Myth Wukong | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 고딕 1 리메이크 | Gothic 1 Remake | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 고스트 오브 쓰시마 디렉터스컷 | Ghost of Tsushima Director's Cut | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 귀무자 Way of the Sword | Onimusha: Way of the Sword | Intel Arc Series | Not Supported | Not Supported |
+| 귀무자 Way of the Sword | Onimusha: Way of the Sword | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 노 레스트 포 더 위키드 | No Rest for the Wicked | Intel Arc Series | Not Supported | Not Supported |
 | 닌자 가이덴 4 | NINJA GAIDEN 4 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 더 블러드 오브 던워커 | The Blood of Dawnwalker | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
