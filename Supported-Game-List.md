@@ -19,6 +19,14 @@
     "detected_on": "2026-10-31"
   },
   {
+    "game_name_kr": "팬텀 블레이드 제로",
+    "game_name_en": "Phantom Blade Zero",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-10-31"
+  },
+  {
     "game_name_kr": "007 퍼스트 라이트",
     "game_name_en": "007 First Light",
     "Intel": "Intel Arc Series",
@@ -73,14 +81,6 @@
     "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
     "NVIDIA": "RTX 20/30/40/50 Series",
     "detected_on": "2026-10-17"
-  },
-  {
-    "game_name_kr": "Sackboy™: A Big Adventure",
-    "game_name_en": "Sackboy™: A Big Adventure",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-10-17"
   }
 ]
 -->
@@ -89,6 +89,7 @@
 |---|---|---|---|---|
 | Rivage | Rivage | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 서브노티카2 | Subnautica 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 팬텀 블레이드 제로 | Phantom Blade Zero | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 007 퍼스트 라이트 | 007 First Light | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 인디아나 존스: 그레이트 서클 | Indiana Jones and the Great Circle | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | over the hill | over the hill | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -96,7 +97,6 @@
 | BeamNG.drive | BeamNG.drive | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 인슈라오디드 | Enshrouded | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Dying Light: The Beast | Dying Light: The Beast | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| Sackboy™: A Big Adventure | Sackboy™: A Big Adventure | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 
 
 > [!CAUTION]
@@ -1831,6 +1831,20 @@
       "cover_urls": []
     },
     {
+      "game_name_kr": "팬텀 블레이드 제로",
+      "game_name_en": "Phantom Blade Zero",
+      "game_id": "pbz",
+      "game_ids": [
+        "pbz"
+      ],
+      "cover_steam_app_id": "4115450",
+      "cover_steam_app_ids": [
+        "4115450"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
       "game_name_kr": "팰월드",
       "game_name_en": "Palworld",
       "game_id": "PAL",
@@ -2168,6 +2182,7 @@
 | 파이널 판타지 VII 리버스 | Final Fantasy VII Rebirth | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 파이널 판타지 XVI | Final Fantasy XVI | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 패스 오브 엑자일 2 | Path of Exile 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 팬텀 블레이드 제로 | Phantom Blade Zero | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 팰월드 | Palworld | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 퍼스트 버서커: 카잔 | The First Berserker: Khazan | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 페이트키퍼 | Fatekeeper | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
