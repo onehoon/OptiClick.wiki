@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "Rivage",
+    "game_name_en": "Rivage",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-10-31"
+  },
+  {
     "game_name_kr": "007 퍼스트 라이트",
     "game_name_en": "007 First Light",
     "Intel": "Intel Arc Series",
@@ -71,6 +79,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| Rivage | Rivage | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 007 퍼스트 라이트 | 007 First Light | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 인디아나 존스: 그레이트 서클 | Indiana Jones and the Great Circle | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | over the hill | over the hill | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -506,6 +515,20 @@
       "cover_steam_app_id": "1649240",
       "cover_steam_app_ids": [
         "1649240"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "Rivage",
+      "game_name_en": "Rivage",
+      "game_id": "rivage",
+      "game_ids": [
+        "rivage"
+      ],
+      "cover_steam_app_id": "4094660",
+      "cover_steam_app_ids": [
+        "4094660"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -2029,6 +2052,7 @@
 | over the hill | over the hill | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Resonance: A Plague Tale Legacy | Resonance: A Plague Tale Legacy | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Returnal™ | Returnal™ | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| Rivage | Rivage | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Sackboy™: A Big Adventure | Sackboy™: A Big Adventure | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Samson | Samson | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Shadow of the Tomb Raider | Shadow of the Tomb Raider | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
