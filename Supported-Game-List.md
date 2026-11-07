@@ -977,8 +977,8 @@
       "cover_urls": []
     },
     {
-      "game_name_kr": "라스트 오브 어스 Part2",
-      "game_name_en": "The Last of Us Part II",
+      "game_name_kr": "라스트 오브 어스 Part2 Remastered",
+      "game_name_en": "The Last of Us Part II Remastered",
       "game_id": "TLOU2",
       "game_ids": [
         "TLOU2"
@@ -2163,7 +2163,7 @@
 | 디 얼터스 | The Alters | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 딥 락 갤럭틱 | Deep Rock Galactic | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 라스트 오브 어스 Part 1 | The Last of Us Part I | Intel Arc Series | Not Supported | Not Supported |
-| 라스트 오브 어스 Part2 | The Last of Us Part II | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| 라스트 오브 어스 Part2 Remastered | The Last of Us Part II Remastered | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 라이즈 오브 더 툼 레이더 | Rise of the Tomb Raider | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 라쳇 & 클랭크: 리프트 어파트 | Ratchet & Clank: Rift Apart | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 레드 데드 리뎀션 | Red Dead Redemption | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
