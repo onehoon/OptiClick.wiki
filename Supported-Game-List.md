@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "Ready or Not",
+    "game_name_en": "Ready or Not",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-11-10"
+  },
+  {
     "game_name_kr": "Sifu",
     "game_name_en": "Sifu",
     "Intel": "Intel Arc Series",
@@ -73,20 +81,13 @@
     "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
     "NVIDIA": "RTX 20/30/40/50 Series",
     "detected_on": "2026-10-28"
-  },
-  {
-    "game_name_kr": "DOOM: The Dark Ages",
-    "game_name_en": "DOOM: The Dark Ages",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-10-27"
   }
 ]
 -->
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| Ready or Not | Ready or Not | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Sifu | Sifu | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 메트로 2033 리덕스 (NEXT GEN UPDATE) | METRO 2033 Redux (NEXT GEN UPDATE) | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 메트로: 라스트 라이트 리덕스 (NEXT GEN UPDATE) | METRO Last Light Redux (NEXT GEN UPDATE) | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -96,7 +97,6 @@
 | 007 퍼스트 라이트 | 007 First Light | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 인디아나 존스: 그레이트 서클 | Indiana Jones and the Great Circle | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | over the hill | over the hill | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| DOOM: The Dark Ages | DOOM: The Dark Ages | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 
 
 > [!CAUTION]
@@ -120,7 +120,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-11-09",
+  "generated_on": "2026-11-10",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
@@ -496,6 +496,20 @@
       "cover_steam_app_id": "2929250",
       "cover_steam_app_ids": [
         "2929250"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "Ready or Not",
+      "game_name_en": "Ready or Not",
+      "game_id": "readyornot",
+      "game_ids": [
+        "readyornot"
+      ],
+      "cover_steam_app_id": "1144200",
+      "cover_steam_app_ids": [
+        "1144200"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -2129,6 +2143,7 @@
 | Marvel's Guardians of the Galaxy | Marvel's Guardians of the Galaxy | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Mortal Shell II | Mortal Shell II | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | over the hill | over the hill | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| Ready or Not | Ready or Not | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Resonance: A Plague Tale Legacy | Resonance: A Plague Tale Legacy | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Returnal™ | Returnal™ | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Rivage | Rivage | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
