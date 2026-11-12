@@ -11,6 +11,22 @@
     "detected_on": "2026-11-12"
   },
   {
+    "game_name_kr": "MOUSE: P.I. For Hire",
+    "game_name_en": "MOUSE: P.I. For Hire",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-11-12"
+  },
+  {
+    "game_name_kr": "PC Building Simulator 2",
+    "game_name_en": "PC Building Simulator 2",
+    "Intel": "Intel Arc Series",
+    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "NVIDIA": "RTX 20/30/40/50 Series",
+    "detected_on": "2026-11-12"
+  },
+  {
     "game_name_kr": "VOID/BREAKER",
     "game_name_en": "VOID/BREAKER",
     "Intel": "Intel Arc Series",
@@ -65,22 +81,6 @@
     "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
     "NVIDIA": "RTX 20/30/40/50 Series",
     "detected_on": "2026-10-31"
-  },
-  {
-    "game_name_kr": "서브노티카2",
-    "game_name_en": "Subnautica 2",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-10-31"
-  },
-  {
-    "game_name_kr": "팬텀 블레이드 제로",
-    "game_name_en": "Phantom Blade Zero",
-    "Intel": "Intel Arc Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
-    "NVIDIA": "RTX 20/30/40/50 Series",
-    "detected_on": "2026-10-31"
   }
 ]
 -->
@@ -88,6 +88,8 @@
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
 | Deep Rock Galactic: Rogue Core | Deep Rock Galactic: Rogue Core | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| MOUSE: P.I. For Hire | MOUSE: P.I. For Hire | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| PC Building Simulator 2 | PC Building Simulator 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | VOID/BREAKER | VOID/BREAKER | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | FINAL FANTASY XIV Online | FINAL FANTASY XIV Online | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Ready or Not | Ready or Not | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
@@ -95,8 +97,6 @@
 | 메트로 2033 리덕스 (NEXT GEN UPDATE) | METRO 2033 Redux (NEXT GEN UPDATE) | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | 메트로: 라스트 라이트 리덕스 (NEXT GEN UPDATE) | METRO Last Light Redux (NEXT GEN UPDATE) | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Rivage | Rivage | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 서브노티카2 | Subnautica 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
-| 팬텀 블레이드 제로 | Phantom Blade Zero | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 
 
 > [!CAUTION]
@@ -515,6 +515,20 @@
       "cover_urls": []
     },
     {
+      "game_name_kr": "MOUSE: P.I. For Hire",
+      "game_name_en": "MOUSE: P.I. For Hire",
+      "game_id": "mousepi",
+      "game_ids": [
+        "mousepi"
+      ],
+      "cover_steam_app_id": "2416450",
+      "cover_steam_app_ids": [
+        "2416450"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
       "game_name_kr": "over the hill",
       "game_name_en": "over the hill",
       "game_id": "overthehill",
@@ -527,6 +541,20 @@
       ],
       "cover_url": "",
       "cover_urls": []
+    },
+    {
+      "game_name_kr": "PC Building Simulator 2",
+      "game_name_en": "PC Building Simulator 2",
+      "game_id": "pcbs2",
+      "game_ids": [
+        "pcbs2"
+      ],
+      "cover_steam_app_id": "",
+      "cover_steam_app_ids": [],
+      "cover_url": "https://cdn2.steamgriddb.com/thumb/63d96ed357093aac6eae0a2c3a212525.jpg",
+      "cover_urls": [
+        "https://cdn2.steamgriddb.com/thumb/63d96ed357093aac6eae0a2c3a212525.jpg"
+      ]
     },
     {
       "game_name_kr": "Ready or Not",
@@ -2186,7 +2214,9 @@
 | LEGO® Batman™: 레거시 오브 더 다크나이트 | LEGO® Batman™: Legacy of the Dark Knight | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Marvel's Guardians of the Galaxy | Marvel's Guardians of the Galaxy | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Mortal Shell II | Mortal Shell II | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| MOUSE: P.I. For Hire | MOUSE: P.I. For Hire | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | over the hill | over the hill | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
+| PC Building Simulator 2 | PC Building Simulator 2 | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Ready or Not | Ready or Not | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Resonance: A Plague Tale Legacy | Resonance: A Plague Tale Legacy | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
 | Returnal™ | Returnal™ | Intel Arc Series | Radeon iGPU*, RX 6/7/9000 Series | RTX 20/30/40/50 Series |
