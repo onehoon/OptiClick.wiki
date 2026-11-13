@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "Nioh 2",
+    "game_name_en": "Nioh 2",
+    "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
+    "AMD": "RX 6/7/9000 Series",
+    "NVIDIA": "Not Supported",
+    "detected_on": "2026-11-13"
+  },
+  {
     "game_name_kr": "Deep Rock Galactic: Rogue Core",
     "game_name_en": "Deep Rock Galactic: Rogue Core",
     "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
@@ -73,20 +81,13 @@
     "AMD": "RX 6/7/9000 Series",
     "NVIDIA": "Not Supported",
     "detected_on": "2026-11-01"
-  },
-  {
-    "game_name_kr": "Rivage",
-    "game_name_en": "Rivage",
-    "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
-    "AMD": "RX 6/7/9000 Series",
-    "NVIDIA": "Not Supported",
-    "detected_on": "2026-10-31"
   }
 ]
 -->
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| Nioh 2 | Nioh 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Deep Rock Galactic: Rogue Core | Deep Rock Galactic: Rogue Core | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | MOUSE: P.I. For Hire | MOUSE: P.I. For Hire | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | PC Building Simulator 2 | PC Building Simulator 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
@@ -96,7 +97,6 @@
 | Sifu | Sifu | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | 메트로 2033 리덕스 (NEXT GEN UPDATE) | METRO 2033 Redux (NEXT GEN UPDATE) | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | 메트로: 라스트 라이트 리덕스 (NEXT GEN UPDATE) | METRO Last Light Redux (NEXT GEN UPDATE) | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
-| Rivage | Rivage | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 
 
 > [!CAUTION]
@@ -524,6 +524,20 @@
       "cover_steam_app_id": "2416450",
       "cover_steam_app_ids": [
         "2416450"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "Nioh 2",
+      "game_name_en": "Nioh 2",
+      "game_id": "nioh2",
+      "game_ids": [
+        "nioh2"
+      ],
+      "cover_steam_app_id": "1325200",
+      "cover_steam_app_ids": [
+        "1325200"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -2215,6 +2229,7 @@
 | Marvel's Guardians of the Galaxy | Marvel's Guardians of the Galaxy | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Mortal Shell II | Mortal Shell II | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | MOUSE: P.I. For Hire | MOUSE: P.I. For Hire | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Nioh 2 | Nioh 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | over the hill | over the hill | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | PC Building Simulator 2 | PC Building Simulator 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Ready or Not | Ready or Not | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
