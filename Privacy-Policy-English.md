@@ -1,115 +1,65 @@
 # OptiClick Privacy Policy
 
-Effective date: 2026-06-30
+Effective date: 2026-11-16
 
 Korean version: [개인정보 처리방침](Privacy-Policy)
 
-This English version is provided for convenience. In case of any inconsistency, the Korean version prevails.
+OptiClick is a free application for personal use. It does not require user accounts or separate device authentication. Only the technical information necessary to provide the application and operate its services is processed.
 
-OptiClick processes technical information only to the extent necessary to provide the app, check for updates, verify compatibility, analyze errors, and detect abnormal requests.
+This English version is provided for convenience. In the event of any inconsistency, the Korean version prevails.
 
 ## 1. Information Processed
 
-OptiClick does not provide account registration, login, or payment features, and the app does not ask users to provide information such as names, email addresses, passwords, payment information, or game account information.
+OptiClick does not offer account registration, login, or payment features and does not require names, email addresses, passwords, or game account information to use the app.
 
-However, the following technical information may be processed when the app runs, data is provided, updates are checked, compatibility is verified, errors are analyzed, or security and incident response is performed.
+- **Information used within the app:** GPU and device details, installed game information, app settings, and installation state are used for compatibility checks and installation functions. Settings, caches, installation state, and troubleshooting logs may be stored on the user's device.
+- **Information processed when accessing the server:** IP address, request time, requested path, User-Agent (including app version), response status, error information, and approximate location (country, region, and city). The GPU bundle path requested may reveal a GPU vendor or group.
+- **Information submitted for support:** Content the user chooses to provide through GitHub Issues or another support channel. When the app opens a GitHub support request, some GPU or device information may be prefilled; the user decides whether to publish it.
 
-- Request time
-- App version
-- Request or event type
-- GPU manufacturer and model name
-- Device manufacturer and model name
-- Runtime data, GPU bundle, or configuration version information needed for installation and compatibility decisions
-- Technical identifiers used to distinguish requests, sessions, or app runs
-- Request URL, response status code, and error information
-- User-Agent, IP address, and other technical information generated during network access
+OptiClick does not operate separate user accounts, registered-device identifiers, or advertising tracking profiles.
 
-The app may store settings, cache files, installation-related state, and troubleshooting local logs on the user's computer. This information is used to provide app functionality and troubleshoot issues.
+## 2. Purposes of Processing
 
-## 2. Purpose of Processing
+Information is processed only as necessary to provide app functionality and updates, check game and GPU compatibility, serve and rate-limit requests, analyze errors and incidents, identify abnormal access or security threats, and respond to user-submitted support requests.
 
-OptiClick processes information only to the extent necessary for the following purposes.
+Connection information is not used for advertising, marketing, or behavioral profiling of individual users.
 
-- Providing app functionality
-- Providing supported game and runtime data
-- Checking for updates
-- Verifying compatibility based on GPU and device environment
-- Analyzing errors and incident causes
-- Detecting abnormal requests or security threats
-- Responding to inquiries and troubleshooting issues
+## 3. Cloudflare Logs and Monitoring
 
-OptiClick does not use processed technical information to directly identify specific users, or for advertising, tracking, or profiling purposes.
+OptiClick uses Cloudflare Workers, R2, and Cloudflare's built-in **Workers Observability** logging and monitoring features to deliver data and operate its services. The OptiClick operator may review connection activity and errors through these features and produce operational and security summaries.
 
-## 3. Use of Cloudflare Services
+Server access logs and related summaries managed by OptiClick are retained and managed within a **maximum rolling 48-hour window**. IP-based abnormal-access summaries may use shorter recent windows.
 
-OptiClick uses Cloudflare services, including Cloudflare Worker and Cloudflare R2, to provide data, check for updates, verify compatibility, analyze errors, and support related operations.
+Logs that Cloudflare independently processes for the operation and security of its own services may be subject to Cloudflare's own privacy policy, service settings, and retention terms.
 
-During this process, technical logs such as IP address, User-Agent, request time, request URL, response status code, and error information may be processed as part of Cloudflare service delivery.
+## 4. Retention and Deletion
 
-Logs processed or retained by Cloudflare for service operation, security, incident response, and network reliability are managed according to Cloudflare's privacy policy, data processing terms, and service policies. The retention period and processing method for such logs are governed by Cloudflare policies and service settings.
+- **Server access logs and operational/security summaries:** OptiClick-managed information is retained and managed within a maximum 48-hour window. Information outside that window is excluded from operational summaries or deleted.
+- **Local app logs:** The app is configured to clean up older logs based on a default two-day retention policy. Users may also delete these files through their operating system.
+- **App settings, caches, and installation state:** These may remain on the user's device while needed for app functionality. Users may remove the related local files.
+- **Support inquiries:** Information posted on GitHub Issues or similar services may remain there for support handling and recordkeeping. Users may edit or delete their public posts through the relevant service.
 
-## 4. Retention Period
+Information may be retained for a different period where required by applicable law.
 
-OptiClick retains information only for the period necessary to fulfill the processing purposes.
+## 5. Third-Party Services
 
-### 4.1 Raw Logs Temporarily Stored in R2
+- **Cloudflare:** Request processing, file and data delivery, access logging, and security monitoring
+- **GitHub:** Application releases, support requests through Issues, and management of public posts
 
-OptiClick may temporarily store some raw logs generated by the Worker in Cloudflare R2 to check app stability, analyze errors, detect abnormal requests, and verify runtime data request anomalies.
+Each provider's privacy policy and terms govern information it processes for its own purposes. OptiClick does not sell user information or provide it for advertising purposes, except where disclosure is required by law.
 
-Raw logs temporarily stored in R2 are used by the summary Worker. As a rule, raw logs are deleted after summary processing is completed, and even when needed for incident response, reprocessing, or error analysis, they are not retained for more than 2 days.
+## 6. Security Measures
 
-### 4.2 Summary Logs and Operational Review Information
+OptiClick limits information processing to what is needed to operate the service, restricts log retention windows and access to operational summaries and management features, and uses basic security controls such as abnormal-request monitoring and request rate limits.
 
-OptiClick may use the summary Worker to generate operational review information by organizing raw logs by day.
+## 7. User Rights and Contact
 
-Summary information is used to check app stability, verify whether errors occurred, check runtime data request anomalies, identify GPU or app version compatibility issues, and review abnormal requests or incident situations.
+Users may request access to, correction or deletion of, or suspension of processing of information relating to them. For privacy inquiries or rights requests, contact OptiClick through [GitHub Issues](https://github.com/onehoon/OptiClick/issues).
 
-Summary logs and operational review information are not used to directly identify specific users and are not retained for more than 2 days.
+Please do not post passwords, game account details, or other sensitive information in public issues. Information you post on GitHub can be edited or deleted through GitHub.
 
-### 4.3 App Local Logs
+Operator: **onehoon (OptiClick)**
 
-OptiClick may store troubleshooting local logs on the user's device. Local logs are used to check app errors, analyze installation issues, and respond to user inquiries.
+## 8. Changes to This Policy
 
-App local logs are configured not to be retained for more than 2 days. Users may delete local logs directly through the app settings or operating system file management features.
-
-## 5. Inquiry Information
-
-Information provided directly by users through GitHub Issues, email, or other inquiry channels may be retained for the period necessary to handle the inquiry and manage related history.
-
-Content posted to GitHub Issues may be public due to the nature of the GitHub service, and may remain on GitHub unless the user directly edits or deletes it. When making an inquiry, users are advised not to include sensitive information such as passwords, game account information, or payment information.
-
-## 6. Third-Party Services
-
-OptiClick may use the following external services to provide and operate the service.
-
-- Cloudflare: data delivery, Worker execution, R2 storage, security, and incident response
-- GitHub: source code distribution, release distribution, and inquiry intake through Issues
-
-Information processed by each external service is managed according to that service's privacy policy and terms.
-
-## 7. Third-Party Provision of Personal Information
-
-OptiClick does not provide user information to third parties except when required by law or within the scope of external service use necessary for app delivery, incident response, security, and inquiry handling.
-
-## 8. Security Measures
-
-OptiClick applies the following measures to process personal information and technical logs safely.
-
-- Collecting only the minimum necessary logs
-- Limiting log retention periods
-- Applying lifecycle deletion policies to R2 log objects
-- Restricting operational access permissions
-- Not collecting passwords, payment information, or other personal or sensitive information
-- Detecting abnormal requests and security threats
-
-## 9. User Rights
-
-Users may request access, correction, deletion, or suspension of processing for information related to them.
-
-Content directly posted by users to GitHub Issues may be edited or deleted by the user on GitHub. Other inquiries or deletion requests may be submitted through the project's official inquiry channel.
-
-## 10. Changes to This Privacy Policy
-
-This Privacy Policy may be revised due to changes in applicable laws, service structure, log processing methods, or use of external services.
-
-When this Privacy Policy changes, notice will be provided through the GitHub repository, release notes, or similar channels.
+If the service structure or information processing practices change, this policy may be revised. Changes will be announced through the OptiClick GitHub repository or related notices.
