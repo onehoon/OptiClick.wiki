@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "DOOM Eternal",
+    "game_name_en": "DOOM Eternal",
+    "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
+    "AMD": "RX 6/7/9000 Series",
+    "NVIDIA": "Not Supported",
+    "detected_on": "2026-11-17"
+  },
+  {
     "game_name_kr": "Nioh 2",
     "game_name_en": "Nioh 2",
     "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
@@ -79,6 +87,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| DOOM Eternal | DOOM Eternal | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Nioh 2 | Nioh 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Nioh 3 | Nioh 3 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Deep Rock Galactic: Rogue Core | Deep Rock Galactic: Rogue Core | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
@@ -319,6 +328,20 @@
       "cover_steam_app_id": "2255370",
       "cover_steam_app_ids": [
         "2255370"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "DOOM Eternal",
+      "game_name_en": "DOOM Eternal",
+      "game_id": "doometernal",
+      "game_ids": [
+        "doometernal"
+      ],
+      "cover_steam_app_id": "782330",
+      "cover_steam_app_ids": [
+        "782330"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -2220,6 +2243,7 @@
 | DEATH STRANDING 2: ON THE BEACH | DEATH STRANDING 2: ON THE BEACH | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Deep Rock Galactic: Rogue Core | Deep Rock Galactic: Rogue Core | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Directive 8020 | Directive 8020 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| DOOM Eternal | DOOM Eternal | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | DOOM: The Dark Ages | DOOM: The Dark Ages | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Dragon's Dogma 2 | Dragon's Dogma 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Dying Light: The Beast | Dying Light: The Beast | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
