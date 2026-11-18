@@ -809,6 +809,20 @@
       "cover_urls": []
     },
     {
+      "game_name_kr": "The Last of Us Part II Remastered",
+      "game_name_en": "The Last of Us Part II Remastered",
+      "game_id": "TLOU2",
+      "game_ids": [
+        "TLOU2"
+      ],
+      "cover_steam_app_id": "2531310",
+      "cover_steam_app_ids": [
+        "2531310"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
       "game_name_kr": "The Outer Worlds 2",
       "game_name_en": "The Outer Worlds 2",
       "game_id": "TOW2",
@@ -1098,20 +1112,6 @@
       "cover_steam_app_id": "1888930",
       "cover_steam_app_ids": [
         "1888930"
-      ],
-      "cover_url": "",
-      "cover_urls": []
-    },
-    {
-      "game_name_kr": "라스트 오브 어스 Part2 Remastered",
-      "game_name_en": "The Last of Us Part II Remastered",
-      "game_id": "TLOU2",
-      "game_ids": [
-        "TLOU2"
-      ],
-      "cover_steam_app_id": "2531310",
-      "cover_steam_app_ids": [
-        "2531310"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -2277,6 +2277,7 @@
 | The Ascent | The Ascent | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | The Elder Scrolls IV: Oblivion Remastered | The Elder Scrolls IV: Oblivion Remastered | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | The Last Caretaker | The Last Caretaker | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| The Last of Us Part II Remastered | The Last of Us Part II Remastered | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | The Outer Worlds 2 | The Outer Worlds 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | The Sinking City 2 | The Sinking City 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Tokyo Xtreme Racer | Tokyo Xtreme Racer | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
@@ -2298,7 +2299,6 @@
 | 디 얼터스 | The Alters | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | 딥 락 갤럭틱 | Deep Rock Galactic | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | 라스트 오브 어스 Part 1 | The Last of Us Part I | Intel Arc Graphics, Arc A Series, Arc Pro Series | Not Supported | Not Supported |
-| 라스트 오브 어스 Part2 Remastered | The Last of Us Part II Remastered | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | 라이즈 오브 더 툼 레이더 | Rise of the Tomb Raider | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | 라쳇 & 클랭크: 리프트 어파트 | Ratchet & Clank: Rift Apart | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | 레드 데드 리뎀션 | Red Dead Redemption | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
