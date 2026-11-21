@@ -73,14 +73,6 @@
     "AMD": "RX 6/7/9000 Series",
     "NVIDIA": "Not Supported",
     "detected_on": "2026-11-10"
-  },
-  {
-    "game_name_kr": "Sifu",
-    "game_name_en": "Sifu",
-    "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
-    "AMD": "RX 6/7/9000 Series",
-    "NVIDIA": "Not Supported",
-    "detected_on": "2026-11-06"
   }
 ]
 -->
@@ -96,7 +88,6 @@
 | VOID/BREAKER | VOID/BREAKER | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | FINAL FANTASY XIV Online | FINAL FANTASY XIV Online | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Ready or Not | Ready or Not | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
-| Sifu | Sifu | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 
 
 > [!CAUTION]
@@ -120,7 +111,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-11-20",
+  "generated_on": "2026-11-21",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
