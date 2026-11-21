@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "Microsoft Flight Simulator 2024",
+    "game_name_en": "Microsoft Flight Simulator 2024",
+    "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
+    "AMD": "RX 6/7/9000 Series",
+    "NVIDIA": "Not Supported",
+    "detected_on": "2026-11-21"
+  },
+  {
     "game_name_kr": "DOOM Eternal",
     "game_name_en": "DOOM Eternal",
     "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
@@ -79,6 +87,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| Microsoft Flight Simulator 2024 | Microsoft Flight Simulator 2024 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | DOOM Eternal | DOOM Eternal | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Nioh 2 | Nioh 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Nioh 3 | Nioh 3 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
@@ -501,6 +510,20 @@
       "cover_steam_app_id": "1088850",
       "cover_steam_app_ids": [
         "1088850"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "Microsoft Flight Simulator 2024",
+      "game_name_en": "Microsoft Flight Simulator 2024",
+      "game_id": "msfs2024",
+      "game_ids": [
+        "msfs2024"
+      ],
+      "cover_steam_app_id": "2537590",
+      "cover_steam_app_ids": [
+        "2537590"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -2247,6 +2270,7 @@
 | Industria 2 | Industria 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | LEGO® Batman™: 레거시 오브 더 다크나이트 | LEGO® Batman™: Legacy of the Dark Knight | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Marvel's Guardians of the Galaxy | Marvel's Guardians of the Galaxy | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Microsoft Flight Simulator 2024 | Microsoft Flight Simulator 2024 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Mortal Shell II | Mortal Shell II | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | MOUSE: P.I. For Hire | MOUSE: P.I. For Hire | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Nioh 2 | Nioh 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
