@@ -6,7 +6,7 @@
     "game_name_kr": "Microsoft Flight Simulator 2024",
     "game_name_en": "Microsoft Flight Simulator 2024",
     "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "AMD": "RX 6/7/9000 Series",
     "NVIDIA": "Not Supported",
     "detected_on": "2026-11-21"
   },
@@ -14,7 +14,7 @@
     "game_name_kr": "DOOM Eternal",
     "game_name_en": "DOOM Eternal",
     "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "AMD": "RX 6/7/9000 Series",
     "NVIDIA": "Not Supported",
     "detected_on": "2026-11-17"
   },
@@ -22,7 +22,7 @@
     "game_name_kr": "Nioh 2",
     "game_name_en": "Nioh 2",
     "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "AMD": "RX 6/7/9000 Series",
     "NVIDIA": "Not Supported",
     "detected_on": "2026-11-13"
   },
@@ -30,7 +30,7 @@
     "game_name_kr": "Nioh 3",
     "game_name_en": "Nioh 3",
     "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "AMD": "RX 6/7/9000 Series",
     "NVIDIA": "Not Supported",
     "detected_on": "2026-11-13"
   },
@@ -38,7 +38,7 @@
     "game_name_kr": "Deep Rock Galactic: Rogue Core",
     "game_name_en": "Deep Rock Galactic: Rogue Core",
     "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "AMD": "RX 6/7/9000 Series",
     "NVIDIA": "Not Supported",
     "detected_on": "2026-11-12"
   },
@@ -46,7 +46,7 @@
     "game_name_kr": "MOUSE: P.I. For Hire",
     "game_name_en": "MOUSE: P.I. For Hire",
     "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "AMD": "RX 6/7/9000 Series",
     "NVIDIA": "Not Supported",
     "detected_on": "2026-11-12"
   },
@@ -54,7 +54,7 @@
     "game_name_kr": "PC Building Simulator 2",
     "game_name_en": "PC Building Simulator 2",
     "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "AMD": "RX 6/7/9000 Series",
     "NVIDIA": "Not Supported",
     "detected_on": "2026-11-12"
   },
@@ -62,7 +62,7 @@
     "game_name_kr": "VOID/BREAKER",
     "game_name_en": "VOID/BREAKER",
     "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "AMD": "RX 6/7/9000 Series",
     "NVIDIA": "Not Supported",
     "detected_on": "2026-11-11"
   },
@@ -70,7 +70,7 @@
     "game_name_kr": "FINAL FANTASY XIV Online",
     "game_name_en": "FINAL FANTASY XIV Online",
     "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "AMD": "RX 6/7/9000 Series",
     "NVIDIA": "Not Supported",
     "detected_on": "2026-11-10"
   },
@@ -78,7 +78,7 @@
     "game_name_kr": "Ready or Not",
     "game_name_en": "Ready or Not",
     "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
-    "AMD": "Radeon iGPU*, RX 6/7/9000 Series",
+    "AMD": "RX 6/7/9000 Series",
     "NVIDIA": "Not Supported",
     "detected_on": "2026-11-10"
   }
@@ -87,16 +87,16 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
-| Microsoft Flight Simulator 2024 | Microsoft Flight Simulator 2024 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| DOOM Eternal | DOOM Eternal | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Nioh 2 | Nioh 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Nioh 3 | Nioh 3 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Deep Rock Galactic: Rogue Core | Deep Rock Galactic: Rogue Core | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| MOUSE: P.I. For Hire | MOUSE: P.I. For Hire | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| PC Building Simulator 2 | PC Building Simulator 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| VOID/BREAKER | VOID/BREAKER | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| FINAL FANTASY XIV Online | FINAL FANTASY XIV Online | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Ready or Not | Ready or Not | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
+| Microsoft Flight Simulator 2024 | Microsoft Flight Simulator 2024 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| DOOM Eternal | DOOM Eternal | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Nioh 2 | Nioh 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Nioh 3 | Nioh 3 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Deep Rock Galactic: Rogue Core | Deep Rock Galactic: Rogue Core | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| MOUSE: P.I. For Hire | MOUSE: P.I. For Hire | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| PC Building Simulator 2 | PC Building Simulator 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| VOID/BREAKER | VOID/BREAKER | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| FINAL FANTASY XIV Online | FINAL FANTASY XIV Online | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Ready or Not | Ready or Not | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 
 
 > [!CAUTION]
@@ -2242,154 +2242,154 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
-| 007 퍼스트 라이트 | 007 First Light | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 1666: Amsterdam | 1666: Amsterdam | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| A Plague Tale: Requiem | A Plague Tale: Requiem | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| AI LIMIT | AI LIMIT | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Aliens: Fireteam Elite 2 | Aliens: Fireteam Elite 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| BeamNG.drive | BeamNG.drive | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Beast of Reincarnation | Beast of Reincarnation | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Breathedge 2 | Breathedge 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Clive Barker's Hellraiser: Revival | Clive Barker's Hellraiser: Revival | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Dead as Disco | Dead as Disco | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Dead Island 2 | Dead Island 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Dead Space (2023) | Dead Space (2023) | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| DEATH STRANDING 2: ON THE BEACH | DEATH STRANDING 2: ON THE BEACH | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Deep Rock Galactic: Rogue Core | Deep Rock Galactic: Rogue Core | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Directive 8020 | Directive 8020 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| DOOM Eternal | DOOM Eternal | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| DOOM: The Dark Ages | DOOM: The Dark Ages | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Dragon's Dogma 2 | Dragon's Dogma 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Dying Light: The Beast | Dying Light: The Beast | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Far Far West | Far Far West | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| FINAL FANTASY XIV Online | FINAL FANTASY XIV Online | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Grounded 2 | Grounded 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Halo: Campaign Evolved | Halo: Campaign Evolved | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Hellblade II: Senua’s Saga | Hellblade II: Senua’s Saga | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| High On Life 2 | High On Life 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Industria 2 | Industria 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| LEGO® Batman™: 레거시 오브 더 다크나이트 | LEGO® Batman™: Legacy of the Dark Knight | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Marvel's Guardians of the Galaxy | Marvel's Guardians of the Galaxy | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Microsoft Flight Simulator 2024 | Microsoft Flight Simulator 2024 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Mortal Shell II | Mortal Shell II | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| MOUSE: P.I. For Hire | MOUSE: P.I. For Hire | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Nioh 2 | Nioh 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Nioh 3 | Nioh 3 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| over the hill | over the hill | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| PC Building Simulator 2 | PC Building Simulator 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Ready or Not | Ready or Not | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Resonance: A Plague Tale Legacy | Resonance: A Plague Tale Legacy | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Returnal™ | Returnal™ | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Rivage | Rivage | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Sackboy™: A Big Adventure | Sackboy™: A Big Adventure | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Samson | Samson | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Shadow of the Tomb Raider | Shadow of the Tomb Raider | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Sifu | Sifu | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| SILENT HILL: Townfall | SILENT HILL: Townfall | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Star Wars Outlaws | Star Wars Outlaws | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Styx: Blades of Greed | Styx: Blades of Greed | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Tainted Grail: The Fall of Avalon | Tainted Grail: The Fall of Avalon | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| The Ascent | The Ascent | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| The Elder Scrolls IV: Oblivion Remastered | The Elder Scrolls IV: Oblivion Remastered | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| The Last Caretaker | The Last Caretaker | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| The Last of Us Part II Remastered | The Last of Us Part II Remastered | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| The Outer Worlds 2 | The Outer Worlds 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| The Sinking City 2 | The Sinking City 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Tokyo Xtreme Racer | Tokyo Xtreme Racer | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Valor Mortis | Valor Mortis | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| VOID/BREAKER | VOID/BREAKER | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| Windrose | Windrose | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 갓 오브 워 | God of War | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 갓 오브 워 라그나로크 | God of War Ragnarok | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 검은 신화 오공 | Black Myth Wukong | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 고딕 1 리메이크 | Gothic 1 Remake | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 고스트 오브 쓰시마 디렉터스컷 | Ghost of Tsushima Director's Cut | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 귀무자 Way of the Sword | Onimusha: Way of the Sword | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
+| 007 퍼스트 라이트 | 007 First Light | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 1666: Amsterdam | 1666: Amsterdam | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| A Plague Tale: Requiem | A Plague Tale: Requiem | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| AI LIMIT | AI LIMIT | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Aliens: Fireteam Elite 2 | Aliens: Fireteam Elite 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| BeamNG.drive | BeamNG.drive | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Beast of Reincarnation | Beast of Reincarnation | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Breathedge 2 | Breathedge 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Clive Barker's Hellraiser: Revival | Clive Barker's Hellraiser: Revival | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Dead as Disco | Dead as Disco | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Dead Island 2 | Dead Island 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Dead Space (2023) | Dead Space (2023) | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| DEATH STRANDING 2: ON THE BEACH | DEATH STRANDING 2: ON THE BEACH | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Deep Rock Galactic: Rogue Core | Deep Rock Galactic: Rogue Core | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Directive 8020 | Directive 8020 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| DOOM Eternal | DOOM Eternal | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| DOOM: The Dark Ages | DOOM: The Dark Ages | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Dragon's Dogma 2 | Dragon's Dogma 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Dying Light: The Beast | Dying Light: The Beast | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Far Far West | Far Far West | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| FINAL FANTASY XIV Online | FINAL FANTASY XIV Online | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Grounded 2 | Grounded 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Halo: Campaign Evolved | Halo: Campaign Evolved | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Hellblade II: Senua’s Saga | Hellblade II: Senua’s Saga | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| High On Life 2 | High On Life 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Industria 2 | Industria 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| LEGO® Batman™: 레거시 오브 더 다크나이트 | LEGO® Batman™: Legacy of the Dark Knight | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Marvel's Guardians of the Galaxy | Marvel's Guardians of the Galaxy | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Microsoft Flight Simulator 2024 | Microsoft Flight Simulator 2024 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Mortal Shell II | Mortal Shell II | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| MOUSE: P.I. For Hire | MOUSE: P.I. For Hire | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Nioh 2 | Nioh 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Nioh 3 | Nioh 3 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| over the hill | over the hill | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| PC Building Simulator 2 | PC Building Simulator 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Ready or Not | Ready or Not | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Resonance: A Plague Tale Legacy | Resonance: A Plague Tale Legacy | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Returnal™ | Returnal™ | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Rivage | Rivage | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Sackboy™: A Big Adventure | Sackboy™: A Big Adventure | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Samson | Samson | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Shadow of the Tomb Raider | Shadow of the Tomb Raider | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Sifu | Sifu | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| SILENT HILL: Townfall | SILENT HILL: Townfall | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Star Wars Outlaws | Star Wars Outlaws | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Styx: Blades of Greed | Styx: Blades of Greed | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Tainted Grail: The Fall of Avalon | Tainted Grail: The Fall of Avalon | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| The Ascent | The Ascent | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| The Elder Scrolls IV: Oblivion Remastered | The Elder Scrolls IV: Oblivion Remastered | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| The Last Caretaker | The Last Caretaker | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| The Last of Us Part II Remastered | The Last of Us Part II Remastered | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| The Outer Worlds 2 | The Outer Worlds 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| The Sinking City 2 | The Sinking City 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Tokyo Xtreme Racer | Tokyo Xtreme Racer | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Valor Mortis | Valor Mortis | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| VOID/BREAKER | VOID/BREAKER | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Windrose | Windrose | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 갓 오브 워 | God of War | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 갓 오브 워 라그나로크 | God of War Ragnarok | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 검은 신화 오공 | Black Myth Wukong | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 고딕 1 리메이크 | Gothic 1 Remake | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 고스트 오브 쓰시마 디렉터스컷 | Ghost of Tsushima Director's Cut | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 귀무자 Way of the Sword | Onimusha: Way of the Sword | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | 노 레스트 포 더 위키드 | No Rest for the Wicked | Intel Arc Graphics, Arc A Series, Arc Pro Series | Not Supported | Not Supported |
-| 닌자 가이덴 4 | NINJA GAIDEN 4 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 더 블러드 오브 던워커 | The Blood of Dawnwalker | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 더 위쳐 3: 와일드 헌트 | The Witcher 3: Wild Hunt | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 데스 스트랜딩 디렉터스컷 | Death Stranding Director's Cut | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 드래곤소드 : 어웨이크닝 | DragonSword : Awakening | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 디 얼터스 | The Alters | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 딥 락 갤럭틱 | Deep Rock Galactic | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
+| 닌자 가이덴 4 | NINJA GAIDEN 4 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 더 블러드 오브 던워커 | The Blood of Dawnwalker | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 더 위쳐 3: 와일드 헌트 | The Witcher 3: Wild Hunt | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 데스 스트랜딩 디렉터스컷 | Death Stranding Director's Cut | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 드래곤소드 : 어웨이크닝 | DragonSword : Awakening | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 디 얼터스 | The Alters | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 딥 락 갤럭틱 | Deep Rock Galactic | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | 라스트 오브 어스 Part 1 | The Last of Us Part I | Intel Arc Graphics, Arc A Series, Arc Pro Series | Not Supported | Not Supported |
-| 라이즈 오브 더 툼 레이더 | Rise of the Tomb Raider | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 라쳇 & 클랭크: 리프트 어파트 | Ratchet & Clank: Rift Apart | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 레드 데드 리뎀션 | Red Dead Redemption | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 레드 데드 리뎀션 2 | Red Dead Redemption 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 레지던트 이블 레퀴엠 | Resident Evil Requiem | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 렘넌트 2 | Remnant II | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 룬스케이프: 드래곤와일즈 | RuneScape: Dragonwilds | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 마블 스파이더맨 리마스터 | Marvel's Spider-Man Remastered | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 마블 스파이더맨2 | Marvel's Spider-Man 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 마블 스파이더맨: 마일즈 모랄레스 | Marvel's Spider-Man: Miles Morales | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 마인즈아이 | MindsEye | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 마피아: 올드 컨트리 | Mafia: The Old Country | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 메탈 기어 솔리드 델타: 스네이크 이터 | METAL GEAR SOLID Δ: SNAKE EATER | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 메트로 2033 리덕스 (NEXT GEN UPDATE) | METRO 2033 Redux (NEXT GEN UPDATE) | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 메트로 엑소더스 인핸스드 에디션 | Metro Exodus Enhanced Edition | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 메트로: 라스트 라이트 리덕스 (NEXT GEN UPDATE) | METRO Last Light Redux (NEXT GEN UPDATE) | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 명말: 공허의 깃털 | Wuchang: Fallen Feathers | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 명조 (Steam) | Wuthering Waves (Steam) | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 몬스터 헌터 와일즈 | Monster Hunter Wilds | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
+| 라이즈 오브 더 툼 레이더 | Rise of the Tomb Raider | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 라쳇 & 클랭크: 리프트 어파트 | Ratchet & Clank: Rift Apart | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 레드 데드 리뎀션 | Red Dead Redemption | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 레드 데드 리뎀션 2 | Red Dead Redemption 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 레지던트 이블 레퀴엠 | Resident Evil Requiem | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 렘넌트 2 | Remnant II | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 룬스케이프: 드래곤와일즈 | RuneScape: Dragonwilds | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 마블 스파이더맨 리마스터 | Marvel's Spider-Man Remastered | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 마블 스파이더맨2 | Marvel's Spider-Man 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 마블 스파이더맨: 마일즈 모랄레스 | Marvel's Spider-Man: Miles Morales | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 마인즈아이 | MindsEye | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 마피아: 올드 컨트리 | Mafia: The Old Country | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 메탈 기어 솔리드 델타: 스네이크 이터 | METAL GEAR SOLID Δ: SNAKE EATER | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 메트로 2033 리덕스 (NEXT GEN UPDATE) | METRO 2033 Redux (NEXT GEN UPDATE) | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 메트로 엑소더스 인핸스드 에디션 | Metro Exodus Enhanced Edition | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 메트로: 라스트 라이트 리덕스 (NEXT GEN UPDATE) | METRO Last Light Redux (NEXT GEN UPDATE) | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 명말: 공허의 깃털 | Wuchang: Fallen Feathers | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 명조 (Steam) | Wuthering Waves (Steam) | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 몬스터 헌터 와일즈 | Monster Hunter Wilds | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | 몬스터헌터 스토리즈 3 엇갈린 운명 | Monster Hunter Stories 3: Twisted Reflection | Intel Arc Graphics, Arc A Series, Arc Pro Series | Not Supported | Not Supported |
-| 발더스 게이트 3 | Baldur's Gate 3 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 배니셔: 고스트 오브 뉴 에덴 | Banishers: Ghosts of New Eden | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 보더랜드 4 | Borderlands 4 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 붉은사막 | Crimson Desert | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 사이버펑크 2077 | Cyberpunk 2077 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 사일런트 힐 2 | Silent Hill 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 사일런트 힐 f | Silent Hill f | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 새티스팩토리 | Satisfactory | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 서브노티카2 | Subnautica 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 스타워즈 제다이 서바이버 | STAR WARS Jedi: Survivor | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 스타워즈 제로 컴퍼니™ | STAR WARS Zero Company™ | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 스타필드 | Starfield | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 스텔라 블레이드 | Stellar Blade | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 스토커 2 : 초르노빌의 심장 | S.T.A.L.K.E.R. 2: Heart of Chornobyl | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 아바타: 프론티어 오브 판도라 | Avatar: Frontiers of Pandora | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 아토믹 하트 | Atomic Heart | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 애니모 | Aniimo | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 앨런 웨이크 2 | Alan Wake 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 어바우드 | Avowed | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 언차티드: 레거시 오브 시브즈 컬렉션 | UNCHARTED: Legacy of Thieves Collection | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 언틸 던 | Until Dawn | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 연운 (스팀) | Where Winds Meet (Steam) | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 유미아의 아틀리에: 추억의 연금술사와 창환의 땅 | Atelier Yumia: The Alchemist of Memories & the Envisioned Land | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 이환 | Neverness to Everness | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 인디아나 존스: 그레이트 서클 | Indiana Jones and the Great Circle | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 인슈라오디드 | Enshrouded | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 인조이 | inZOI | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 젠레스 존 제로 | Zenless Zone Zero | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 쥬라기 월드 에볼루션 2 | Jurassic World Evolution 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 쥬라기 월드 에볼루션 3 | Jurassic World Evolution 3 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 진・삼국무쌍 ORIGINS | Dynasty Warriors: Origins | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 컨트롤 | Control | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 컨트롤：레조넌트 | CONTROL Resonant | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 케나: 브릿지 오브 스피릿 | Kena: Bridge of Spirits | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 코드 베인 II | CODE VEIN II | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 쿠니츠가미: 패스 오브 더 가디스 | Kunitsu-Gami: Path of the Goddess | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 크로노스: 더 뉴 던 | Cronos: The New Dawn | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 클레르 옵스퀴르: 33 원정대 | Clair Obscur: Expedition 33 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 킹덤컴 딜리버런스2 | Kingdom Come: Deliverance II | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 타이탄 퀘스트 2 | Titan Quest II | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 파이널 판타지 VII 리버스 | Final Fantasy VII Rebirth | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 파이널 판타지 XVI | Final Fantasy XVI | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 패스 오브 엑자일 2 | Path of Exile 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 팬텀 블레이드 제로 | Phantom Blade Zero | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 팰월드 | Palworld | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 퍼스트 버서커: 카잔 | The First Berserker: Khazan | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 페이트키퍼 | Fatekeeper | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 포르자 호라이즌 5 | Forza Horizon 5 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 포르자 호라이즌 6 | Forza Horizon 6 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 프래그마타 | Pragmata | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 프로스트펑크 2 | Frostpunk 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 피의 거짓 | Lies of P | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 하늘의 궤적 the 1st | Sora no Kiseki the 1st | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 하늘의 궤적 the 2nd | Trails in the Sky 2nd Chapter | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 헬 이즈 어스 | Hell is Us | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 호그와트 레거시 | Hogwarts Legacy | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 호라이즌 제로던 리마스터 | Horizon Zero Dawn Remastered | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 호라이즌 포비든 웨스트 컴플리트 에디션 | Horizon Forbidden West Complete Edition | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
-| 히트맨 암살의 세계 | Hitman: World of Assassination | Intel Arc Graphics, Arc A Series, Arc Pro Series | Radeon iGPU*, RX 6/7/9000 Series | Not Supported |
+| 발더스 게이트 3 | Baldur's Gate 3 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 배니셔: 고스트 오브 뉴 에덴 | Banishers: Ghosts of New Eden | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 보더랜드 4 | Borderlands 4 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 붉은사막 | Crimson Desert | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 사이버펑크 2077 | Cyberpunk 2077 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 사일런트 힐 2 | Silent Hill 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 사일런트 힐 f | Silent Hill f | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 새티스팩토리 | Satisfactory | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 서브노티카2 | Subnautica 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 스타워즈 제다이 서바이버 | STAR WARS Jedi: Survivor | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 스타워즈 제로 컴퍼니™ | STAR WARS Zero Company™ | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 스타필드 | Starfield | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 스텔라 블레이드 | Stellar Blade | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 스토커 2 : 초르노빌의 심장 | S.T.A.L.K.E.R. 2: Heart of Chornobyl | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 아바타: 프론티어 오브 판도라 | Avatar: Frontiers of Pandora | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 아토믹 하트 | Atomic Heart | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 애니모 | Aniimo | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 앨런 웨이크 2 | Alan Wake 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 어바우드 | Avowed | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 언차티드: 레거시 오브 시브즈 컬렉션 | UNCHARTED: Legacy of Thieves Collection | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 언틸 던 | Until Dawn | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 연운 (스팀) | Where Winds Meet (Steam) | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 유미아의 아틀리에: 추억의 연금술사와 창환의 땅 | Atelier Yumia: The Alchemist of Memories & the Envisioned Land | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 이환 | Neverness to Everness | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 인디아나 존스: 그레이트 서클 | Indiana Jones and the Great Circle | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 인슈라오디드 | Enshrouded | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 인조이 | inZOI | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 젠레스 존 제로 | Zenless Zone Zero | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 쥬라기 월드 에볼루션 2 | Jurassic World Evolution 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 쥬라기 월드 에볼루션 3 | Jurassic World Evolution 3 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 진・삼국무쌍 ORIGINS | Dynasty Warriors: Origins | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 컨트롤 | Control | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 컨트롤：레조넌트 | CONTROL Resonant | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 케나: 브릿지 오브 스피릿 | Kena: Bridge of Spirits | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 코드 베인 II | CODE VEIN II | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 쿠니츠가미: 패스 오브 더 가디스 | Kunitsu-Gami: Path of the Goddess | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 크로노스: 더 뉴 던 | Cronos: The New Dawn | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 클레르 옵스퀴르: 33 원정대 | Clair Obscur: Expedition 33 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 킹덤컴 딜리버런스2 | Kingdom Come: Deliverance II | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 타이탄 퀘스트 2 | Titan Quest II | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 파이널 판타지 VII 리버스 | Final Fantasy VII Rebirth | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 파이널 판타지 XVI | Final Fantasy XVI | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 패스 오브 엑자일 2 | Path of Exile 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 팬텀 블레이드 제로 | Phantom Blade Zero | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 팰월드 | Palworld | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 퍼스트 버서커: 카잔 | The First Berserker: Khazan | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 페이트키퍼 | Fatekeeper | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 포르자 호라이즌 5 | Forza Horizon 5 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 포르자 호라이즌 6 | Forza Horizon 6 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 프래그마타 | Pragmata | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 프로스트펑크 2 | Frostpunk 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 피의 거짓 | Lies of P | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 하늘의 궤적 the 1st | Sora no Kiseki the 1st | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 하늘의 궤적 the 2nd | Trails in the Sky 2nd Chapter | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 헬 이즈 어스 | Hell is Us | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 호그와트 레거시 | Hogwarts Legacy | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 호라이즌 제로던 리마스터 | Horizon Zero Dawn Remastered | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 호라이즌 포비든 웨스트 컴플리트 에디션 | Horizon Forbidden West Complete Edition | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 히트맨 암살의 세계 | Hitman: World of Assassination | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
