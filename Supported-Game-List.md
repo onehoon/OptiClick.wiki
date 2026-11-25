@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "Megabonk",
+    "game_name_en": "Megabonk",
+    "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
+    "AMD": "RX 6/7/9000 Series",
+    "NVIDIA": "Not Supported",
+    "detected_on": "2026-11-25"
+  },
+  {
     "game_name_kr": "RoboCop: Rogue City",
     "game_name_en": "RoboCop: Rogue City",
     "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
@@ -73,20 +81,13 @@
     "AMD": "RX 6/7/9000 Series",
     "NVIDIA": "Not Supported",
     "detected_on": "2026-11-12"
-  },
-  {
-    "game_name_kr": "VOID/BREAKER",
-    "game_name_en": "VOID/BREAKER",
-    "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
-    "AMD": "RX 6/7/9000 Series",
-    "NVIDIA": "Not Supported",
-    "detected_on": "2026-11-11"
   }
 ]
 -->
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| Megabonk | Megabonk | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | RoboCop: Rogue City | RoboCop: Rogue City | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | RoboCop: Rogue City - Unfinished Business | RoboCop: Rogue City - Unfinished Business | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Microsoft Flight Simulator 2024 | Microsoft Flight Simulator 2024 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
@@ -96,7 +97,6 @@
 | Deep Rock Galactic: Rogue Core | Deep Rock Galactic: Rogue Core | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | MOUSE: P.I. For Hire | MOUSE: P.I. For Hire | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | PC Building Simulator 2 | PC Building Simulator 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
-| VOID/BREAKER | VOID/BREAKER | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 
 
 > [!CAUTION]
@@ -510,6 +510,20 @@
       "cover_steam_app_id": "1088850",
       "cover_steam_app_ids": [
         "1088850"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "Megabonk",
+      "game_name_en": "Megabonk",
+      "game_id": "megabonk",
+      "game_ids": [
+        "megabonk"
+      ],
+      "cover_steam_app_id": "3405340",
+      "cover_steam_app_ids": [
+        "3405340"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -2298,6 +2312,7 @@
 | Industria 2 | Industria 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | LEGO® Batman™: 레거시 오브 더 다크나이트 | LEGO® Batman™: Legacy of the Dark Knight | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Marvel's Guardians of the Galaxy | Marvel's Guardians of the Galaxy | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| Megabonk | Megabonk | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Microsoft Flight Simulator 2024 | Microsoft Flight Simulator 2024 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Mortal Shell II | Mortal Shell II | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | MOUSE: P.I. For Hire | MOUSE: P.I. For Hire | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
