@@ -3,6 +3,22 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "RoboCop: Rogue City",
+    "game_name_en": "RoboCop: Rogue City",
+    "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
+    "AMD": "RX 6/7/9000 Series",
+    "NVIDIA": "Not Supported",
+    "detected_on": "2026-11-25"
+  },
+  {
+    "game_name_kr": "RoboCop: Rogue City - Unfinished Business",
+    "game_name_en": "RoboCop: Rogue City - Unfinished Business",
+    "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
+    "AMD": "RX 6/7/9000 Series",
+    "NVIDIA": "Not Supported",
+    "detected_on": "2026-11-25"
+  },
+  {
     "game_name_kr": "Microsoft Flight Simulator 2024",
     "game_name_en": "Microsoft Flight Simulator 2024",
     "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
@@ -65,28 +81,14 @@
     "AMD": "RX 6/7/9000 Series",
     "NVIDIA": "Not Supported",
     "detected_on": "2026-11-11"
-  },
-  {
-    "game_name_kr": "FINAL FANTASY XIV Online",
-    "game_name_en": "FINAL FANTASY XIV Online",
-    "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
-    "AMD": "RX 6/7/9000 Series",
-    "NVIDIA": "Not Supported",
-    "detected_on": "2026-11-10"
-  },
-  {
-    "game_name_kr": "Ready or Not",
-    "game_name_en": "Ready or Not",
-    "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
-    "AMD": "RX 6/7/9000 Series",
-    "NVIDIA": "Not Supported",
-    "detected_on": "2026-11-10"
   }
 ]
 -->
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| RoboCop: Rogue City | RoboCop: Rogue City | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| RoboCop: Rogue City - Unfinished Business | RoboCop: Rogue City - Unfinished Business | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Microsoft Flight Simulator 2024 | Microsoft Flight Simulator 2024 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | DOOM Eternal | DOOM Eternal | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Nioh 2 | Nioh 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
@@ -95,8 +97,6 @@
 | MOUSE: P.I. For Hire | MOUSE: P.I. For Hire | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | PC Building Simulator 2 | PC Building Simulator 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | VOID/BREAKER | VOID/BREAKER | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
-| FINAL FANTASY XIV Online | FINAL FANTASY XIV Online | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
-| Ready or Not | Ready or Not | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 
 
 > [!CAUTION]
@@ -120,7 +120,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-11-24",
+  "generated_on": "2026-11-25",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
@@ -664,6 +664,34 @@
       "cover_steam_app_id": "4094660",
       "cover_steam_app_ids": [
         "4094660"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "RoboCop: Rogue City",
+      "game_name_en": "RoboCop: Rogue City",
+      "game_id": "rouguecity",
+      "game_ids": [
+        "rouguecity"
+      ],
+      "cover_steam_app_id": "1681430",
+      "cover_steam_app_ids": [
+        "1681430"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "RoboCop: Rogue City - Unfinished Business",
+      "game_name_en": "RoboCop: Rogue City - Unfinished Business",
+      "game_id": "rogueunfinished",
+      "game_ids": [
+        "rogueunfinished"
+      ],
+      "cover_steam_app_id": "3527760",
+      "cover_steam_app_ids": [
+        "3527760"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -2281,6 +2309,8 @@
 | Resonance: A Plague Tale Legacy | Resonance: A Plague Tale Legacy | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Returnal™ | Returnal™ | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Rivage | Rivage | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| RoboCop: Rogue City | RoboCop: Rogue City | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| RoboCop: Rogue City - Unfinished Business | RoboCop: Rogue City - Unfinished Business | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Sackboy™: A Big Adventure | Sackboy™: A Big Adventure | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Samson | Samson | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Shadow of the Tomb Raider | Shadow of the Tomb Raider | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
