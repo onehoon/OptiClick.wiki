@@ -57,30 +57,6 @@
     "AMD": "RX 6/7/9000 Series",
     "NVIDIA": "Not Supported",
     "detected_on": "2026-11-13"
-  },
-  {
-    "game_name_kr": "Deep Rock Galactic: Rogue Core",
-    "game_name_en": "Deep Rock Galactic: Rogue Core",
-    "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
-    "AMD": "RX 6/7/9000 Series",
-    "NVIDIA": "Not Supported",
-    "detected_on": "2026-11-12"
-  },
-  {
-    "game_name_kr": "MOUSE: P.I. For Hire",
-    "game_name_en": "MOUSE: P.I. For Hire",
-    "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
-    "AMD": "RX 6/7/9000 Series",
-    "NVIDIA": "Not Supported",
-    "detected_on": "2026-11-12"
-  },
-  {
-    "game_name_kr": "PC Building Simulator 2",
-    "game_name_en": "PC Building Simulator 2",
-    "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
-    "AMD": "RX 6/7/9000 Series",
-    "NVIDIA": "Not Supported",
-    "detected_on": "2026-11-12"
   }
 ]
 -->
@@ -94,9 +70,6 @@
 | DOOM Eternal | DOOM Eternal | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Nioh 2 | Nioh 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Nioh 3 | Nioh 3 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
-| Deep Rock Galactic: Rogue Core | Deep Rock Galactic: Rogue Core | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
-| MOUSE: P.I. For Hire | MOUSE: P.I. For Hire | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
-| PC Building Simulator 2 | PC Building Simulator 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 
 
 > [!CAUTION]
@@ -120,7 +93,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-11-26",
+  "generated_on": "2026-11-27",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
