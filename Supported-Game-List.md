@@ -41,22 +41,6 @@
     "AMD": "RX 6/7/9000 Series",
     "NVIDIA": "Not Supported",
     "detected_on": "2026-11-17"
-  },
-  {
-    "game_name_kr": "Nioh 2",
-    "game_name_en": "Nioh 2",
-    "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
-    "AMD": "RX 6/7/9000 Series",
-    "NVIDIA": "Not Supported",
-    "detected_on": "2026-11-13"
-  },
-  {
-    "game_name_kr": "Nioh 3",
-    "game_name_en": "Nioh 3",
-    "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
-    "AMD": "RX 6/7/9000 Series",
-    "NVIDIA": "Not Supported",
-    "detected_on": "2026-11-13"
   }
 ]
 -->
@@ -68,8 +52,6 @@
 | RoboCop: Rogue City - Unfinished Business | RoboCop: Rogue City - Unfinished Business | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Microsoft Flight Simulator 2024 | Microsoft Flight Simulator 2024 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | DOOM Eternal | DOOM Eternal | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
-| Nioh 2 | Nioh 2 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
-| Nioh 3 | Nioh 3 | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 
 
 > [!CAUTION]
@@ -93,7 +75,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-11-27",
+  "generated_on": "2026-11-28",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
