@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "디 쏘마터지",
+    "game_name_en": "The Thaumaturge",
+    "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
+    "AMD": "RX 6/7/9000 Series",
+    "NVIDIA": "Not Supported",
+    "detected_on": "2026-11-30"
+  },
+  {
     "game_name_kr": "Megabonk",
     "game_name_en": "Megabonk",
     "Intel": "Intel Arc Graphics, Arc A Series, Arc Pro Series",
@@ -47,6 +55,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| 디 쏘마터지 | The Thaumaturge | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | Megabonk | Megabonk | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | RoboCop: Rogue City | RoboCop: Rogue City | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | RoboCop: Rogue City - Unfinished Business | RoboCop: Rogue City - Unfinished Business | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
@@ -75,7 +84,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-11-29",
+  "generated_on": "2026-11-30",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
@@ -1081,6 +1090,20 @@
       "cover_steam_app_id": "4570720",
       "cover_steam_app_ids": [
         "4570720"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "디 쏘마터지",
+      "game_name_en": "The Thaumaturge",
+      "game_id": "thaumaturge",
+      "game_ids": [
+        "thaumaturge"
+      ],
+      "cover_steam_app_id": "1684350",
+      "cover_steam_app_ids": [
+        "1684350"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -2311,6 +2334,7 @@
 | 더 위쳐 3: 와일드 헌트 | The Witcher 3: Wild Hunt | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | 데스 스트랜딩 디렉터스컷 | Death Stranding Director's Cut | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | 드래곤소드 : 어웨이크닝 | DragonSword : Awakening | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
+| 디 쏘마터지 | The Thaumaturge | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | 디 얼터스 | The Alters | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | 딥 락 갤럭틱 | Deep Rock Galactic | Intel Arc Graphics, Arc A Series, Arc Pro Series | RX 6/7/9000 Series | Not Supported |
 | 라스트 오브 어스 Part 1 | The Last of Us Part I | Intel Arc Graphics, Arc A Series, Arc Pro Series | Not Supported | Not Supported |
