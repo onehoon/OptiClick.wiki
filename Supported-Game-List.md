@@ -41,14 +41,6 @@
     "AMD": "AMD RX5/6/7/9000 & iGPU",
     "NVIDIA": "NVIDIA RTX 2/3/4/5000",
     "detected_on": "2026-11-21"
-  },
-  {
-    "game_name_kr": "DOOM Eternal",
-    "game_name_en": "DOOM Eternal",
-    "Intel": "Intel® Arc™ Graphics",
-    "AMD": "AMD RX5/6/7/9000 & iGPU",
-    "NVIDIA": "NVIDIA RTX 2/3/4/5000",
-    "detected_on": "2026-11-17"
   }
 ]
 -->
@@ -60,7 +52,6 @@
 | RoboCop: Rogue City | RoboCop: Rogue City | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | RoboCop: Rogue City - Unfinished Business | RoboCop: Rogue City - Unfinished Business | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | Microsoft Flight Simulator 2024 | Microsoft Flight Simulator 2024 | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
-| DOOM Eternal | DOOM Eternal | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 
 
 > [!CAUTION]
@@ -80,7 +71,7 @@
 <!-- opticlick-supported-games-meta
 {
   "schema_version": 1,
-  "generated_on": "2026-12-01",
+  "generated_on": "2026-12-02",
   "games": [
     {
       "game_name_kr": "007 퍼스트 라이트",
@@ -2324,7 +2315,7 @@
 | 고딕 1 리메이크 | Gothic 1 Remake | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 고스트 오브 쓰시마 디렉터스컷 | Ghost of Tsushima Director's Cut | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 귀무자 Way of the Sword | Onimusha: Way of the Sword | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
-| 노 레스트 포 더 위키드 | No Rest for the Wicked | Intel® Arc™ Graphics | Not Supported | Not Supported |
+| 노 레스트 포 더 위키드 | No Rest for the Wicked | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 닌자 가이덴 4 | NINJA GAIDEN 4 | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 더 블러드 오브 던워커 | The Blood of Dawnwalker | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 더 위쳐 3: 와일드 헌트 | The Witcher 3: Wild Hunt | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
