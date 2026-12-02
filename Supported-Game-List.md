@@ -3,6 +3,14 @@
 <!-- newly-supported-games
 [
   {
+    "game_name_kr": "Warhammer 40,000: Dawn of War IV",
+    "game_name_en": "Warhammer 40,000: Dawn of War IV",
+    "Intel": "Intel® Arc™ Graphics",
+    "AMD": "AMD RX5/6/7/9000 & iGPU",
+    "NVIDIA": "NVIDIA RTX 2/3/4/5000",
+    "detected_on": "2026-12-02"
+  },
+  {
     "game_name_kr": "디 쏘마터지",
     "game_name_en": "The Thaumaturge",
     "Intel": "Intel® Arc™ Graphics",
@@ -47,6 +55,7 @@
 
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
+| Warhammer 40,000: Dawn of War IV | Warhammer 40,000: Dawn of War IV | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 디 쏘마터지 | The Thaumaturge | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | Megabonk | Megabonk | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | RoboCop: Rogue City | RoboCop: Rogue City | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
@@ -895,6 +904,20 @@
       "cover_steam_app_id": "2615540",
       "cover_steam_app_ids": [
         "2615540"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
+      "game_name_kr": "Warhammer 40,000: Dawn of War IV",
+      "game_name_en": "Warhammer 40,000: Dawn of War IV",
+      "game_id": "dawnofwar4",
+      "game_ids": [
+        "dawnofwar4"
+      ],
+      "cover_steam_app_id": "2272360",
+      "cover_steam_app_ids": [
+        "2272360"
       ],
       "cover_url": "",
       "cover_urls": []
@@ -2308,6 +2331,7 @@
 | Tokyo Xtreme Racer | Tokyo Xtreme Racer | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | Valor Mortis | Valor Mortis | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | VOID/BREAKER | VOID/BREAKER | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
+| Warhammer 40,000: Dawn of War IV | Warhammer 40,000: Dawn of War IV | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | Windrose | Windrose | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 갓 오브 워 | God of War | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 갓 오브 워 라그나로크 | God of War Ragnarok | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
