@@ -11,6 +11,14 @@
     "detected_on": "2026-12-02"
   },
   {
+    "game_name_kr": "진・삼국무쌍２ with 맹장전 Remastered",
+    "game_name_en": "DYNASTY WARRIORS 3: Complete Edition Remastered",
+    "Intel": "Intel® Arc™ Graphics",
+    "AMD": "AMD RX5/6/7/9000 & iGPU",
+    "NVIDIA": "NVIDIA RTX 2/3/4/5000",
+    "detected_on": "2026-12-02"
+  },
+  {
     "game_name_kr": "디 쏘마터지",
     "game_name_en": "The Thaumaturge",
     "Intel": "Intel® Arc™ Graphics",
@@ -56,6 +64,7 @@
 | Korean Title | English Title | Intel | AMD | NVIDIA |
 |---|---|---|---|---|
 | Warhammer 40,000: Dawn of War IV | Warhammer 40,000: Dawn of War IV | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
+| 진・삼국무쌍２ with 맹장전 Remastered | DYNASTY WARRIORS 3: Complete Edition Remastered | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 디 쏘마터지 | The Thaumaturge | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | Megabonk | Megabonk | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | RoboCop: Rogue City | RoboCop: Rogue City | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
@@ -1875,6 +1884,20 @@
       "cover_urls": []
     },
     {
+      "game_name_kr": "진・삼국무쌍２ with 맹장전 Remastered",
+      "game_name_en": "DYNASTY WARRIORS 3: Complete Edition Remastered",
+      "game_id": "DW3CE",
+      "game_ids": [
+        "DW3CE"
+      ],
+      "cover_steam_app_id": "3841510",
+      "cover_steam_app_ids": [
+        "3841510"
+      ],
+      "cover_url": "",
+      "cover_urls": []
+    },
+    {
       "game_name_kr": "컨트롤",
       "game_name_en": "Control",
       "game_id": "Control",
@@ -2400,6 +2423,7 @@
 | 쥬라기 월드 에볼루션 2 | Jurassic World Evolution 2 | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 쥬라기 월드 에볼루션 3 | Jurassic World Evolution 3 | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 진・삼국무쌍 ORIGINS | Dynasty Warriors: Origins | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
+| 진・삼국무쌍２ with 맹장전 Remastered | DYNASTY WARRIORS 3: Complete Edition Remastered | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 컨트롤 | Control | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 컨트롤：레조넌트 | CONTROL Resonant | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 케나: 브릿지 오브 스피릿 | Kena: Bridge of Spirits | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
