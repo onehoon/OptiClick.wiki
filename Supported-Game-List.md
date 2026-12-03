@@ -68,6 +68,7 @@
 | The Sinking City 2 | The Sinking City 2 | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | Tokyo Xtreme Racer | Tokyo Xtreme Racer | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | Valor Mortis | Valor Mortis | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
+| Vampire: The Masquerade® - Bloodlines™ 2 | Vampire: The Masquerade® - Bloodlines™ 2 | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | VOID/BREAKER | VOID/BREAKER | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | Warhammer 40,000: Dawn of War IV | Warhammer 40,000: Dawn of War IV | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | Windrose | Windrose | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
