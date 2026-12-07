@@ -31,6 +31,7 @@
 | Farming Simulator 22 | Farming Simulator 22 | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | Farming Simulator 25 | Farming Simulator 25 | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | FINAL FANTASY XIV Online | FINAL FANTASY XIV Online | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
+| Granblue Fantasy: Relink | Granblue Fantasy: Relink | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | Grounded 2 | Grounded 2 | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | Halo: Campaign Evolved | Halo: Campaign Evolved | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | Hellblade II: Senua’s Saga | Hellblade II: Senua’s Saga | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
