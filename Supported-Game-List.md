@@ -72,6 +72,7 @@
 | VOID/BREAKER | VOID/BREAKER | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | Warhammer 40,000: Dawn of War IV | Warhammer 40,000: Dawn of War IV | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | Windrose | Windrose | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
+| WRC Generations – The FIA WRC Official Game | WRC Generations – The FIA WRC Official Game | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 갓 오브 워 | God of War | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 갓 오브 워 라그나로크 | God of War Ragnarok | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 검은 신화 오공 | Black Myth Wukong | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
@@ -129,7 +130,6 @@
 | 어바우드 | Avowed | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 언차티드: 레거시 오브 시브즈 컬렉션 | UNCHARTED: Legacy of Thieves Collection | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 언틸 던 | Until Dawn | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
-| 연운 (스팀) | Where Winds Meet (Steam) | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 유미아의 아틀리에: 추억의 연금술사와 창환의 땅 | Atelier Yumia: The Alchemist of Memories & the Envisioned Land | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 이환 | Neverness to Everness | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 인디아나 존스: 그레이트 서클 | Indiana Jones and the Great Circle | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
