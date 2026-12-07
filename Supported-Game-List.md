@@ -141,6 +141,7 @@
 | 쥬라기 월드 에볼루션 3 | Jurassic World Evolution 3 | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 진・삼국무쌍 ORIGINS | Dynasty Warriors: Origins | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 진・삼국무쌍２ with 맹장전 Remastered | DYNASTY WARRIORS 3: Complete Edition Remastered | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
+| 진격의 거인 3 | Attack on Titan 3 | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 컨트롤 | Control | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 컨트롤：레조넌트 | CONTROL Resonant | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 케나: 브릿지 오브 스피릿 | Kena: Bridge of Spirits | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
