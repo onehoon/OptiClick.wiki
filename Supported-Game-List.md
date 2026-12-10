@@ -79,6 +79,7 @@
 | 고딕 1 리메이크 | Gothic 1 Remake | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 고스트 오브 쓰시마 디렉터스컷 | Ghost of Tsushima Director's Cut | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 귀무자 Way of the Sword | Onimusha: Way of the Sword | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
+| 그랑블루 판타지 리링크 | Granblue Fantasy: Relink | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 노 레스트 포 더 위키드 | No Rest for the Wicked | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 닌자 가이덴 4 | NINJA GAIDEN 4 | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 더 블러드 오브 던워커 | The Blood of Dawnwalker | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
