@@ -126,6 +126,7 @@
 | 스타필드 | Starfield | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 스텔라 블레이드 | Stellar Blade | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 스토커 2 : 초르노빌의 심장 | S.T.A.L.K.E.R. 2: Heart of Chornobyl | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
+| 실버 팰리스 | Silver Palace | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 아바타: 프론티어 오브 판도라 | Avatar: Frontiers of Pandora | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 아토믹 하트 | Atomic Heart | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 애니모 | Aniimo | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
