@@ -157,7 +157,7 @@
 | 파이널 판타지 VII 리버스 | Final Fantasy VII Rebirth | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 파이널 판타지 XVI | Final Fantasy XVI | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 패스 오브 엑자일 2 | Path of Exile 2 | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
-| 팬텀 블레이드 제로 | Phantom Blade Zero | Not Supported | Not Supported | NVIDIA RTX 2/3/4/5000 |
+| 팬텀 블레이드 제로 | Phantom Blade Zero | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 팰월드 | Palworld | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 퍼스트 버서커: 카잔 | The First Berserker: Khazan | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 페이트키퍼 | Fatekeeper | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
