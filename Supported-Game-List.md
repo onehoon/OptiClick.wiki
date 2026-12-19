@@ -50,6 +50,7 @@
 | PC Building Simulator 2 | PC Building Simulator 2 | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | Ranch Simulator: Build, Hunt, Farm | Ranch Simulator: Build, Hunt, Farm | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | Ready or Not | Ready or Not | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
+| REANIMAL | REANIMAL | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | Resonance: A Plague Tale Legacy | Resonance: A Plague Tale Legacy | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | Returnal™ | Returnal™ | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | Rivage | Rivage | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
