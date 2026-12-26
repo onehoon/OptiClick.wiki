@@ -113,6 +113,7 @@
 | 메트로 엑소더스 인핸스드 에디션 | Metro Exodus Enhanced Edition | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 메트로: 라스트 라이트 리덕스 (NEXT GEN UPDATE) | METRO Last Light Redux (NEXT GEN UPDATE) | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 명말: 공허의 깃털 | Wuchang: Fallen Feathers | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
+| 명일방주: 엔드필드 | Arknights: Endfield | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 명조 (Steam) | Wuthering Waves (Steam) | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 몬스터 헌터 와일즈 | Monster Hunter Wilds | Intel® Arc™ Graphics | AMD RX5/6/7/9000 & iGPU | NVIDIA RTX 2/3/4/5000 |
 | 몬스터헌터 스토리즈 3 엇갈린 운명 | Monster Hunter Stories 3: Twisted Reflection | Intel® Arc™ Graphics | Not Supported | Not Supported |
